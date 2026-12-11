@@ -21,7 +21,7 @@ Accepted as drafted. Shko approved [#29](https://github.com/aland-gailan/facilit
 No content changes by the team before merge; the later commits only merged `main` into the branch.
 
 ## Verification
-By the assistant: every class in the diagrams appears once in the package table and in the CSV; Ca, Ce and I were computed from the CSV by script; every forbidden matrix cell and an unknown package were added locally and each failed the gate; the transition table was checked for 20 cells (5 permitted, 15 rejected) against T-19 to T-38. Independent of the assistant: none recorded; the approval on #29 has no text, so check 6 on hosted CI is the only independent check.
+By the assistant: every class in the diagrams appears once in the package table and in the CSV; Ca, Ce and I were computed from the CSV by script; every forbidden matrix cell and an unknown package were added locally and each failed the gate; the transition table was checked for 20 cells (5 permitted, 15 rejected) against T-19 to T-38. Independent of the assistant: Shko's [review after merge](https://github.com/aland-gailan/facility-reservation/pull/29#pullrequestreview-6308321086), drafted with AI assistance and checked by him against the merged files before posting. Because the assistant drafted the checklist, it is assisted review, not fully independent.
 
 ## Limits
 Review comes after drafting, not during it; the provider contract of the legacy directory is assumed.
