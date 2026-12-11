@@ -65,7 +65,7 @@ classDiagram
 
 ## After: the Sprint 1 design
 
-The Milestone 1 model (`02-initial-domain-model.md`) is kept: `FacilityCoordinator`, `Reservation`, `ReservationPeriod`, `ReservationResult` and the two enumerations keep their names. Sprint 1 adds the policy split (this document) and three narrow ports ([02-interfaces-and-dip.md](02-interfaces-and-dip.md)).
+Parameter types are left out of the diagram to keep it readable; they are in the listings below and in [02-interfaces-and-dip.md](02-interfaces-and-dip.md). The Milestone 1 model (`02-initial-domain-model.md`) is kept: `FacilityCoordinator`, `Reservation`, `ReservationPeriod`, `ReservationResult` and the two enumerations keep their names. Sprint 1 adds the policy split (this document) and three narrow ports ([02-interfaces-and-dip.md](02-interfaces-and-dip.md)).
 
 ```mermaid
 classDiagram
@@ -74,25 +74,25 @@ classDiagram
         -ReservationRepository repository
         -TimeSource timeSource
         -NotificationSender notifications
-        -Map~OrganiserCategory, BookingPolicy~ policies
-        +FacilityCoordinator(ReservationRepository, TimeSource, NotificationSender, Map~OrganiserCategory, BookingPolicy~)
-        +checkAvailability(String roomId, LocalDateTime start, LocalDateTime end) AvailabilityAnswer
-        +reserve(String organiserId, OrganiserCategory category, String roomId, LocalDateTime start, LocalDateTime end) ReservationResult
+        -Map~OrganiserCategory,BookingPolicy~ policies
+        +FacilityCoordinator(repository, timeSource, notifications, policies)
+        +checkAvailability(roomId, start, end) AvailabilityAnswer
+        +reserve(organiserId, category, roomId, start, end) ReservationResult
         +reservations() List~Reservation~
     }
     class BookingPolicy {
         <<interface>>
-        +check(ReservationPeriod period, int activeReservations) Optional~RejectionReason~
+        +check(period, activeReservations) Optional~RejectionReason~
     }
     class StudentClubPolicy {
         -int MAX_ACTIVE = 2
         -long MAX_MINUTES = 180
-        +check(ReservationPeriod period, int activeReservations) Optional~RejectionReason~
+        +check(period, activeReservations) Optional~RejectionReason~
     }
     class AcademicDepartmentPolicy {
         -int MAX_ACTIVE = 5
         -long MAX_MINUTES = 480
-        +check(ReservationPeriod period, int activeReservations) Optional~RejectionReason~
+        +check(period, activeReservations) Optional~RejectionReason~
     }
     class OrganiserCategory {
         <<enumeration>>
@@ -105,17 +105,17 @@ classDiagram
         -OrganiserCategory category
         -String roomId
         -ReservationPeriod period
-        +conflictsWith(String roomId, ReservationPeriod other) boolean
+        +conflictsWith(roomId, other) boolean
     }
     class ReservationPeriod {
         -LocalDateTime start
         -LocalDateTime end
-        +overlaps(ReservationPeriod other) boolean
+        +overlaps(other) boolean
         +durationInMinutes() long
     }
     class ReservationResult {
-        +confirmed(Reservation r, NotificationStatus s)$ ReservationResult
-        +rejected(RejectionReason reason)$ ReservationResult
+        +confirmed(reservation, status)$ ReservationResult
+        +rejected(reason)$ ReservationResult
     }
     class ReservationRepository {
         <<interface>>
