@@ -31,7 +31,7 @@ Every card: one deliverable document or one repository change, merged into `main
 7. The other team member reviewed it on GitHub and wrote what was checked. Blocking findings were fixed and re-checked, and the approval is on the final commit.
 8. It is merged into `main` through the pull request, its card is in Done, and its hours are in [`docs/time-log.md`](../time-log.md).
 9. The README, [`docs/traceability.md`](../traceability.md) and the AI assistance record for the milestone are updated where the card changes them.
-10. Both of us can explain the content without notes (it will be asked in the walkthrough).
+10. Both of us can explain the content without notes.
 
 ### Not covered
 

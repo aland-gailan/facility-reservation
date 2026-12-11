@@ -99,7 +99,7 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **05 team agreement card:** PR #8 and PR #14 reviews marked AI-assisted in the evidence table, the featured record, the time log and this record.
 
-**Class diagram layout card:** TO FILL BY TEAM after review.
+**Class diagram layout card:** at Aland's request, every mention of walkthrough notes and rehearsal that the brief does not require was removed: the walkthrough notes file, the "Milestone 2 walkthrough notes and full rehearsal" row in the Sprint 1 plan (rest of Milestone 2 now 6.0 hours, selected 11.0, unallocated 1.8), and the walkthrough wording in 04 and in Definition of Done condition 10. Kept, because the brief requires them: the scenario walkthrough in 02 (Deliverable 1.2) and the slice task "Peer PR review and walkthrough rehearsal" (Deliverable 1.4).
 
 ## Verification
 **Starter card**, run by the assistant on 2026-12-11:
