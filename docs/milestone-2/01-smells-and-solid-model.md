@@ -67,18 +67,14 @@ classDiagram
 
 Parameter types are left out of the diagram to keep it readable; they are in the listings below and in [02-interfaces-and-dip.md](02-interfaces-and-dip.md). The Milestone 1 model (`02-initial-domain-model.md`) is kept: `FacilityCoordinator`, `Reservation`, `ReservationPeriod`, `ReservationResult` and the two enumerations keep their names. Sprint 1 adds the policy split (this document) and three narrow ports ([02-interfaces-and-dip.md](02-interfaces-and-dip.md)).
 
+**Diagram A: the policy split (SRP, OCP).**
+
 ```mermaid
 classDiagram
     direction TB
     class FacilityCoordinator {
-        -ReservationRepository repository
-        -TimeSource timeSource
-        -NotificationSender notifications
         -Map~OrganiserCategory,BookingPolicy~ policies
-        +FacilityCoordinator(repository, timeSource, notifications, policies)
-        +checkAvailability(roomId, start, end) AvailabilityAnswer
         +reserve(organiserId, category, roomId, start, end) ReservationResult
-        +reservations() List~Reservation~
     }
     class BookingPolicy {
         <<interface>>
@@ -99,6 +95,35 @@ classDiagram
         STUDENT_CLUB
         ACADEMIC_DEPARTMENT
     }
+    BookingPolicy <|.. StudentClubPolicy
+    BookingPolicy <|.. AcademicDepartmentPolicy
+    FacilityCoordinator --> "1..*" BookingPolicy : selects by category
+    FacilityCoordinator ..> OrganiserCategory : map key
+```
+
+**Diagram B: the coordinator, its ports and the domain model (DIP).**
+
+```mermaid
+classDiagram
+    direction TB
+    class FacilityCoordinator {
+        -ReservationRepository repository
+        -TimeSource timeSource
+        -NotificationSender notifications
+        +FacilityCoordinator(repository, timeSource, notifications, policies)
+        +checkAvailability(roomId, start, end) AvailabilityAnswer
+        +reserve(organiserId, category, roomId, start, end) ReservationResult
+        +reservations() List~Reservation~
+    }
+    class ReservationRepository {
+        <<interface>>
+    }
+    class TimeSource {
+        <<interface>>
+    }
+    class NotificationSender {
+        <<interface>>
+    }
     class Reservation {
         -String id
         -String organiserId
@@ -117,26 +142,12 @@ classDiagram
         +confirmed(reservation, status)$ ReservationResult
         +rejected(reason)$ ReservationResult
     }
-    class ReservationRepository {
-        <<interface>>
-    }
-    class TimeSource {
-        <<interface>>
-    }
-    class NotificationSender {
-        <<interface>>
-    }
-    BookingPolicy <|.. StudentClubPolicy
-    BookingPolicy <|.. AcademicDepartmentPolicy
-    FacilityCoordinator --> "1..*" BookingPolicy : selects by category
     FacilityCoordinator --> "1" ReservationRepository
     FacilityCoordinator --> "1" TimeSource
     FacilityCoordinator --> "1" NotificationSender
     FacilityCoordinator ..> ReservationResult : creates
     ReservationRepository --> "0..*" Reservation : stores
     Reservation "1" *-- "1" ReservationPeriod
-    Reservation --> "1" OrganiserCategory
-    BookingPolicy ..> ReservationPeriod
 ```
 
 Changes from Milestone 1, each tied to a fault:
