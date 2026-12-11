@@ -183,3 +183,52 @@ docs/milestone-2/04-sprint-1-retrospective.md | ### Process note
 docs/milestone-2/04-sprint-1-retrospective.md | ### Actions agreed
 docs/milestone-2/04-sprint-1-retrospective.md | ### Last retrospective's actions
 docs/milestone-2/04-sprint-1-retrospective.md | ## What this evidence does not show
+
+# Milestone 3, Deliverables 3.1 to 3.4
+docs/milestone-3/01-adapter-and-creational-patterns.md | # Milestone 3, Deliverable 3.1: Legacy directory adapter and pattern selection
+docs/milestone-3/01-adapter-and-creational-patterns.md | ## Where each brief requirement is answered
+docs/milestone-3/01-adapter-and-creational-patterns.md | ## Why an adapter is needed
+docs/milestone-3/01-adapter-and-creational-patterns.md | ## Adapter model
+docs/milestone-3/01-adapter-and-creational-patterns.md | ## Translation and failure contract
+docs/milestone-3/01-adapter-and-creational-patterns.md | ## Decorator around notification
+docs/milestone-3/01-adapter-and-creational-patterns.md | ## Declined patterns
+docs/milestone-3/01-adapter-and-creational-patterns.md | ## What this evidence does not show
+docs/milestone-3/02-strategy-and-state-models.md | # Milestone 3, Deliverable 3.2: Strategy and State lifecycle models
+docs/milestone-3/02-strategy-and-state-models.md | ## Where each brief requirement is answered
+docs/milestone-3/02-strategy-and-state-models.md | ## Strategy versus State
+docs/milestone-3/02-strategy-and-state-models.md | ## Lifecycle rules
+docs/milestone-3/02-strategy-and-state-models.md | ## State transition table
+docs/milestone-3/02-strategy-and-state-models.md | ## State class diagram
+docs/milestone-3/02-strategy-and-state-models.md | ## State diagram
+docs/milestone-3/02-strategy-and-state-models.md | ## Transition test specifications
+docs/milestone-3/02-strategy-and-state-models.md | ## Observer and Command note
+docs/milestone-3/02-strategy-and-state-models.md | ## What this evidence does not show
+docs/milestone-3/03-layered-package-architecture.md | # Milestone 3, Deliverable 3.3: Four-layer package architecture and dependency matrix
+docs/milestone-3/03-layered-package-architecture.md | ## Where each brief requirement is answered
+docs/milestone-3/03-layered-package-architecture.md | ## Package allocation
+docs/milestone-3/03-layered-package-architecture.md | ## Package diagram
+docs/milestone-3/03-layered-package-architecture.md | ## Permitted-dependency matrix
+docs/milestone-3/03-layered-package-architecture.md | ## Automated check
+docs/milestone-3/03-layered-package-architecture.md | ## Package principles
+docs/milestone-3/03-layered-package-architecture.md | ## Entities and value objects
+docs/milestone-3/03-layered-package-architecture.md | ## Repository contract
+docs/milestone-3/03-layered-package-architecture.md | ## What this evidence does not show
+docs/ADR-001-layered-architecture.md | # ADR-001: Four-layer packages with domain-owned ports
+docs/ADR-001-layered-architecture.md | ## Context
+docs/ADR-001-layered-architecture.md | ## Decision
+docs/ADR-001-layered-architecture.md | ## Alternatives considered
+docs/ADR-001-layered-architecture.md | ## Consequences
+docs/ADR-001-layered-architecture.md | ## Validation and review
+docs/ADR-001-layered-architecture.md | ## Revisit triggers
+docs/milestone-3/04-sprint-2-retrospective.md | # Milestone 3, Deliverable 3.4: Pull request reviews and Sprint 2 retrospective
+docs/milestone-3/04-sprint-2-retrospective.md | ## Where each brief requirement is answered
+docs/milestone-3/04-sprint-2-retrospective.md | ## Pull request review records
+docs/milestone-3/04-sprint-2-retrospective.md | ## Deliberate dependency violation
+docs/milestone-3/04-sprint-2-retrospective.md | ## Retrospective: Aland and Shko, Sprint 2
+docs/milestone-3/04-sprint-2-retrospective.md | ### Period and evidence brought
+docs/milestone-3/04-sprint-2-retrospective.md | ### What the evidence shows
+docs/milestone-3/04-sprint-2-retrospective.md | ### Process note
+docs/milestone-3/04-sprint-2-retrospective.md | ### Actions agreed
+docs/milestone-3/04-sprint-2-retrospective.md | ### Last retrospective's actions
+docs/milestone-3/04-sprint-2-retrospective.md | ## What this evidence does not show
+docs/architecture/dependencies.csv
