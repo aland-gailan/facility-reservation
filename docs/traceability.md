@@ -8,8 +8,8 @@ Links each backlog item to its acceptance examples, test specifications, design 
 
 | Item | Acceptance examples | Test specifications | Design classes | Starter faults addressed | Where |
 |---|---|---|---|---|---|
-| US-01 Inspect room availability | AQ-01 to AQ-05 | T-01 to T-06 (planned, Milestone 2) | Named in `02-initial-domain-model.md` (planned) | F1, F4 | [03-backlog-and-acceptance.md](milestone-1/03-backlog-and-acceptance.md#us-01-inspect-room-availability-without-creating-or-modifying-reservations) |
-| US-02 Request with a result | Planned | Planned | Planned | F3, F4 | [03-backlog-and-acceptance.md](milestone-1/03-backlog-and-acceptance.md#ordered-product-backlog) |
+| US-01 Inspect room availability | AQ-01 to AQ-05 | T-01 to T-06 (planned, Milestone 2) | `FacilityCoordinator.checkAvailability`, `ReservationPeriod`, `Reservation.conflictsWith`, `AvailabilityAnswer` ([02](milestone-1/02-initial-domain-model.md#class-diagram)) | F1, F4 | [03-backlog-and-acceptance.md](milestone-1/03-backlog-and-acceptance.md#us-01-inspect-room-availability-without-creating-or-modifying-reservations) |
+| US-02 Request with a result | Planned | Planned | `FacilityCoordinator.reserve`, `ReservationResult`, `RejectionReason`, `Reservation` ([02](milestone-1/02-initial-domain-model.md#class-diagram)) | F2, F3, F4 | [03-backlog-and-acceptance.md](milestone-1/03-backlog-and-acceptance.md#ordered-product-backlog) |
 | EN-01 Clock and repository interface | Not applicable | Planned | Planned | F1, F8 | [03-backlog-and-acceptance.md](milestone-1/03-backlog-and-acceptance.md#ordered-product-backlog) |
 | US-03 Category quotas and caps | Planned | Planned | Planned | F5, F6, F7 | [03-backlog-and-acceptance.md](milestone-1/03-backlog-and-acceptance.md#ordered-product-backlog) |
 | US-04 Reject past requests | Planned | Planned | Planned | F8 | [03-backlog-and-acceptance.md](milestone-1/03-backlog-and-acceptance.md#ordered-product-backlog) |
@@ -32,3 +32,15 @@ Links each backlog item to its acceptance examples, test specifications, design 
 | DN-1 In-memory storage behind a repository interface | [01-vision-and-scope.md](milestone-1/01-vision-and-scope.md#dn-1-in-memory-storage-behind-a-repository-interface) | EN-01 |
 | DN-2 Half-open local date-time periods | [01-vision-and-scope.md](milestone-1/01-vision-and-scope.md#dn-2-half-open-local-date-time-periods) | US-01, AQ-03, AQ-05 |
 | Q1 Enquiries about past periods are answered | [01-vision-and-scope.md](milestone-1/01-vision-and-scope.md#open-questions) | US-01 |
+
+## Invariants to owning classes
+
+| Invariant | Owner | Where |
+|---|---|---|
+| I1 Period start strictly before end | `ReservationPeriod` | [02](milestone-1/02-initial-domain-model.md#invariants-and-their-owners) |
+| I2 Reservation always complete | `Reservation` | same |
+| I3 No overlapping reservations in one room | `FacilityCoordinator` | same |
+| I4 Stored reservations change only through the coordinator | `FacilityCoordinator` | same |
+| I5 An enquiry never changes state | `FacilityCoordinator` | same |
+| I6 Result is confirmed with one reservation or rejected with one reason | `ReservationResult` | same |
+| I7 Quota and duration cap per category | `FacilityCoordinator` (Milestone 2: `BookingPolicy`) | same |
