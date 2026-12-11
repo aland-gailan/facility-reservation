@@ -61,7 +61,7 @@ Each document arrives through its own pull request. When it is merged, its row h
 
 | Milestone | Document | Status |
 |---|---|---|
-| 1 | `docs/milestone-1/01-vision-and-scope.md` | Not yet added |
+| 1 | [docs/milestone-1/01-vision-and-scope.md](docs/milestone-1/01-vision-and-scope.md) | Added (Deliverable 1.1) |
 | 1 | `docs/milestone-1/02-initial-domain-model.md` | Not yet added |
 | 1 | `docs/milestone-1/03-backlog-and-acceptance.md` | Not yet added |
 | 1 | `docs/milestone-1/04-wireframes-and-plan.md` | Not yet added |

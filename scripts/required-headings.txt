@@ -36,3 +36,15 @@ docs/ai-assistance/milestone-1.md | ## Decision
 docs/ai-assistance/milestone-1.md | ## Changes made
 docs/ai-assistance/milestone-1.md | ## Verification
 docs/ai-assistance/milestone-1.md | ## Limits
+
+# Milestone 1, Deliverable 1.1
+docs/milestone-1/01-vision-and-scope.md | # Milestone 1, Deliverable 1.1: Vision, scope boundaries and decision notes
+docs/milestone-1/01-vision-and-scope.md | ## Where each brief requirement is answered
+docs/milestone-1/01-vision-and-scope.md | ## Vision
+docs/milestone-1/01-vision-and-scope.md | ## Scope boundary
+docs/milestone-1/01-vision-and-scope.md | ## Constraints
+docs/milestone-1/01-vision-and-scope.md | ## Assumptions
+docs/milestone-1/01-vision-and-scope.md | ## Decision notes
+docs/milestone-1/01-vision-and-scope.md | ### DN-1: In-memory storage behind a repository interface
+docs/milestone-1/01-vision-and-scope.md | ### DN-2: Half-open local date-time periods
+docs/milestone-1/01-vision-and-scope.md | ## What this evidence does not show
