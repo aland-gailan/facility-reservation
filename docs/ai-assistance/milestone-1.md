@@ -26,19 +26,20 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 4. `README.md` with the fault tracker: accepted.
 5. `scripts/check.sh`, `scripts/required-headings.txt`, `scripts/render-mermaid.sh`, `.github/workflows/ci.yml`, `.github/pull_request_template.md`: accepted.
 6. A review checklist for PR #2, posted as a comment by Aland's account: used.
-7. Two review comments for Shko, one for PR #2 and one for PR #4: drafted by the assistant at Aland's request, because of the compressed timeline, for Shko to check against the code and the brief before posting. What happened on 2026-12-11: the text drafted for PR #2 was posted by Shko on PR #4 (19:24 UTC); the text drafted for PR #4 was not posted, and PR #4 was approved with no written comment.
+7. Two review comments for Shko, one for PR #2 and one for PR #4: drafted by the assistant at Aland's request, because of the compressed timeline, for Shko to check against the code and the brief before posting. What happened on 2026-12-11: the text drafted for PR #2 was first posted by Shko on PR #4 by mistake (19:24 UTC), then posted again on PR #2 (19:38 UTC) with a note saying it was moved. The text drafted for PR #4 was posted as a comment on PR #4 (19:39 UTC), after PR #4 had been approved and merged.
+8. The text of Shko's review of PR #6 (changes requested, 19:50 UTC): drafted by the assistant at Aland's request, for Shko to check before posting. Its finding (the scope table deferred Milestone 2 work out of Sprint 1, although Milestone 2 is Sprint 1) was found by the assistant while re-reading its own document.
 
 **01 vision card:** `docs/milestone-1/01-vision-and-scope.md` (vision, scope table, constraints C1 to C6, assumptions A1 to A12, open questions Q1 and Q2, DN-1 and DN-2): pending team review.
 
 ## Decision
 **Starter card:** PR #2 was approved and merged by Shko on 2026-12-11 with no changes requested. The approval came after the merge and carried no written findings, so it is not counted as review evidence on its own; `main` was protected afterwards (one approval and both CI checks required before merging).
 
-**01 vision card:** TO FILL BY TEAM after review.
+**01 vision card:** review on PR #6 requested one change (scope columns, point 3); accepted. Q1 answer (enquiry answers past periods in Sprint 1) agreed in that review.
 
 ## Changes made
 **Starter card:** issue #3. A second reading found that `docs/starter/README.md` claimed "We added no fault that the briefs do not name", which is false for Domain B: several faults come from other parts of the briefs, and F6, F11 and F14 are team additions. The sentence was replaced and a Brief source column added. A reading on `Duration.toMinutes()` truncation was also recorded.
 
-**01 vision card:** TO FILL BY TEAM after review.
+**01 vision card:** the scope table columns now mean "in this slice" and "not in this slice", and each deferred item names its milestone and sprint, following the PR #6 review.
 
 ## Verification
 **Starter card**, run by the assistant on 2026-12-11:
