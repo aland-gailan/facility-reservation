@@ -10,6 +10,35 @@ Domain B: University Room and Facility Reservation System. Sprint 2. Textbook al
 | PR reviews that inspect dependency directions and state transition completeness (C.8) | [Pull request review records](#pull-request-review-records) |
 | Sprint 2 retrospective (C.12) | [Retrospective](#retrospective-aland-and-shko-sprint-2) |
 | Scripted dependency check shown failing once | [Deliberate dependency violation](#deliberate-dependency-violation) |
+| Board flow and Sprint 2 tracking (rubric criterion 1) | [Workboard and Sprint 2 tracking](#workboard-and-sprint-2-tracking) |
+| Milestone 2 feedback resolved (rubric criterion 5) | [Milestone 2 feedback](#milestone-2-feedback) |
+
+## Workboard and Sprint 2 tracking
+
+Board "OOD Assignment - Facility Reservation". Times from GitHub, UTC, 2026-12-11 (2026-12-12 in Erbil).
+
+| Card | Deliverable | Pull request | Times (UTC) | Status |
+|---|---|---|---|---|
+| [#28](https://github.com/aland-gailan/facility-reservation/issues/28) | 3.1 to 3.4 and ADR-001 | [#29](https://github.com/aland-gailan/facility-reservation/pull/29) | Card created 21:54; #29 opened (Review) 21:59; merged (Done) 23:06 | Done: reviewed, both CI checks green, merged |
+| [#30](https://github.com/aland-gailan/facility-reservation/pull/30) (practice PR, no card) | Deliberate dependency violation | closed unmerged | Red run, then green run | Closed by design |
+
+| Measure | Forecast (Sprint 1 review) | Actual (GitHub) |
+|---|---:|---:|
+| Sprint 2 work | 4.0 person-hours | 1.19 h elapsed from card created to merge (`scripts/flow-metrics.py`) |
+
+Elapsed time is not effort; person-hours were not recorded (time-log decision). The gap has the same cause as in Sprint 1: the assistant drafted the documents and the team reviewed them. Most of the 1.19 h was waiting for the Milestone 2 pull requests below #29 in the stack: #27 merged at 23:01 and #29 five minutes later.
+
+**Sprint 3 forecast** (Milestone 4), using Sprint 2 as the baseline rather than the Milestone 1 assumption: one card, about 1.2 h elapsed, of which most is review. Measured afterwards: card #31 took 1.20 h (Milestone 4, 4.2).
+
+## Milestone 2 feedback
+
+No feedback on Milestone 2 had been received from the module leader by 2026-12-12 (confirmed by Aland). Peer feedback and its resolution:
+
+| Feedback (source) | Resolution | Where |
+|---|---|---|
+| Say which team-filled figures are still pending before submission ([#27 review](https://github.com/aland-gailan/facility-reservation/pull/27#pullrequestreview-6307844427)) | Fixed: every pending figure filled from GitHub measurements or stated as not recorded ([PR #35](https://github.com/aland-gailan/facility-reservation/pull/35)) | `docs/milestone-2/04-sprint-1-retrospective.md` |
+| No test pinned the order "quota before duration" ([#26 review after merge](https://github.com/aland-gailan/facility-reservation/pull/26#pullrequestreview-6308562184)) | Fixed: T-39 added | `docs/milestone-2/03-tdd-and-test-doubles.md` |
+| Approvals were dismissed when given out of order on stacked pull requests (observed on #26 to #33) | Fixed in process: approve and merge one at a time, bottom first | Actions agreed, below |
 
 ## Pull request review records
 

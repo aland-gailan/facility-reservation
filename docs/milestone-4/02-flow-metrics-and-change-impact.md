@@ -11,7 +11,7 @@ Domain B: University Room and Facility Reservation System. Sprint 3. Textbook al
 | Two ways velocity or commit counts mislead | [How velocity and commit counts mislead](#how-velocity-and-commit-counts-mislead) |
 | Assumptions from Milestones 1 to 3 that hold or must be revised for CR-01 | [CR-01 assumptions](#cr-01-assumptions) |
 | Why the clearance check is a separate `ApprovalGate` | [Why a separate ApprovalGate](#why-a-separate-approvalgate) |
-| Footprint diagram: untouched, changed by a few lines, new | [Change footprint](#change-footprint) |
+| Updated UML class and package footprint diagram: untouched, changed by a few lines, new | [Change footprint](#change-footprint), [UML class and package footprint](#uml-class-and-package-footprint) |
 
 ## Measurement contract
 
@@ -138,6 +138,105 @@ flowchart TB
     C4 --> N1
     C4 --> N4
 ```
+
+### UML class and package footprint
+
+The same change as a UML class diagram, grouped by package (textbook Figure 14.1). Fill colour marks the group: **grey untouched**, **amber changed by a few lines**, **green new**; classes also carry the stereotype `untouched`, `changed` or `new`, and the four interfaces `ApprovalGate`, `ClearanceRegister`, `FeatureFlags` (new) and `BookingPolicy` (untouched) are coloured the same way. Only the classes CR-01 touches or depends on are drawn; every other class is untouched.
+
+```mermaid
+classDiagram
+    direction LR
+    namespace application {
+        class FacilityCoordinator {
+            <<changed>>
+            -policies
+            -guestGate
+            +reserve(...) ReservationResult
+        }
+    }
+    namespace domain {
+        class OrganiserCategory {
+            <<changed>>
+            STUDENT_CLUB
+            ACADEMIC_DEPARTMENT
+            EXTERNAL_GUEST
+        }
+        class BookingPolicy {
+            <<interface>>
+            +check(period, active)
+        }
+        class StudentClubPolicy {
+            <<untouched>>
+        }
+        class ExternalGuestPolicy {
+            <<new>>
+            -MAX_ACTIVE = 1
+            -MAX_MINUTES = 1440
+        }
+        class ApprovalGate {
+            <<interface>>
+            +check(organiser, room, period)
+        }
+        class GuestClearanceGate {
+            <<new>>
+            -flags
+            -register
+        }
+        class ClearanceRegister {
+            <<interface>>
+            +find(organiser, room, date)
+        }
+        class GuestClearance {
+            <<new>>
+            +status ClearanceStatus
+            +expiresOn LocalDate
+            +isValidFor(date) boolean
+        }
+        class FeatureFlags {
+            <<interface>>
+            +isEnabled(name) boolean
+        }
+    }
+    namespace infrastructure {
+        class FileClearanceRegisterAdapter {
+            <<new>>
+            -Path file
+        }
+        class PropertiesFeatureFlags {
+            <<new>>
+            -Path config
+        }
+        class LegacyDirectoryAdapter {
+            <<changed>>
+        }
+    }
+    FacilityCoordinator --> BookingPolicy : policies
+    FacilityCoordinator --> ApprovalGate : guestGate
+    StudentClubPolicy ..|> BookingPolicy
+    ExternalGuestPolicy ..|> BookingPolicy
+    GuestClearanceGate ..|> ApprovalGate
+    GuestClearanceGate --> FeatureFlags
+    GuestClearanceGate --> ClearanceRegister
+    ClearanceRegister ..> GuestClearance : returns
+    FileClearanceRegisterAdapter ..|> ClearanceRegister
+    PropertiesFeatureFlags ..|> FeatureFlags
+    LegacyDirectoryAdapter ..> OrganiserCategory : CAT=EXT
+    style StudentClubPolicy fill:#eeeeee,stroke:#777777
+    style BookingPolicy fill:#eeeeee,stroke:#777777
+    style FacilityCoordinator fill:#ffe6b3,stroke:#b37400
+    style OrganiserCategory fill:#ffe6b3,stroke:#b37400
+    style LegacyDirectoryAdapter fill:#ffe6b3,stroke:#b37400
+    style ExternalGuestPolicy fill:#d6f5d6,stroke:#2e7d32
+    style ApprovalGate fill:#d6f5d6,stroke:#2e7d32
+    style GuestClearanceGate fill:#d6f5d6,stroke:#2e7d32
+    style ClearanceRegister fill:#d6f5d6,stroke:#2e7d32
+    style GuestClearance fill:#d6f5d6,stroke:#2e7d32
+    style FeatureFlags fill:#d6f5d6,stroke:#2e7d32
+    style FileClearanceRegisterAdapter fill:#d6f5d6,stroke:#2e7d32
+    style PropertiesFeatureFlags fill:#d6f5d6,stroke:#2e7d32
+```
+
+Every arrow across packages points into `domain` or from `application` to `domain`, so the matrix of ADR-001 still holds; the rows are in `docs/architecture/dependencies.csv` and pass check 6. `RejectionReason` (changed, 5 values) and `FacilityReservationApp` (changed, wiring) are left out of the drawing for size; they are in the table below.
 
 | Group | Classes | Lines changed |
 |---|---|---|

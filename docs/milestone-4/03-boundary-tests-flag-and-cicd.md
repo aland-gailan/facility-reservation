@@ -6,7 +6,7 @@ Domain B: University Room and Facility Reservation System. Sprint 3. Textbook al
 
 | Brief requirement (Deliverable 4.3) | Where it is answered |
 |---|---|
-| At least 8 boundary contract tests against the real file adapter and the real directory client | [Boundary contract tests](#boundary-contract-tests) (12 cases) |
+| At least 8 boundary contract tests against the real file adapter and the real directory client | [Boundary contract tests](#boundary-contract-tests) (13 cases) |
 | Why mocking the parser or HTTP client defeats a boundary test | [Why not mock the parser or the HTTP client](#why-not-mock-the-parser-or-the-http-client) |
 | Four end-to-end journeys, flag OFF and ON | [End-to-end journeys](#end-to-end-journeys) |
 | Rollback and flag retirement plan | [Rollback plan](#rollback-plan), [Flag retirement plan](#flag-retirement-plan) |
@@ -23,7 +23,7 @@ organiser_id,room_id,date,status,expires_on
 GUEST-7,SR-101,2027-02-15,APPROVED,2027-03-01
 ```
 
-`find(organiserId, roomId, date)` returns `Optional<GuestClearance>`; it throws `RegisterUnavailableException` when the file is missing, unreadable, or any line is malformed. A malformed file is never read as "no record": the whole register is untrusted (fail closed).
+`find(organiserId, roomId, date)` returns `Optional<GuestClearance>`; `GuestClearance.isValidFor(date)` is true when the status is `APPROVED` and `date` is on or before `expires_on` (the expiry date is inclusive); it throws `RegisterUnavailableException` when the file is missing, unreadable, or any line is malformed. A malformed file is never read as "no record": the whole register is untrusted (fail closed).
 
 **Legacy Staff/Club Directory** (`HttpLegacyDirectoryClient` behind `LegacyDirectoryAdapter`, Milestone 3). Contract as in [3.1](../milestone-3/01-adapter-and-creational-patterns.md#translation-and-failure-contract), now including `CAT=EXT` for external guests.
 
@@ -41,6 +41,7 @@ File cases use the **real** `FileClearanceRegisterAdapter` on a real temporary f
 | BT-06 | Register | Valid header, one line `GUEST-7;SR-101;2027-02-15` (wrong separator) | `find(...)` | Throws `RegisterUnavailableException` naming line 2 |
 | BT-07 | Register | A line with 6 fields | `find(...)` | Throws `RegisterUnavailableException` (wrong field count) |
 | BT-08 | Register | A line with date `2027-02-30` or status `MAYBE` | `find(...)` | Throws `RegisterUnavailableException`; a bad value is not skipped |
+| BT-13 | Register | Record `GUEST-7,SR-101,2027-02-15,APPROVED,2027-02-15` (expires on the booking date) | `find(...)` for 2027-02-15, then the gate | Clearance present and `isValidFor(2027-02-15)` **true**: `expires_on` is inclusive, so the gate lets the request through to the policy. Added after the #33 review (issue #37) |
 | BT-09 | Directory | Stub returns `200`, body `CAT=EXT` | `categoryOf("GUEST-7")` | `Optional.of(EXTERNAL_GUEST)` |
 | BT-10 | Directory | Stub returns `404` | `categoryOf("NOBODY")` | `Optional.empty()` |
 | BT-11 | Directory | Stub waits 5 s (client timeout 2 s) | `categoryOf("GUEST-7")` | Throws `DirectoryLookupException(PROVIDER_UNAVAILABLE)` within about 2 s; never empty |
@@ -94,7 +95,7 @@ flowchart LR
 |---|---|---|---|
 | **1. Compile and Architecture Dependency Check** | `javac --release 17` on `src/`; the package-matrix check | A compile error, or a forbidden dependency | **Implemented** for what we have: `scripts/check.sh` (check 6 enforces the matrix from `dependencies.csv`) and the Mermaid render job, on every pull request |
 | **2. Fast Unit Suite** | T-01 to T-38 with doubles; no files, no network; seconds | Any unit test fails | Specified only (Milestones 2 and 3); no code to run |
-| **3. Boundary and Contract Integration Suite** | BT-01 to BT-12 with the real file adapter and the HTTP stub server | Any boundary test fails | Specified only |
+| **3. Boundary and Contract Integration Suite** | BT-01 to BT-13 with the real file adapter and the HTTP stub server | Any boundary test fails | Specified only |
 | **4. End-to-End Journey Verification with Flag OFF/ON** | J-1 to J-4, the whole system, flag set per journey | Any journey's outcome or state afterwards differs | Specified only |
 | **5. Release Artefact and Evidence Packaging** | Build the release artefact; collect test reports, the rendered diagrams and the milestone PDF | A stage before failed, or packaging fails | **Partly implemented:** CI keeps the rendered diagrams as a run artefact; `scripts/build-pdf.sh` builds the evidence PDF (run locally) |
 

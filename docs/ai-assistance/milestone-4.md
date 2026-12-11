@@ -25,3 +25,6 @@ By the assistant: the expected report lines in CH-01 to CH-12 were produced by r
 
 ## Limits
 The characterisation strings were not produced by running the Java. The flow metrics were rerun after all pull requests merged (23:17 UTC).
+
+## Audit against the briefs (2026-12-12)
+At Aland's request the assistant checked every line of the four briefs and their rubrics against the repository and added what was missing: Sprint 2 and Sprint 3 board tracking, a "previous milestone feedback" section in each Sprint review (no module leader feedback had been received, confirmed by Aland), a UML class and package footprint diagram for CR-01, boundary case BT-13 (from the #33 review), "What this evidence does not show" in both ADRs, and two sentences that were out of date after merging. Verification: `bash scripts/check.sh`, `bash scripts/render-mermaid.sh`, and the new diagram rendered to PNG and inspected.

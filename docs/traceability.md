@@ -32,7 +32,7 @@ Links each backlog item to its acceptance examples, test specifications, design 
 | US-01 | T-01 to T-06 | `FacilityCoordinator.checkAvailability`, `ReservationPeriod.overlaps` | F1, F4 | [M2 03](milestone-2/03-tdd-and-test-doubles.md#aaa-test-specification) |
 | US-02 | T-07, T-17, T-18 | `ReservationResult`, `NotificationSender`, `ReservationNotice`, `NotificationStatus` | F3, F5 | [M2 02](milestone-2/02-interfaces-and-dip.md#notification-failure-policy) |
 | EN-01 | T-15, T-16 (clock); all (repository fake) | `TimeSource`, `ReservationRepository`, `InMemoryReservationRepository` | F1, F8 | [M2 02](milestone-2/02-interfaces-and-dip.md#client-owned-ports) |
-| US-03 | T-08 to T-14 | `BookingPolicy`, `StudentClubPolicy`, `AcademicDepartmentPolicy`, `OrganiserCategory` | F5, F6, F7 | [M2 01](milestone-2/01-smells-and-solid-model.md#policy-contract) |
+| US-03 | T-08 to T-14, T-39 | `BookingPolicy`, `StudentClubPolicy`, `AcademicDepartmentPolicy`, `OrganiserCategory` | F5, F6, F7 | [M2 01](milestone-2/01-smells-and-solid-model.md#policy-contract) |
 | US-04 | T-15, T-16 | `FacilityCoordinator` with `TimeSource` | F8 | [M2 03](milestone-2/03-tdd-and-test-doubles.md#episode-2-past-date-rejection-with-the-injected-clock) |
 
 ## Milestones 3 and 4: changes to tests, classes and faults
@@ -43,7 +43,7 @@ Links each backlog item to its acceptance examples, test specifications, design 
 | Legacy directory | BT-09 to BT-12 | `OrganiserDirectory`, `LegacyDirectoryAdapter`, `HttpLegacyDirectoryClient` | F6 (category from a trusted source) | [M3 01](milestone-3/01-adapter-and-creational-patterns.md#translation-and-failure-contract) |
 | Layering (ADR-001) | check 6 in `scripts/check.sh` | all, by package | none | [M3 03](milestone-3/03-layered-package-architecture.md#permitted-dependency-matrix) |
 | Legacy report | CH-01 to CH-12 | `OvertimePenaltyCalculator`, `OvertimeReportFormatter` (after step 7) | F9 to F16, SD-01 | [M4 01](milestone-4/01-legacy-characterisation-and-seam.md#characterisation-test-table) |
-| CR-01 External guests (ADR-002) | BT-01 to BT-08, J-1 to J-4 | `ExternalGuestPolicy`, `ApprovalGate`, `GuestClearanceGate`, `ClearanceRegister`, `FileClearanceRegisterAdapter`, `FeatureFlags` | SD-01 must be decided before the flag is ON | [M4 03](milestone-4/03-boundary-tests-flag-and-cicd.md#end-to-end-journeys) |
+| CR-01 External guests (ADR-002) | BT-01 to BT-08, BT-13, J-1 to J-4 | `ExternalGuestPolicy`, `ApprovalGate`, `GuestClearanceGate`, `ClearanceRegister`, `FileClearanceRegisterAdapter`, `FeatureFlags` | SD-01 must be decided before the flag is ON | [M4 03](milestone-4/03-boundary-tests-flag-and-cicd.md#end-to-end-journeys) |
 
 ## Decisions and assumptions
 

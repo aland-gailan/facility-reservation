@@ -21,7 +21,7 @@ Accepted as drafted. Shko approved [#26](https://github.com/aland-gailan/facilit
 No content changes by the team before merge; the later commits on the branches only merged `main`. After merge, the team-data placeholders were filled from GitHub measurements (hours as elapsed time, review records copied from GitHub).
 
 ## Verification
-By the assistant: class and fault names checked against Milestone 1 and the starter; limits in T-08 to T-16 checked against the policy contract; `bash scripts/check.sh` and `bash scripts/render-mermaid.sh` passed. Independent of the assistant: Shko's written review on #27 checked the off-by-one pairs, state unchanged on rejection and the spy classification. #26 has no written review.
+By the assistant: class and fault names checked against Milestone 1 and the starter; limits in T-08 to T-16 checked against the policy contract; `bash scripts/check.sh` and `bash scripts/render-mermaid.sh` passed. Independent of the assistant: Shko's written review on #27 checked the off-by-one pairs, state unchanged on rejection and the spy classification. Shko's review after merge on #26 (23:50 UTC, text drafted by the assistant and checked by him) found that no test pinned "quota before duration"; T-39 was added.
 
 ## Limits
 The assistant cannot supply the team's hours, board moves, review findings or retrospective decisions; they were later filled from GitHub measurements, and effort per person is stated as not recorded. Speed was preferred to iteration, so the design had no team discussion before review.
