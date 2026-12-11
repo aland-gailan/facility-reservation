@@ -15,6 +15,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **05 team agreement card.** Write Milestone 1 Deliverable 1.5: Definition of Done (C.4), team agreement (C.7) with the board and WIP policy, and PR review evidence (C.8).
 
+**Evidence note card.** Run the deliberate gate failure and restored pass on a practice branch, and write `docs/milestone-1/evidence-note.md` (C.9).
+
 **Class diagram layout card.** Make the class diagram readable (`direction LR` to `direction TB`). Walkthrough notes were also drafted, then removed at the team's decision: neither the brief nor the milestone files require them.
 
 ## Tool and model
@@ -30,6 +32,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **05 team agreement card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
 
+**Evidence note card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
+
 **Class diagram layout card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
 
 ## Context given
@@ -44,6 +48,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 **04 wireframes and plan card:** the briefs, documents 01 to 03, the domain model in PR #12, textbook Chapter 4 sections 4.2 and 4.4 and Appendix C.6, and the team's figure for Sprint 1: 5 hours each, then 8 hours each (Aland, 2026-12-11).
 
 **05 team agreement card:** the briefs, the merged Milestone 1 documents, textbook sections 3.7, 4.5 and 4.6 and Appendix C.4, C.7 and C.8, the Chapter 3 companion's WIP policy, and every review and comment on PRs #2 to #14 as returned by the GitHub API. The WIP limit follows the textbook (team decision, 2026-12-11: "go with what Polla suggests").
+
+**Evidence note card:** textbook section 4.6 and Appendix C.9, the repository, and the GitHub Actions run records.
 
 **Class diagram layout card:** the draft Milestone 1 PDF, where the class diagram's text measured about 2.4 pt.
 
@@ -69,6 +75,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **05 team agreement card:** `docs/milestone-1/05-team-agreements-and-dod.md`: pending team review. The Definition of Done conditions and the agreement wording were proposed by the assistant.
 
+**Evidence note card:** the assistant made both practice commits (`2097402`, `03de339`), opened and closed draft PR #18 without merging, and wrote the evidence note: pending team review.
+
 **Class diagram layout card:** the one-line diagram change: pending team review.
 
 ## Decision
@@ -84,6 +92,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **05 team agreement card:** Shko's review of PR #16 (2026-12-11, 21:04 UTC, changes requested) agreed the Definition of Done, the WIP rule and the Ready rule, and reported that his PR #8 and PR #14 reviews were AI-assisted; accepted.
 
+**Evidence note card:** TO FILL BY TEAM after review.
+
 **Class diagram layout card:** TO FILL BY TEAM after review.
 
 ## Changes made
@@ -98,6 +108,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 **04 wireframes and plan card:** the rest of Milestone 2 is now nine rows, one per Milestone 2 deliverable plus the walkthrough, totalling 6.5 hours instead of 5.0; selected work 11.5, unallocated 1.3. Shko now writes the smell analysis.
 
 **05 team agreement card:** PR #8 and PR #14 reviews marked AI-assisted in the evidence table, the featured record, the time log and this record.
+
+**Evidence note card:** TO FILL BY TEAM after review.
 
 **Class diagram layout card:** at Aland's request, every mention of walkthrough notes and rehearsal that the brief does not require was removed: the walkthrough notes file, the "Milestone 2 walkthrough notes and full rehearsal" row in the Sprint 1 plan (rest of Milestone 2 now 6.0 hours, selected 11.0, unallocated 1.8), and the walkthrough wording in 04 and in Definition of Done condition 10. Kept, because the brief requires them: the scenario walkthrough in 02 (Deliverable 1.2) and the slice task "Peer PR review and walkthrough rehearsal" (Deliverable 1.4).
 
@@ -121,6 +133,8 @@ Independent of the assistant: TO FILL BY TEAM (for example, the reviewer reading
 
 **05 team agreement card:** every review link, verdict and timestamp in the evidence table was taken from `gh api .../reviews` and `.../issues/N/comments`. The AI-drafted marks follow items 7 and 8 above. `bash scripts/render-mermaid.sh` rendered the board diagram; `bash scripts/check.sh` passed. Independent of the assistant: TO FILL BY TEAM.
 
+**Evidence note card:** run results, job names, log lines and revisions were read from `gh run view` (including `--log-failed`); the local environment from `javac -version`, `bash --version`, `node --version` and `sw_vers`; the local failure-test claim from the PR #2 description. `bash scripts/check.sh` passed. Independent of the assistant: TO FILL BY TEAM.
+
 **Class diagram layout card:** `bash scripts/render-mermaid.sh` rendered the top-to-bottom class diagram with the same classes and relationships; `bash scripts/check.sh` passed. Independent of the assistant: TO FILL BY TEAM.
 
 ## Limits
@@ -135,5 +149,7 @@ Independent of the assistant: TO FILL BY TEAM (for example, the reviewer reading
 **04 wireframes and plan card:** the per-task hours are forecasts proposed by the assistant, not the team's own estimate until the review confirms them.
 
 **05 team agreement card:** the assistant can say which review texts it drafted, but cannot show that the others were written without other help.
+
+**Evidence note card:** only one kind of gate failure was demonstrated on hosted CI.
 
 **Class diagram layout card:** none beyond the layout: Mermaid chooses where boxes go.
