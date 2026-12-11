@@ -162,15 +162,15 @@ Let a campus coordinator check whether one room is free for one period without c
 
 | Person | Hours available |
 |---|---:|
-| Aland | 5.0 |
-| Shko | 5.0 |
-| **Total** | **10.0** |
+| Aland | 8.0 |
+| Shko | 8.0 |
+| **Total** | **16.0** |
 
-Reserved for coordination, integration and administration: 1.8 hours (18% of 10.0; 0.9 each). This covers board moves, merging, fixing conflicts between pull requests, and keeping the time log.
+Reserved for coordination, integration and administration: 3.2 hours (20% of 16.0; 1.6 each). This covers board moves, merging, fixing conflicts between pull requests, and keeping the time log.
 
-Planning budget: 8.2 hours (10.0 minus 1.8; 4.1 each).
+Planning budget: 12.8 hours (16.0 minus 3.2; 6.4 each).
 
-The hours available are the team's own figures, given on 2026-12-11. They are not measured.
+The hours available are the team's own figures, given on 2026-12-11 (first 5.0 each, raised to 8.0 each the same day). They are not measured. The assistant proposed the top of the 15 to 20% range because two people coordinating a whole milestone in one session means many merges and conflicts between pull requests.
 
 ### Forecast work
 
@@ -183,14 +183,14 @@ The first four rows are the slice tasks the brief names, for US-01. The fifth is
 | AAA test specification: T-01 to T-06 (Arrange, Act, Assert, State afterwards) with the in-memory fake | 1.0 | 0.5 | 1.5 |
 | Peer PR review and walkthrough rehearsal: review every slice pull request, rehearse the US-01 part of the walkthrough | 0.5 | 1.0 | 1.5 |
 | **Slice subtotal (US-01)** | **3.0** | **2.0** | **5.0** |
-| Rest of Milestone 2 outside the slice: policy split, contracts, ports, composition root, the two Red-Green-Refactor episodes, remaining test specifications, Sprint 1 review and retrospective | 1.0 | 1.0 | 2.0 |
-| **Selected work** | **4.0** | **3.0** | **7.0** |
+| Rest of Milestone 2 outside the slice: policy split, contracts, ports, composition root, the two Red-Green-Refactor episodes, remaining test specifications, Sprint 1 review and retrospective | 2.5 | 2.5 | 5.0 |
+| **Selected work** | **5.5** | **4.5** | **10.0** |
 
-Selected work: 7.0. Unallocated: 1.2 (8.2 minus 7.0).
+Selected work: 10.0. Unallocated: 2.8 (12.8 minus 10.0).
 
-Per person: Aland 4.1 minus 4.0 leaves 0.1; Shko 4.1 minus 3.0 leaves 1.1. Shko holds most of the buffer, so that review never waits for spare time.
+Per person: Aland 6.4 minus 5.5 leaves 0.9; Shko 6.4 minus 4.5 leaves 1.9. Shko holds more of the buffer, so that review never waits for spare time.
 
-The unallocated 1.2 hours are a buffer for uncertainty, not room for another feature. These person-hours are estimated on their own; they are not converted from the story points in `03`.
+The unallocated 2.8 hours are a buffer for uncertainty, not room for another feature. These person-hours are estimated on their own; they are not converted from the story points in `03`.
 
 ### Calendar and skill constraints
 
@@ -201,7 +201,7 @@ The unallocated 1.2 hours are a buffer for uncertainty, not room for another fea
 ### When to replan
 
 - If any slice task takes more than 1.5 times its forecast, or the buffer is used up before the slice is reviewed, both of us stop and decide together what complete, useful outcome still fits.
-- **The main risk is the 2.0 hours for the rest of Milestone 2.** It assumes the assistant drafts and we review, as in Sprint 0 (see `docs/time-log.md`). If the first two Milestone 2 documents together take more than 1.0 hour of review, we move the remaining Milestone 2 cards into the buffer and tell the module leader what is incomplete rather than hiding it.
+- **The main risk is the 5.0 hours for the rest of Milestone 2.** It assumes the assistant drafts and we review, as in Sprint 0 (see `docs/time-log.md`), and Milestone 2 has more documents than Milestone 1. If the first two Milestone 2 documents together take more than 2.0 hours, we use the buffer for the remaining Milestone 2 cards, and if that runs out we tell the module leader what is incomplete rather than hiding it.
 - If a review requests changes twice on the same pull request, that card's estimate is reviewed before the next card starts.
 - Decided by: Aland and Shko together.
 
@@ -209,4 +209,4 @@ The unallocated 1.2 hours are a buffer for uncertainty, not room for another fea
 
 - No screen exists. The wireframes are sketches of intended behaviour; nothing here shows that an interface was built or tested with a user.
 - The hours available are the team's own figures. The forecast is a plan, not a measurement; actual hours will be compared with it in Milestone 2 using `docs/time-log.md`.
-- The 2.0 hours for the rest of Milestone 2 are an assumption based on Sprint 0's AI-assisted pace, which may not hold for harder documents.
+- The 5.0 hours for the rest of Milestone 2 are an assumption based on Sprint 0's AI-assisted pace, which may not hold for harder documents.

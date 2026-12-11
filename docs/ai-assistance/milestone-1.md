@@ -27,7 +27,7 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **03 backlog card:** the briefs, the merged `01-vision-and-scope.md` and starter, and textbook Chapter 3 sections 3.6 to 3.8 and Appendix C.2 and C.3.
 
-**04 wireframes and plan card:** the briefs, documents 01 to 03, the domain model in PR #12, textbook Chapter 4 sections 4.2 and 4.4 and Appendix C.6, and the team's figure of 5 hours each for Sprint 1 (Aland, 2026-12-11).
+**04 wireframes and plan card:** the briefs, documents 01 to 03, the domain model in PR #12, textbook Chapter 4 sections 4.2 and 4.4 and Appendix C.6, and the team's figure for Sprint 1: 5 hours each, then 8 hours each (Aland, 2026-12-11).
 
 ## Output received
 **Starter card**, all in pull request "Sprint 0: starter listings, README and repository gate":
@@ -45,7 +45,7 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **03 backlog card:** `docs/milestone-1/03-backlog-and-acceptance.md` and `docs/traceability.md`: pending team review. The story points in the backlog were proposed by the assistant, not estimated by the team.
 
-**04 wireframes and plan card:** `docs/milestone-1/04-wireframes-and-plan.md`: pending team review. The hours available are the team's; the 18% reserve, the task split and the per-task hours were proposed by the assistant.
+**04 wireframes and plan card:** `docs/milestone-1/04-wireframes-and-plan.md`: pending team review. The hours available are the team's; the 20% reserve (18% in the first version), the task split and the per-task hours were proposed by the assistant.
 
 ## Decision
 **Starter card:** PR #2 was approved and merged by Shko on 2026-12-11 with no changes requested. The approval came after the merge and carried no written findings, so it is not counted as review evidence on its own; `main` was protected afterwards (one approval and both CI checks required before merging).
@@ -79,7 +79,7 @@ Independent of the assistant: TO FILL BY TEAM (for example, the reviewer reading
 
 **03 backlog card:** `bash scripts/check.sh` passed with the document's 22 headings added to the manifest; each of AQ-01 to AQ-05 was confirmed to carry all five C.3 headings (`grep -cx`). The overlap claims in AQ-02, AQ-03 and AQ-05 were checked by hand against the rule start-before-other-end. Independent of the assistant: TO FILL BY TEAM.
 
-**04 wireframes and plan card:** the capacity arithmetic (10.0, 1.8, 8.2, 7.0, 1.2, and per person) was summed by hand row by row. Every ASCII wireframe line was checked to be the same width. `bash scripts/check.sh` fails on this branch only for the two links to `02-initial-domain-model.md`, which is in PR #12 and not yet merged. Independent of the assistant: TO FILL BY TEAM.
+**04 wireframes and plan card:** the capacity arithmetic (16.0, 3.2, 12.8, 10.0, 2.8, and per person) was summed by hand row by row, again after the change to 8 hours each. Every ASCII wireframe line was checked to be the same width. `bash scripts/check.sh` fails on this branch only for the two links to `02-initial-domain-model.md`, which is in PR #12 and not yet merged. Independent of the assistant: TO FILL BY TEAM.
 
 ## Limits
 **Starter card:** the checks show that the listings compile and that the gate passes and fails as designed. They do not show that the starter is a fair "before" for Domain B; only the team's review against the briefs can show that. No hosted CI result existed when this record was written.
