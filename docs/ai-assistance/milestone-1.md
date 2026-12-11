@@ -17,6 +17,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **Evidence note card.** Run the deliberate gate failure and restored pass on a practice branch, and write `docs/milestone-1/evidence-note.md` (C.9).
 
+**Class diagram layout card.** Make the class diagram readable (`direction LR` to `direction TB`). Walkthrough notes were also drafted, then removed at the team's decision: neither the brief nor the milestone files require them.
+
 **PDF package card.** Write a script that builds the Milestone 1 Moodle PDF from the repository, and build it from `main`.
 
 ## Tool and model
@@ -34,6 +36,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **Evidence note card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
 
+**Class diagram layout card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
+
 **PDF package card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11 and 2026-12-12.
 
 ## Context given
@@ -50,6 +54,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 **05 team agreement card:** the briefs, the merged Milestone 1 documents, textbook sections 3.7, 4.5 and 4.6 and Appendix C.4, C.7 and C.8, the Chapter 3 companion's WIP policy, and every review and comment on PRs #2 to #14 as returned by the GitHub API. The WIP limit follows the textbook (team decision, 2026-12-11: "go with what Polla suggests").
 
 **Evidence note card:** textbook section 4.6 and Appendix C.9, the repository, and the GitHub Actions run records.
+
+**Class diagram layout card:** the draft Milestone 1 PDF, where the class diagram's text measured about 2.4 pt.
 
 **PDF package card:** CLAUDE.md section 10 (cover, contents, rendered diagrams), the Milestone 1 brief's submission line, and every merged Milestone 1 file.
 
@@ -77,6 +83,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **Evidence note card:** the assistant made both practice commits (`2097402`, `03de339`), opened and closed draft PR #18 without merging, and wrote the evidence note: pending team review.
 
+**Class diagram layout card:** the one-line diagram change: pending team review.
+
 **PDF package card:** `scripts/build-pdf.sh`, `scripts/build-pdf.mjs`, the `.pdf-tools/` exclusion in `scripts/check.sh` and the PDF: pending team review.
 
 ## Decision
@@ -94,6 +102,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **Evidence note card:** TO FILL BY TEAM after review.
 
+**Class diagram layout card:** TO FILL BY TEAM after review.
+
 **PDF package card:** TO FILL BY TEAM after review.
 
 ## Changes made
@@ -110,6 +120,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 **05 team agreement card:** PR #8 and PR #14 reviews marked AI-assisted in the evidence table, the featured record, the time log and this record.
 
 **Evidence note card:** TO FILL BY TEAM after review.
+
+**Class diagram layout card:** at Aland's request, every mention of walkthrough notes and rehearsal that the brief does not require was removed: the walkthrough notes file, the "Milestone 2 walkthrough notes and full rehearsal" row in the Sprint 1 plan (rest of Milestone 2 now 6.0 hours, selected 11.0, unallocated 1.8), and the walkthrough wording in 04 and in Definition of Done condition 10. Kept, because the brief requires them: the scenario walkthrough in 02 (Deliverable 1.2) and the slice task "Peer PR review and walkthrough rehearsal" (Deliverable 1.4).
 
 **PDF package card:** TO FILL BY TEAM after review. Before review: a draft build showed the class diagram at about 2.4 pt, which led to the layout change in PR #21; the page-finding markers were removed from the final pass after they showed up in the PDF's text.
 
@@ -135,6 +147,8 @@ Independent of the assistant: TO FILL BY TEAM (for example, the reviewer reading
 
 **Evidence note card:** run results, job names, log lines and revisions were read from `gh run view` (including `--log-failed`); the local environment from `javac -version`, `bash --version`, `node --version` and `sw_vers`; the local failure-test claim from the PR #2 description. `bash scripts/check.sh` passed. Independent of the assistant: TO FILL BY TEAM.
 
+**Class diagram layout card:** `bash scripts/render-mermaid.sh` rendered the top-to-bottom class diagram with the same classes and relationships; `bash scripts/check.sh` passed. Independent of the assistant: TO FILL BY TEAM.
+
 **PDF package card:** every contents entry was checked against the page it names in the built PDF (PyMuPDF); every page was searched for Mermaid errors and for text below 6 pt; the cover commit was compared with `main`. `bash scripts/check.sh` passed with `.pdf-tools/` present. Independent of the assistant: TO FILL BY TEAM.
 
 ## Limits
@@ -151,5 +165,7 @@ Independent of the assistant: TO FILL BY TEAM (for example, the reviewer reading
 **05 team agreement card:** the assistant can say which review texts it drafted, but cannot show that the others were written without other help.
 
 **Evidence note card:** only one kind of gate failure was demonstrated on hosted CI.
+
+**Class diagram layout card:** none beyond the layout: Mermaid chooses where boxes go.
 
 **PDF package card:** the PDF shows the repository at one commit; later changes are not in it unless it is rebuilt.
