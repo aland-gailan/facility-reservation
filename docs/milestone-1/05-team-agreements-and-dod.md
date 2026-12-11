@@ -121,7 +121,7 @@ Reread at each sprint retrospective. Any change is made by pull request and revi
 
 ## Pull request review evidence
 
-Every review below is real and linked; nothing here is reconstructed. Every pull request was opened from Aland's account and reviewed by Shko. "AI-drafted" means the review text was drafted by the assistant at Aland's request and checked by Shko before posting (AI assistance record, items 7 and 8). Reviews not marked were not drafted by the assistant.
+Every review below is real and linked; nothing here is reconstructed. Every pull request was opened from Aland's account and reviewed by Shko. "AI-drafted" means the review text was drafted by this project's assistant at Aland's request and checked by Shko before posting (AI assistance record, items 7 and 8). "AI-assisted" means Shko used AI help when drafting the review himself; he reported this for PRs #8 and #14 in his [PR #16 review](https://github.com/aland-gailan/facility-reservation/pull/16#pullrequestreview-6306548244). Reviews not marked are ones nobody has reported as AI-drafted or AI-assisted.
 
 | PR | Review (link) | Verdict | What was checked | Concrete finding | What changed |
 |---|---|---|---|---|---|
@@ -130,15 +130,15 @@ Every review below is real and linked; nothing here is reconstructed. Every pull
 | [#4](https://github.com/aland-gailan/facility-reservation/pull/4) | [comment](https://github.com/aland-gailan/facility-reservation/pull/4#issuecomment-7632403619) (AI-drafted), [approval](https://github.com/aland-gailan/facility-reservation/pull/4#pullrequestreview-6305081854) | Approved | Each Brief source cell against the brief wording | None | Comment posted after the merge |
 | [#6](https://github.com/aland-gailan/facility-reservation/pull/6) | [review](https://github.com/aland-gailan/facility-reservation/pull/6#pullrequestreview-6305406924) (AI-drafted) | **Changes requested** | Vision, constraints against assumptions, scope cells against the starter lines, Q1 | Scope table deferred Milestone 2 work out of Sprint 1, although Milestone 2 is Sprint 1 | Columns redefined as in or not in the slice |
 | [#6](https://github.com/aland-gailan/facility-reservation/pull/6) | [re-review](https://github.com/aland-gailan/facility-reservation/pull/6#pullrequestreview-6305503354) | Approved | The corrected scope table | Point resolved | Merged |
-| [#8](https://github.com/aland-gailan/facility-reservation/pull/8) | [review](https://github.com/aland-gailan/facility-reservation/pull/8#pullrequestreview-6305714229) | Approved | Story points, backlog order, AQ-05's two cases, consistency with 01 | Agreed the points; justified keeping US-02 before EN-01 | Points recorded as agreed (PR #10) |
+| [#8](https://github.com/aland-gailan/facility-reservation/pull/8) | [review](https://github.com/aland-gailan/facility-reservation/pull/8#pullrequestreview-6305714229) (AI-assisted) | Approved | Story points, backlog order, AQ-05's two cases, consistency with 01 | Agreed the points; justified keeping US-02 before EN-01 | Points recorded as agreed (PR #10) |
 | [#10](https://github.com/aland-gailan/facility-reservation/pull/10) | [review](https://github.com/aland-gailan/facility-reservation/pull/10#pullrequestreview-6306082946) | **Changes requested** | Time-log rows #3 and #5 against GitHub | Review times include AI-assisted reviewing, so they are not independent human effort | New "Known distortions" entry in the time log |
 | [#10](https://github.com/aland-gailan/facility-reservation/pull/10) | [approval](https://github.com/aland-gailan/facility-reservation/pull/10#pullrequestreview-6306391395) | Approved | | | Merged. A second point (PR #8 "still open") was answered with GitHub's record; no change |
 | [#12](https://github.com/aland-gailan/facility-reservation/pull/12) | [review](https://github.com/aland-gailan/facility-reservation/pull/12#pullrequestreview-6306087517) | Approved | Both compositions, multiplicities, conflicting walkthrough, class names, AQ-05, F2 against the starter | None; class names accepted | Merged; class names fixed from here on |
-| [#14](https://github.com/aland-gailan/facility-reservation/pull/14) | [review](https://github.com/aland-gailan/facility-reservation/pull/14#pullrequestreview-6306240392) | **Changes requested** | Capacity, the Milestone 2 estimate, wireframes against the AQs and rejection reasons, scope | The 5.0 h for the rest of Milestone 2 was optimistic and not broken down | Nine rows by deliverable, 6.5 h; buffer 1.3 h |
+| [#14](https://github.com/aland-gailan/facility-reservation/pull/14) | [review](https://github.com/aland-gailan/facility-reservation/pull/14#pullrequestreview-6306240392) (AI-assisted) | **Changes requested** | Capacity, the Milestone 2 estimate, wireframes against the AQs and rejection reasons, scope | The 5.0 h for the rest of Milestone 2 was optimistic and not broken down | Nine rows by deliverable, 6.5 h; buffer 1.3 h |
 
 ### Featured review record: PR #14
 
-The clearest example of a review that found a concrete improvement, and its text was not drafted by the assistant. Laid out with the C.8 headings, which the pull request description itself uses.
+The clearest example of a review that found a concrete improvement. Its text was AI-assisted in drafting, as Shko reported; the finding is his and it changed the plan. Laid out with the C.8 headings, which the pull request description itself uses.
 
 #### Problem
 
@@ -163,6 +163,6 @@ The breakdown is still a forecast. Whether 6.5 hours is enough will only be know
 ## What this evidence does not show
 
 - The Definition of Done and the team agreement are agreed by approving this pull request; until then they are a proposal.
-- Several review texts were drafted by the AI assistant (marked above). They show that Shko checked and posted the points, not that he found them unaided.
+- Several review texts were drafted or assisted by AI (marked above: three AI-drafted, two AI-assisted). They show that Shko checked and posted the points, not that he found them unaided. Labels rest on what the assistant drafted and what Shko reported; nobody can show that an unmarked review had no other help.
 - The deliberate failure and restored pass is not yet done; it is the next card.
 - No code was run. The checks verify the structure of the documents, not the correctness of the design.

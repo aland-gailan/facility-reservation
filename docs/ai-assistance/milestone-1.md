@@ -68,13 +68,13 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **01 vision card:** review on PR #6 requested one change (scope columns, point 3); accepted. Q1 answer (enquiry answers past periods in Sprint 1) agreed in that review.
 
-**03 backlog card:** accepted. Shko's approving review of PR #8 (2026-12-11, 20:09 UTC) agreed the points, the order and AQ-05's two cases; Aland kept the points unchanged. The proposed points were therefore accepted without a separate team estimate.
+**03 backlog card:** accepted. Shko's approving review of PR #8 (2026-12-11, 20:09 UTC; AI-assisted in drafting, as Shko reported in his PR #16 review) agreed the points, the order and AQ-05's two cases; Aland kept the points unchanged. The proposed points were therefore accepted without a separate team estimate.
 
 **02 domain model card:** accepted. Shko's approving review of PR #12 (2026-12-11, 20:33 UTC) checked both compositions, the multiplicities, the conflicting walkthrough, the four new class names, AQ-05 and F2 against the starter.
 
-**04 wireframes and plan card:** Shko's review of PR #14 (2026-12-11, 20:43 UTC, changes requested) accepted the 8 hours each, the wireframes and the scope, and found the single 5.0-hour line for the rest of Milestone 2 optimistic; accepted.
+**04 wireframes and plan card:** Shko's review of PR #14 (2026-12-11, 20:43 UTC, changes requested; AI-assisted in drafting, as Shko reported in his PR #16 review) accepted the 8 hours each, the wireframes and the scope, and found the single 5.0-hour line for the rest of Milestone 2 optimistic; accepted.
 
-**05 team agreement card:** TO FILL BY TEAM after review.
+**05 team agreement card:** Shko's review of PR #16 (2026-12-11, 21:04 UTC, changes requested) agreed the Definition of Done, the WIP rule and the Ready rule, and reported that his PR #8 and PR #14 reviews were AI-assisted; accepted.
 
 ## Changes made
 **Starter card:** issue #3. A second reading found that `docs/starter/README.md` claimed "We added no fault that the briefs do not name", which is false for Domain B: several faults come from other parts of the briefs, and F6, F11 and F14 are team additions. The sentence was replaced and a Brief source column added. A reading on `Duration.toMinutes()` truncation was also recorded.
@@ -87,7 +87,7 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **04 wireframes and plan card:** the rest of Milestone 2 is now nine rows, one per Milestone 2 deliverable plus the walkthrough, totalling 6.5 hours instead of 5.0; selected work 11.5, unallocated 1.3. Shko now writes the smell analysis.
 
-**05 team agreement card:** TO FILL BY TEAM after review.
+**05 team agreement card:** PR #8 and PR #14 reviews marked AI-assisted in the evidence table, the featured record, the time log and this record.
 
 ## Verification
 **Starter card**, run by the assistant on 2026-12-11:
