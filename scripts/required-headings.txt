@@ -91,3 +91,19 @@ docs/milestone-1/02-initial-domain-model.md | ## What this evidence does not sho
 # Time log
 docs/time-log.md | # Time log
 docs/time-log.md | ## How time is measured
+
+# Milestone 1, Deliverable 1.4
+docs/milestone-1/04-wireframes-and-plan.md | # Milestone 1, Deliverable 1.4: Wireframes and capacity-aware Sprint 1 plan
+docs/milestone-1/04-wireframes-and-plan.md | ## Where each brief requirement is answered
+docs/milestone-1/04-wireframes-and-plan.md | ## Wireframes
+docs/milestone-1/04-wireframes-and-plan.md | ### View A: Submit a reservation request
+docs/milestone-1/04-wireframes-and-plan.md | ### View B: Request outcome
+docs/milestone-1/04-wireframes-and-plan.md | ### View C: Check availability (read-only)
+docs/milestone-1/04-wireframes-and-plan.md | ## Walking the examples through the views
+docs/milestone-1/04-wireframes-and-plan.md | ## Iteration plan: Aland and Shko, Sprint 1
+docs/milestone-1/04-wireframes-and-plan.md | ### Iteration goal
+docs/milestone-1/04-wireframes-and-plan.md | ### Capacity
+docs/milestone-1/04-wireframes-and-plan.md | ### Forecast work
+docs/milestone-1/04-wireframes-and-plan.md | ### Calendar and skill constraints
+docs/milestone-1/04-wireframes-and-plan.md | ### When to replan
+docs/milestone-1/04-wireframes-and-plan.md | ## What this evidence does not show

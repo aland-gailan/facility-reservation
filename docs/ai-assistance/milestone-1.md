@@ -11,6 +11,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **02 domain model card.** Write Milestone 1 Deliverable 1.2: diagnosis of the starter by fault ID, invariants and owners, class diagram, valid and conflicting walkthroughs.
 
+**04 wireframes and plan card.** Write Milestone 1 Deliverable 1.4: Views A, B and C, and the C.6 iteration plan for Sprint 1.
+
 ## Tool and model
 **Starter card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
 
@@ -20,6 +22,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **02 domain model card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
 
+**04 wireframes and plan card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
+
 ## Context given
 **Starter card:** the team's project instructions file (domain decisions, fault list, working rules), the four milestone briefs, and from the textbook: Chapter 2 and its companion (`ReservationCoordinator`), Chapter 4 section 4.7, Chapter 11 and its companion (`OverdueReport`), Appendix C sections C.8 and C.13. Not shown: the textbook's `meta/` folder (the lecturer's private material) and the other team's reference submission.
 
@@ -28,6 +32,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 **03 backlog card:** the briefs, the merged `01-vision-and-scope.md` and starter, and textbook Chapter 3 sections 3.6 to 3.8 and Appendix C.2 and C.3.
 
 **02 domain model card:** the briefs, the merged starter, 01 and 03 documents, and textbook Chapter 2 (sections 2.2, 2.3, 2.6) with its companion listings.
+
+**04 wireframes and plan card:** the briefs, documents 01 to 03, the domain model in PR #12, textbook Chapter 4 sections 4.2 and 4.4 and Appendix C.6, and the team's figure for Sprint 1: 5 hours each, then 8 hours each (Aland, 2026-12-11).
 
 ## Output received
 **Starter card**, all in pull request "Sprint 0: starter listings, README and repository gate":
@@ -47,6 +53,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **02 domain model card:** `docs/milestone-1/02-initial-domain-model.md`, class names `ReservationPeriod`, `ReservationResult`, `AvailabilityAnswer`, `RejectionReason` (new) and the redesigned `FacilityCoordinator` and `Reservation`: pending team review. Class names are fixed from here on (they must not change in later milestones).
 
+**04 wireframes and plan card:** `docs/milestone-1/04-wireframes-and-plan.md`: pending team review. The hours available are the team's; the 20% reserve (18% in the first version), the task split and the per-task hours were proposed by the assistant.
+
 ## Decision
 **Starter card:** PR #2 was approved and merged by Shko on 2026-12-11 with no changes requested. The approval came after the merge and carried no written findings, so it is not counted as review evidence on its own; `main` was protected afterwards (one approval and both CI checks required before merging).
 
@@ -56,6 +64,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **02 domain model card:** accepted. Shko's approving review of PR #12 (2026-12-11, 20:33 UTC) checked both compositions, the multiplicities, the conflicting walkthrough, the four new class names, AQ-05 and F2 against the starter.
 
+**04 wireframes and plan card:** Shko's review of PR #14 (2026-12-11, 20:43 UTC, changes requested) accepted the 8 hours each, the wireframes and the scope, and found the single 5.0-hour line for the rest of Milestone 2 optimistic; accepted.
+
 ## Changes made
 **Starter card:** issue #3. A second reading found that `docs/starter/README.md` claimed "We added no fault that the briefs do not name", which is false for Domain B: several faults come from other parts of the briefs, and F6, F11 and F14 are team additions. The sentence was replaced and a Brief source column added. A reading on `Duration.toMinutes()` truncation was also recorded.
 
@@ -64,6 +74,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 **03 backlog card:** none to the content. Issue #9 changed "proposed" to "agreed" for the points.
 
 **02 domain model card:** none.
+
+**04 wireframes and plan card:** the rest of Milestone 2 is now nine rows, one per Milestone 2 deliverable plus the walkthrough, totalling 6.5 hours instead of 5.0; selected work 11.5, unallocated 1.3. Shko now writes the smell analysis.
 
 ## Verification
 **Starter card**, run by the assistant on 2026-12-11:
@@ -81,6 +93,8 @@ Independent of the assistant: TO FILL BY TEAM (for example, the reviewer reading
 
 **02 domain model card:** `bash scripts/render-mermaid.sh` rendered both diagrams; the class diagram was also rendered to PNG and inspected. `bash scripts/check.sh` passed. Starter line numbers cited in the diagnosis were checked against the listing. The walkthrough overlap results were checked by hand. Independent of the assistant: TO FILL BY TEAM.
 
+**04 wireframes and plan card:** the capacity arithmetic (16.0, 3.2, 12.8, 11.5, 1.3, and per person) was summed row by row, again after the change to 8 hours each and after the Milestone 2 breakdown (each of the nine new rows checked with a script: Aland plus Shko equals the row total). Every ASCII wireframe line was checked to be the same width. `bash scripts/check.sh` fails on this branch only for the two links to `02-initial-domain-model.md`, which is in PR #12 and not yet merged. Independent of the assistant: TO FILL BY TEAM.
+
 ## Limits
 **Starter card:** the checks show that the listings compile and that the gate passes and fails as designed. They do not show that the starter is a fair "before" for Domain B; only the team's review against the briefs can show that. No hosted CI result existed when this record was written.
 
@@ -89,3 +103,5 @@ Independent of the assistant: TO FILL BY TEAM (for example, the reviewer reading
 **03 backlog card:** no coordinator or organiser was asked about the order; the points are unconfirmed.
 
 **02 domain model card:** the walkthrough is a hand trace; no code was run.
+
+**04 wireframes and plan card:** the per-task hours are forecasts proposed by the assistant, not the team's own estimate until the review confirms them.
