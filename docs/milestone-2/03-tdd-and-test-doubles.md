@@ -48,7 +48,7 @@ Story US-04, enabling item EN-01, tests T-15 and T-16.
 
 ## AAA test specification
 
-T-01 to T-06 cover the read-only enquiry (US-01, AQ-01 to AQ-05). T-07 to T-18 cover reservation requests (US-02 to US-04). Category limits: club 2 active and 180 minutes; department 5 active and 480 minutes ([policy contract](01-smells-and-solid-model.md#policy-contract)).
+T-01 to T-06 cover the read-only enquiry (US-01, AQ-01 to AQ-05). T-07 to T-18 and T-39 cover reservation requests (US-02 to US-04). T-39 was added after Shko's review of #26 found that no test pinned the order "quota before duration"; it is numbered after the Milestone 3 tests T-19 to T-38 so that no identifier changes. Category limits: club 2 active and 180 minutes; department 5 active and 480 minutes ([policy contract](01-smells-and-solid-model.md#policy-contract)).
 
 | ID | Kind | Arrange | Act | Assert | State afterwards |
 |---|---|---|---|---|---|
@@ -70,6 +70,7 @@ T-01 to T-06 cover the read-only enquiry (US-01, AQ-01 to AQ-05). T-07 to T-18 c
 | T-16 | Past date, boundary | Clock at 08:00 | Club requests SR-101 08:00 to 09:00 | `confirmed` (08:00 is not before 08:00) | One stored |
 | T-17 | Conflict | RES-1 | `reserve("DEPT-CSE", ACADEMIC_DEPARTMENT, "SR-101", 11:00, 13:00)` | `rejected(ROOM_UNAVAILABLE)`; zero sends; no `Reservation` created (next ID is still `RES-2`) | Unchanged: RES-1 only, every field equal |
 | T-18 | Partial failure, fault double | No reservations; sender is `FailingNotificationSender` | Club requests SR-101 10:00 to 12:00 | `confirmed`, status `FAILED`; no exception escapes; `send` was attempted **exactly once** | One stored: RES-1 (kept despite the failure) |
+| T-39 | Order of checks, both limits broken | Clock at 08:00; `CLUB-ROBOTICS` holds 2 (HALL-1 13:00 to 14:00, LAB-204 15:00 to 16:00) | Club requests SR-101 08:00 to 12:00 (240 min, over 180) | `rejected(QUOTA_REACHED)`, **not** `DURATION_TOO_LONG` (quota is checked first); zero sends | Unchanged (2 stored) |
 
 Off-by-one coverage: club quota 1 / 2 (T-08, T-09); club duration 180 / 181 (T-10, T-11); department quota 4 / 5 (T-12, T-13); department duration 480 / 481 (T-14); clock 07:59 / 08:00 (T-15, T-16); adjacency 12:00 (T-03). Every rejection test (T-02, T-05, T-06, T-09, T-11, T-13 to T-15, T-17) asserts the full state is unchanged.
 

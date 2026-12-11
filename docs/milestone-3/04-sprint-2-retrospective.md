@@ -37,6 +37,7 @@ No feedback on Milestone 2 had been received from the module leader by 2026-12-1
 | Feedback (source) | Resolution | Where |
 |---|---|---|
 | Say which team-filled figures are still pending before submission ([#27 review](https://github.com/aland-gailan/facility-reservation/pull/27#pullrequestreview-6307844427)) | Fixed: every pending figure filled from GitHub measurements or stated as not recorded ([PR #35](https://github.com/aland-gailan/facility-reservation/pull/35)) | `docs/milestone-2/04-sprint-1-retrospective.md` |
+| No test pinned the order "quota before duration" ([#26 review after merge](https://github.com/aland-gailan/facility-reservation/pull/26#pullrequestreview-6308562184)) | Fixed: T-39 added | `docs/milestone-2/03-tdd-and-test-doubles.md` |
 | Approvals were dismissed when given out of order on stacked pull requests (observed on #26 to #33) | Fixed in process: approve and merge one at a time, bottom first | Actions agreed, below |
 
 ## Pull request review records

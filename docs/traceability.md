@@ -32,7 +32,7 @@ Links each backlog item to its acceptance examples, test specifications, design 
 | US-01 | T-01 to T-06 | `FacilityCoordinator.checkAvailability`, `ReservationPeriod.overlaps` | F1, F4 | [M2 03](milestone-2/03-tdd-and-test-doubles.md#aaa-test-specification) |
 | US-02 | T-07, T-17, T-18 | `ReservationResult`, `NotificationSender`, `ReservationNotice`, `NotificationStatus` | F3, F5 | [M2 02](milestone-2/02-interfaces-and-dip.md#notification-failure-policy) |
 | EN-01 | T-15, T-16 (clock); all (repository fake) | `TimeSource`, `ReservationRepository`, `InMemoryReservationRepository` | F1, F8 | [M2 02](milestone-2/02-interfaces-and-dip.md#client-owned-ports) |
-| US-03 | T-08 to T-14 | `BookingPolicy`, `StudentClubPolicy`, `AcademicDepartmentPolicy`, `OrganiserCategory` | F5, F6, F7 | [M2 01](milestone-2/01-smells-and-solid-model.md#policy-contract) |
+| US-03 | T-08 to T-14, T-39 | `BookingPolicy`, `StudentClubPolicy`, `AcademicDepartmentPolicy`, `OrganiserCategory` | F5, F6, F7 | [M2 01](milestone-2/01-smells-and-solid-model.md#policy-contract) |
 | US-04 | T-15, T-16 | `FacilityCoordinator` with `TimeSource` | F8 | [M2 03](milestone-2/03-tdd-and-test-doubles.md#episode-2-past-date-rejection-with-the-injected-clock) |
 
 ## Milestones 3 and 4: changes to tests, classes and faults

@@ -35,7 +35,7 @@ Forces:
 Benefits:
 
 - The footprint is small: 5 existing classes change by about 17 lines, 9 classes are new, every other class is untouched (4.2 footprint).
-- Policies stay pure; the Milestone 2 tests (T-07 to T-18) are unaffected.
+- Policies stay pure; the Milestone 2 tests (T-07 to T-18 and T-39) are unaffected.
 - Rollback is a configuration change; with the flag OFF the system behaves exactly as in Milestone 3 for every category.
 
 Costs:
