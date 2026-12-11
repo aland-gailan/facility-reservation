@@ -88,6 +88,10 @@ docs/milestone-1/02-initial-domain-model.md | ### Valid request
 docs/milestone-1/02-initial-domain-model.md | ### Conflicting request
 docs/milestone-1/02-initial-domain-model.md | ## What this evidence does not show
 
+# Time log
+docs/time-log.md | # Time log
+docs/time-log.md | ## How time is measured
+
 # Milestone 1, Deliverable 1.4
 docs/milestone-1/04-wireframes-and-plan.md | # Milestone 1, Deliverable 1.4: Wireframes and capacity-aware Sprint 1 plan
 docs/milestone-1/04-wireframes-and-plan.md | ## Where each brief requirement is answered

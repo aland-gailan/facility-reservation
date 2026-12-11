@@ -49,6 +49,7 @@ Then read, in this order:
 | `docs/starter/` | The two starter listings we diagnose, and the fault catalogue |
 | `docs/milestone-1/` to `docs/milestone-4/` | One folder per milestone, file names exactly as the briefs suggest |
 | `docs/ai-assistance/` | One AI assistance record (Appendix C.13) per milestone |
+| `docs/time-log.md` | Hours per card, from GitHub timestamps, logged when a card reaches Done |
 | `docs/traceability.md` | Story to acceptance examples, test specifications, classes and starter faults |
 | `scripts/check.sh` | The repository gate, run locally and in CI |
 | `scripts/required-headings.txt` | The files and headings the gate requires |

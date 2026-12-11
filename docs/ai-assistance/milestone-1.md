@@ -60,9 +60,9 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **01 vision card:** review on PR #6 requested one change (scope columns, point 3); accepted. Q1 answer (enquiry answers past periods in Sprint 1) agreed in that review.
 
-**03 backlog card:** TO FILL BY TEAM after review.
+**03 backlog card:** accepted. Shko's approving review of PR #8 (2026-12-11, 20:09 UTC) agreed the points, the order and AQ-05's two cases; Aland kept the points unchanged. The proposed points were therefore accepted without a separate team estimate.
 
-**02 domain model card:** TO FILL BY TEAM after review.
+**02 domain model card:** accepted. Shko's approving review of PR #12 (2026-12-11, 20:33 UTC) checked both compositions, the multiplicities, the conflicting walkthrough, the four new class names, AQ-05 and F2 against the starter.
 
 **04 wireframes and plan card:** TO FILL BY TEAM after review.
 
@@ -71,9 +71,9 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **01 vision card:** the scope table columns now mean "in this slice" and "not in this slice", and each deferred item names its milestone and sprint, following the PR #6 review.
 
-**03 backlog card:** TO FILL BY TEAM after review.
+**03 backlog card:** none to the content. Issue #9 changed "proposed" to "agreed" for the points.
 
-**02 domain model card:** TO FILL BY TEAM after review.
+**02 domain model card:** none.
 
 **04 wireframes and plan card:** TO FILL BY TEAM after review.
 
