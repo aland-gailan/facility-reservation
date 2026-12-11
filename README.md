@@ -67,7 +67,7 @@ Each document arrives through its own pull request. When it is merged, its row h
 | 1 | [docs/milestone-1/02-initial-domain-model.md](docs/milestone-1/02-initial-domain-model.md) | Added (Deliverable 1.2) |
 | 1 | [docs/milestone-1/03-backlog-and-acceptance.md](docs/milestone-1/03-backlog-and-acceptance.md) | Added (Deliverable 1.3) |
 | 1 | `docs/milestone-1/04-wireframes-and-plan.md` | Not yet added |
-| 1 | `docs/milestone-1/05-team-agreements-and-dod.md` | Not yet added |
+| 1 | [docs/milestone-1/05-team-agreements-and-dod.md](docs/milestone-1/05-team-agreements-and-dod.md) | Added (Deliverable 1.5) |
 | 2 | `docs/milestone-2/` | Not started |
 | 3 | `docs/milestone-3/`, `docs/ADR-001-layered-architecture.md` | Not started |
 | 4 | `docs/milestone-4/`, `docs/ADR-002-injected-change-and-flag.md` | Not started |
@@ -78,7 +78,7 @@ Each document arrives through its own pull request. When it is merged, its row h
 - **One card, one branch, one pull request.** Branches are named after the milestone and card, for example `m1/02-domain-model`.
 - Nobody commits directly to `main`. The only commit made on `main` without a pull request is the empty initial commit that created the branch, so the first pull request had a base.
 - Every pull request uses the description headings in `.github/pull_request_template.md` and names the brief section it answers.
-- The teammate who did not write a change reviews it on GitHub before it is merged.
+- The teammate who did not write a change reviews it on GitHub before it is merged. The full policy (board, WIP limit 2 across Building and Review, Definition of Done) is in [05-team-agreements-and-dod.md](docs/milestone-1/05-team-agreements-and-dod.md).
 
 ## Running the checks
 

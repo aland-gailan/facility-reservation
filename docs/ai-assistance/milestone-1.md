@@ -11,6 +11,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **02 domain model card.** Write Milestone 1 Deliverable 1.2: diagnosis of the starter by fault ID, invariants and owners, class diagram, valid and conflicting walkthroughs.
 
+**05 team agreement card.** Write Milestone 1 Deliverable 1.5: Definition of Done (C.4), team agreement (C.7) with the board and WIP policy, and PR review evidence (C.8).
+
 ## Tool and model
 **Starter card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
 
@@ -20,6 +22,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **02 domain model card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
 
+**05 team agreement card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
+
 ## Context given
 **Starter card:** the team's project instructions file (domain decisions, fault list, working rules), the four milestone briefs, and from the textbook: Chapter 2 and its companion (`ReservationCoordinator`), Chapter 4 section 4.7, Chapter 11 and its companion (`OverdueReport`), Appendix C sections C.8 and C.13. Not shown: the textbook's `meta/` folder (the lecturer's private material) and the other team's reference submission.
 
@@ -28,6 +32,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 **03 backlog card:** the briefs, the merged `01-vision-and-scope.md` and starter, and textbook Chapter 3 sections 3.6 to 3.8 and Appendix C.2 and C.3.
 
 **02 domain model card:** the briefs, the merged starter, 01 and 03 documents, and textbook Chapter 2 (sections 2.2, 2.3, 2.6) with its companion listings.
+
+**05 team agreement card:** the briefs, the merged Milestone 1 documents, textbook sections 3.7, 4.5 and 4.6 and Appendix C.4, C.7 and C.8, the Chapter 3 companion's WIP policy, and every review and comment on PRs #2 to #14 as returned by the GitHub API. The WIP limit follows the textbook (team decision, 2026-12-11: "go with what Polla suggests").
 
 ## Output received
 **Starter card**, all in pull request "Sprint 0: starter listings, README and repository gate":
@@ -47,6 +53,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **02 domain model card:** `docs/milestone-1/02-initial-domain-model.md`, class names `ReservationPeriod`, `ReservationResult`, `AvailabilityAnswer`, `RejectionReason` (new) and the redesigned `FacilityCoordinator` and `Reservation`: pending team review. Class names are fixed from here on (they must not change in later milestones).
 
+**05 team agreement card:** `docs/milestone-1/05-team-agreements-and-dod.md`: pending team review. The Definition of Done conditions and the agreement wording were proposed by the assistant.
+
 ## Decision
 **Starter card:** PR #2 was approved and merged by Shko on 2026-12-11 with no changes requested. The approval came after the merge and carried no written findings, so it is not counted as review evidence on its own; `main` was protected afterwards (one approval and both CI checks required before merging).
 
@@ -56,6 +64,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **02 domain model card:** accepted. Shko's approving review of PR #12 (2026-12-11, 20:33 UTC) checked both compositions, the multiplicities, the conflicting walkthrough, the four new class names, AQ-05 and F2 against the starter.
 
+**05 team agreement card:** TO FILL BY TEAM after review.
+
 ## Changes made
 **Starter card:** issue #3. A second reading found that `docs/starter/README.md` claimed "We added no fault that the briefs do not name", which is false for Domain B: several faults come from other parts of the briefs, and F6, F11 and F14 are team additions. The sentence was replaced and a Brief source column added. A reading on `Duration.toMinutes()` truncation was also recorded.
 
@@ -64,6 +74,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 **03 backlog card:** none to the content. Issue #9 changed "proposed" to "agreed" for the points.
 
 **02 domain model card:** none.
+
+**05 team agreement card:** TO FILL BY TEAM after review.
 
 ## Verification
 **Starter card**, run by the assistant on 2026-12-11:
@@ -81,6 +93,8 @@ Independent of the assistant: TO FILL BY TEAM (for example, the reviewer reading
 
 **02 domain model card:** `bash scripts/render-mermaid.sh` rendered both diagrams; the class diagram was also rendered to PNG and inspected. `bash scripts/check.sh` passed. Starter line numbers cited in the diagnosis were checked against the listing. The walkthrough overlap results were checked by hand. Independent of the assistant: TO FILL BY TEAM.
 
+**05 team agreement card:** every review link, verdict and timestamp in the evidence table was taken from `gh api .../reviews` and `.../issues/N/comments`. The AI-drafted marks follow items 7 and 8 above. `bash scripts/render-mermaid.sh` rendered the board diagram; `bash scripts/check.sh` passed. Independent of the assistant: TO FILL BY TEAM.
+
 ## Limits
 **Starter card:** the checks show that the listings compile and that the gate passes and fails as designed. They do not show that the starter is a fair "before" for Domain B; only the team's review against the briefs can show that. No hosted CI result existed when this record was written.
 
@@ -89,3 +103,5 @@ Independent of the assistant: TO FILL BY TEAM (for example, the reviewer reading
 **03 backlog card:** no coordinator or organiser was asked about the order; the points are unconfirmed.
 
 **02 domain model card:** the walkthrough is a hand trace; no code was run.
+
+**05 team agreement card:** the assistant can say which review texts it drafted, but cannot show that the others were written without other help.

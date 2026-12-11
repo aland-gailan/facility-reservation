@@ -91,3 +91,23 @@ docs/milestone-1/02-initial-domain-model.md | ## What this evidence does not sho
 # Time log
 docs/time-log.md | # Time log
 docs/time-log.md | ## How time is measured
+
+# Milestone 1, Deliverable 1.5
+docs/milestone-1/05-team-agreements-and-dod.md | # Milestone 1, Deliverable 1.5: Team agreement, Definition of Done and repository workflow
+docs/milestone-1/05-team-agreements-and-dod.md | ## Where each brief requirement is answered
+docs/milestone-1/05-team-agreements-and-dod.md | ## Definition of Done: Aland and Shko, facility reservation
+docs/milestone-1/05-team-agreements-and-dod.md | ### Applies to
+docs/milestone-1/05-team-agreements-and-dod.md | ### Conditions
+docs/milestone-1/05-team-agreements-and-dod.md | ### Not covered
+docs/milestone-1/05-team-agreements-and-dod.md | ### Ready policy
+docs/milestone-1/05-team-agreements-and-dod.md | ### Agreement and review
+docs/milestone-1/05-team-agreements-and-dod.md | ## Team agreement: Aland and Shko
+docs/milestone-1/05-team-agreements-and-dod.md | ### Where things live
+docs/milestone-1/05-team-agreements-and-dod.md | ### How work moves
+docs/milestone-1/05-team-agreements-and-dod.md | ### Branches and review
+docs/milestone-1/05-team-agreements-and-dod.md | ### Checks
+docs/milestone-1/05-team-agreements-and-dod.md | ### Gaps and unavailable evidence
+docs/milestone-1/05-team-agreements-and-dod.md | ### Review of this agreement
+docs/milestone-1/05-team-agreements-and-dod.md | ## Pull request review evidence
+docs/milestone-1/05-team-agreements-and-dod.md | ### Featured review record: PR #14
+docs/milestone-1/05-team-agreements-and-dod.md | ## What this evidence does not show
