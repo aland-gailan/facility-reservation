@@ -5,11 +5,17 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 ## Task
 **Card: starter listings and repository gate.** Write the two starter listings (`FacilityCoordinator.java`, `LegacyOvertimePenaltyReport.java`) with exactly the faults the Milestone 1 and Milestone 4 briefs name for Domain B, number those faults, and set up the root README, `scripts/check.sh` and `.github/workflows/ci.yml`. The team owns the requirement; the briefs are the authority.
 
+**01 vision card.** Write Milestone 1 Deliverable 1.1: vision, scope boundary table, constraints and assumptions, and two decision notes.
+
 ## Tool and model
 **Starter card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
 
+**01 vision card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
+
 ## Context given
 **Starter card:** the team's project instructions file (domain decisions, fault list, working rules), the four milestone briefs, and from the textbook: Chapter 2 and its companion (`ReservationCoordinator`), Chapter 4 section 4.7, Chapter 11 and its companion (`OverdueReport`), Appendix C sections C.8 and C.13. Not shown: the textbook's `meta/` folder (the lecturer's private material) and the other team's reference submission.
+
+**01 vision card:** the same project instructions and briefs, the merged starter and fault catalogue, and textbook Chapter 4 section 4.1.
 
 ## Output received
 **Starter card**, all in pull request "Sprint 0: starter listings, README and repository gate":
@@ -20,13 +26,19 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 4. `README.md` with the fault tracker: accepted.
 5. `scripts/check.sh`, `scripts/required-headings.txt`, `scripts/render-mermaid.sh`, `.github/workflows/ci.yml`, `.github/pull_request_template.md`: accepted.
 6. A review checklist for PR #2, posted as a comment by Aland's account: used.
-7. The text of Shko's review comment on PR #2 and on the issue #3 pull request: drafted by the assistant at Aland's request, because of the compressed timeline. Shko checks each point against the code and the brief before posting it.
+7. Two review comments for Shko, one for PR #2 and one for PR #4: drafted by the assistant at Aland's request, because of the compressed timeline, for Shko to check against the code and the brief before posting. What happened on 2026-12-11: the text drafted for PR #2 was posted by Shko on PR #4 (19:24 UTC); the text drafted for PR #4 was not posted, and PR #4 was approved with no written comment.
+
+**01 vision card:** `docs/milestone-1/01-vision-and-scope.md` (vision, scope table, constraints C1 to C6, assumptions A1 to A12, open questions Q1 and Q2, DN-1 and DN-2): pending team review.
 
 ## Decision
 **Starter card:** PR #2 was approved and merged by Shko on 2026-12-11 with no changes requested. The approval came after the merge and carried no written findings, so it is not counted as review evidence on its own; `main` was protected afterwards (one approval and both CI checks required before merging).
 
+**01 vision card:** TO FILL BY TEAM after review.
+
 ## Changes made
 **Starter card:** issue #3. A second reading found that `docs/starter/README.md` claimed "We added no fault that the briefs do not name", which is false for Domain B: several faults come from other parts of the briefs, and F6, F11 and F14 are team additions. The sentence was replaced and a Brief source column added. A reading on `Duration.toMinutes()` truncation was also recorded.
+
+**01 vision card:** TO FILL BY TEAM after review.
 
 ## Verification
 **Starter card**, run by the assistant on 2026-12-11:
@@ -38,5 +50,9 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 Independent of the assistant: TO FILL BY TEAM (for example, the reviewer reading each fault against the brief wording).
 
+**01 vision card:** `bash scripts/check.sh` passed on the branch, with the document's headings added to the manifest. Each baseline cell of the scope table was checked against `docs/starter/FacilityCoordinator.java`. Independent of the assistant: TO FILL BY TEAM.
+
 ## Limits
 **Starter card:** the checks show that the listings compile and that the gate passes and fails as designed. They do not show that the starter is a fair "before" for Domain B; only the team's review against the briefs can show that. No hosted CI result existed when this record was written.
+
+**01 vision card:** the assumptions are the team's; none has been confirmed by the module leader.
