@@ -63,7 +63,7 @@ Each document arrives through its own pull request. When it is merged, its row h
 | Milestone | Document | Status |
 |---|---|---|
 | 1 | [docs/milestone-1/01-vision-and-scope.md](docs/milestone-1/01-vision-and-scope.md) | Added (Deliverable 1.1) |
-| 1 | `docs/milestone-1/02-initial-domain-model.md` | Not yet added |
+| 1 | [docs/milestone-1/02-initial-domain-model.md](docs/milestone-1/02-initial-domain-model.md) | Added (Deliverable 1.2) |
 | 1 | [docs/milestone-1/03-backlog-and-acceptance.md](docs/milestone-1/03-backlog-and-acceptance.md) | Added (Deliverable 1.3) |
 | 1 | [docs/milestone-1/04-wireframes-and-plan.md](docs/milestone-1/04-wireframes-and-plan.md) | Added (Deliverable 1.4) |
 | 1 | `docs/milestone-1/05-team-agreements-and-dod.md` | Not yet added |
@@ -99,11 +99,11 @@ The faults are numbered in the [fault catalogue](docs/starter/README.md#fault-ca
 
 | Fault | Starter file | Short description | Milestone 1 | Milestone 2 | Milestone 3 | Milestone 4 |
 |---|---|---|---|---|---|---|
-| F1 | `FacilityCoordinator` | Internal mutable list returned by a public getter | Planned | | | |
-| F2 | `FacilityCoordinator` | `Reservation` has public mutable fields | Planned | | | |
-| F3 | `FacilityCoordinator` | No confirmation value object | Planned | | | |
-| F4 | `FacilityCoordinator` | No interval invariant (equal or reversed start and end accepted) | Planned | | | |
-| F5 | `FacilityCoordinator` | Room rules, quotas, conflicts and console output in one method | | Planned | | |
+| F1 | `FacilityCoordinator` | Internal mutable list returned by a public getter | Fixed in design: [02](docs/milestone-1/02-initial-domain-model.md#diagnosis-of-the-starter) | | | |
+| F2 | `FacilityCoordinator` | `Reservation` has public mutable fields | Fixed in design: [02](docs/milestone-1/02-initial-domain-model.md#diagnosis-of-the-starter) | | | |
+| F3 | `FacilityCoordinator` | No confirmation value object | Fixed in design: [02](docs/milestone-1/02-initial-domain-model.md#diagnosis-of-the-starter) | | | |
+| F4 | `FacilityCoordinator` | No interval invariant (equal or reversed start and end accepted) | Fixed in design: [02](docs/milestone-1/02-initial-domain-model.md#diagnosis-of-the-starter) | | | |
+| F5 | `FacilityCoordinator` | Room rules, quotas, conflicts and console output in one method | Partly, in design: [02](docs/milestone-1/02-initial-domain-model.md#diagnosis-of-the-starter) | Planned | | |
 | F6 | `FacilityCoordinator` | Organiser type is a raw `String` | | Planned | | |
 | F7 | `FacilityCoordinator` | Limits are magic numbers inside `if` branches | | Planned | | |
 | F8 | `FacilityCoordinator` | Calls `LocalDateTime.now()` directly | | Planned | | |

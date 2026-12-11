@@ -9,6 +9,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **03 backlog card.** Write Milestone 1 Deliverable 1.3: epics, ordered backlog with reasons, INVEST check, US-01 story card (C.2), acceptance examples AQ-01 to AQ-05 (C.3); start `docs/traceability.md`.
 
+**02 domain model card.** Write Milestone 1 Deliverable 1.2: diagnosis of the starter by fault ID, invariants and owners, class diagram, valid and conflicting walkthroughs.
+
 **04 wireframes and plan card.** Write Milestone 1 Deliverable 1.4: Views A, B and C, and the C.6 iteration plan for Sprint 1.
 
 ## Tool and model
@@ -18,6 +20,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **03 backlog card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
 
+**02 domain model card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
+
 **04 wireframes and plan card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
 
 ## Context given
@@ -26,6 +30,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 **01 vision card:** the same project instructions and briefs, the merged starter and fault catalogue, and textbook Chapter 4 section 4.1.
 
 **03 backlog card:** the briefs, the merged `01-vision-and-scope.md` and starter, and textbook Chapter 3 sections 3.6 to 3.8 and Appendix C.2 and C.3.
+
+**02 domain model card:** the briefs, the merged starter, 01 and 03 documents, and textbook Chapter 2 (sections 2.2, 2.3, 2.6) with its companion listings.
 
 **04 wireframes and plan card:** the briefs, documents 01 to 03, the domain model in PR #12, textbook Chapter 4 sections 4.2 and 4.4 and Appendix C.6, and the team's figure for Sprint 1: 5 hours each, then 8 hours each (Aland, 2026-12-11).
 
@@ -45,6 +51,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **03 backlog card:** `docs/milestone-1/03-backlog-and-acceptance.md` and `docs/traceability.md`: pending team review. The story points in the backlog were proposed by the assistant, not estimated by the team.
 
+**02 domain model card:** `docs/milestone-1/02-initial-domain-model.md`, class names `ReservationPeriod`, `ReservationResult`, `AvailabilityAnswer`, `RejectionReason` (new) and the redesigned `FacilityCoordinator` and `Reservation`: pending team review. Class names are fixed from here on (they must not change in later milestones).
+
 **04 wireframes and plan card:** `docs/milestone-1/04-wireframes-and-plan.md`: pending team review. The hours available are the team's; the 20% reserve (18% in the first version), the task split and the per-task hours were proposed by the assistant.
 
 ## Decision
@@ -54,6 +62,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **03 backlog card:** TO FILL BY TEAM after review.
 
+**02 domain model card:** TO FILL BY TEAM after review.
+
 **04 wireframes and plan card:** TO FILL BY TEAM after review.
 
 ## Changes made
@@ -62,6 +72,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 **01 vision card:** the scope table columns now mean "in this slice" and "not in this slice", and each deferred item names its milestone and sprint, following the PR #6 review.
 
 **03 backlog card:** TO FILL BY TEAM after review.
+
+**02 domain model card:** TO FILL BY TEAM after review.
 
 **04 wireframes and plan card:** TO FILL BY TEAM after review.
 
@@ -79,6 +91,8 @@ Independent of the assistant: TO FILL BY TEAM (for example, the reviewer reading
 
 **03 backlog card:** `bash scripts/check.sh` passed with the document's 22 headings added to the manifest; each of AQ-01 to AQ-05 was confirmed to carry all five C.3 headings (`grep -cx`). The overlap claims in AQ-02, AQ-03 and AQ-05 were checked by hand against the rule start-before-other-end. Independent of the assistant: TO FILL BY TEAM.
 
+**02 domain model card:** `bash scripts/render-mermaid.sh` rendered both diagrams; the class diagram was also rendered to PNG and inspected. `bash scripts/check.sh` passed. Starter line numbers cited in the diagnosis were checked against the listing. The walkthrough overlap results were checked by hand. Independent of the assistant: TO FILL BY TEAM.
+
 **04 wireframes and plan card:** the capacity arithmetic (16.0, 3.2, 12.8, 10.0, 2.8, and per person) was summed by hand row by row, again after the change to 8 hours each. Every ASCII wireframe line was checked to be the same width. `bash scripts/check.sh` fails on this branch only for the two links to `02-initial-domain-model.md`, which is in PR #12 and not yet merged. Independent of the assistant: TO FILL BY TEAM.
 
 ## Limits
@@ -87,5 +101,7 @@ Independent of the assistant: TO FILL BY TEAM (for example, the reviewer reading
 **01 vision card:** the assumptions are the team's; none has been confirmed by the module leader.
 
 **03 backlog card:** no coordinator or organiser was asked about the order; the points are unconfirmed.
+
+**02 domain model card:** the walkthrough is a hand trace; no code was run.
 
 **04 wireframes and plan card:** the per-task hours are forecasts proposed by the assistant, not the team's own estimate until the review confirms them.
