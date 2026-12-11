@@ -174,7 +174,7 @@ The hours available are the team's own figures, given on 2026-12-11 (first 5.0 e
 
 ### Forecast work
 
-The first four rows are the slice tasks the brief names, for US-01. The fifth is the rest of Milestone 2, which happens in the same sprint but outside this slice (see the [scope table](01-vision-and-scope.md#scope-boundary)).
+The first four rows are the slice tasks the brief names, for US-01. The rows after the slice subtotal are the rest of Milestone 2, which happens in the same sprint but outside this slice (see the [scope table](01-vision-and-scope.md#scope-boundary)). They are broken down by Milestone 2 deliverable (2.1 to 2.4), following the PR #14 review, which found a single 5.0-hour line optimistic. Each row counts both the author's and the reviewer's time.
 
 | Work | Aland | Shko | Person-hours |
 |---|---:|---:|---:|
@@ -183,14 +183,23 @@ The first four rows are the slice tasks the brief names, for US-01. The fifth is
 | AAA test specification: T-01 to T-06 (Arrange, Act, Assert, State afterwards) with the in-memory fake | 1.0 | 0.5 | 1.5 |
 | Peer PR review and walkthrough rehearsal: review every slice pull request, rehearse the US-01 part of the walkthrough | 0.5 | 1.0 | 1.5 |
 | **Slice subtotal (US-01)** | **3.0** | **2.0** | **5.0** |
-| Rest of Milestone 2 outside the slice: policy split, contracts, ports, composition root, the two Red-Green-Refactor episodes, remaining test specifications, Sprint 1 review and retrospective | 2.5 | 2.5 | 5.0 |
-| **Selected work** | **5.5** | **4.5** | **10.0** |
+| 2.1 Change pressures and smells: at least four of each, by fault ID (Shko writes, Aland reviews) | 0.0 | 0.5 | 0.5 |
+| 2.1 Before and after class diagrams, responsibility table, `BookingPolicy` split, where we stopped abstracting | 0.5 | 0.5 | 1.0 |
+| 2.1 Policy contract (preconditions, postconditions, invariants) and one LSP violation | 0.25 | 0.25 | 0.5 |
+| 2.2 Narrow client-owned interfaces (notification, clock, storage) against a fat interface | 0.25 | 0.25 | 0.5 |
+| 2.2 Notification failure policy, composition root listing and wiring diagram | 0.5 | 0.25 | 0.75 |
+| 2.3 Two Red-Green-Refactor episodes (adjacent availability; past date with the injected clock) | 0.5 | 0.25 | 0.75 |
+| 2.3 Remaining AAA specifications from T-07 (exact limits, off-by-one, past date, state unchanged) and the test doubles table | 0.75 | 0.5 | 1.25 |
+| 2.4 Sprint 1 review: board, actual against forecast, Sprint 2 forecast, PR review records, retrospective (C.12) | 0.25 | 0.5 | 0.75 |
+| Milestone 2 walkthrough notes and full rehearsal | 0.25 | 0.25 | 0.5 |
+| **Rest of Milestone 2 subtotal** | **3.25** | **3.25** | **6.5** |
+| **Selected work** | **6.25** | **5.25** | **11.5** |
 
-Selected work: 10.0. Unallocated: 2.8 (12.8 minus 10.0).
+Selected work: 11.5. Unallocated: 1.3 (12.8 minus 11.5).
 
-Per person: Aland 6.4 minus 5.5 leaves 0.9; Shko 6.4 minus 4.5 leaves 1.9. Shko holds more of the buffer, so that review never waits for spare time.
+Per person: Aland 6.4 minus 6.25 leaves 0.15; Shko 6.4 minus 5.25 leaves 1.15. Shko holds more of the buffer, so that review never waits for spare time, and writes the smell analysis himself so that the work is not all drafted on one side.
 
-The unallocated 2.8 hours are a buffer for uncertainty, not room for another feature. These person-hours are estimated on their own; they are not converted from the story points in `03`.
+The unallocated 1.3 hours are a buffer for uncertainty, not room for another feature. These person-hours are estimated on their own; they are not converted from the story points in `03`.
 
 ### Calendar and skill constraints
 
@@ -201,7 +210,7 @@ The unallocated 2.8 hours are a buffer for uncertainty, not room for another fea
 ### When to replan
 
 - If any slice task takes more than 1.5 times its forecast, or the buffer is used up before the slice is reviewed, both of us stop and decide together what complete, useful outcome still fits.
-- **The main risk is the 5.0 hours for the rest of Milestone 2.** It assumes the assistant drafts and we review, as in Sprint 0 (see `docs/time-log.md`), and Milestone 2 has more documents than Milestone 1. If the first two Milestone 2 documents together take more than 2.0 hours, we use the buffer for the remaining Milestone 2 cards, and if that runs out we tell the module leader what is incomplete rather than hiding it.
+- **The main risk is the 6.5 hours for the rest of Milestone 2**, broken down by deliverable above. It assumes the assistant drafts and we review, as in Sprint 0 (see `docs/time-log.md`). The buffer is now only 1.3 hours, so we check after every Milestone 2 card: if the rows done so far have used more than their forecast plus half the buffer, we stop and decide which Milestone 2 card to cut back, and we tell the module leader what is incomplete rather than hiding it.
 - If a review requests changes twice on the same pull request, that card's estimate is reviewed before the next card starts.
 - Decided by: Aland and Shko together.
 
@@ -209,4 +218,4 @@ The unallocated 2.8 hours are a buffer for uncertainty, not room for another fea
 
 - No screen exists. The wireframes are sketches of intended behaviour; nothing here shows that an interface was built or tested with a user.
 - The hours available are the team's own figures. The forecast is a plan, not a measurement; actual hours will be compared with it in Milestone 2 using `docs/time-log.md`.
-- The 5.0 hours for the rest of Milestone 2 are an assumption based on Sprint 0's AI-assisted pace, which may not hold for harder documents.
+- The 6.5 hours for the rest of Milestone 2 are an assumption based on Sprint 0's AI-assisted pace, which may not hold for harder documents.
