@@ -76,6 +76,18 @@ docs/milestone-1/03-backlog-and-acceptance.md | ## What this evidence does not s
 # Traceability
 docs/traceability.md | # Traceability
 
+# Milestone 1, Deliverable 1.2
+docs/milestone-1/02-initial-domain-model.md | # Milestone 1, Deliverable 1.2: Initial object-oriented domain model and encapsulation fix
+docs/milestone-1/02-initial-domain-model.md | ## Where each brief requirement is answered
+docs/milestone-1/02-initial-domain-model.md | ## Diagnosis of the starter
+docs/milestone-1/02-initial-domain-model.md | ## Invariants and their owners
+docs/milestone-1/02-initial-domain-model.md | ## Class diagram
+docs/milestone-1/02-initial-domain-model.md | ### Reading the relationships
+docs/milestone-1/02-initial-domain-model.md | ## Scenario walkthrough
+docs/milestone-1/02-initial-domain-model.md | ### Valid request
+docs/milestone-1/02-initial-domain-model.md | ### Conflicting request
+docs/milestone-1/02-initial-domain-model.md | ## What this evidence does not show
+
 # Time log
 docs/time-log.md | # Time log
 docs/time-log.md | ## How time is measured
