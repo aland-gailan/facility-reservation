@@ -107,3 +107,16 @@ docs/milestone-1/04-wireframes-and-plan.md | ### Forecast work
 docs/milestone-1/04-wireframes-and-plan.md | ### Calendar and skill constraints
 docs/milestone-1/04-wireframes-and-plan.md | ### When to replan
 docs/milestone-1/04-wireframes-and-plan.md | ## What this evidence does not show
+
+# Milestone 1, evidence note (C.9)
+docs/milestone-1/evidence-note.md | # Evidence note: Aland and Shko, 2026-12-11
+docs/milestone-1/evidence-note.md | ## Repository and baseline revision
+docs/milestone-1/evidence-note.md | ## Implemented behaviour
+docs/milestone-1/evidence-note.md | ## Local environment and command
+docs/milestone-1/evidence-note.md | ## Local check result
+docs/milestone-1/evidence-note.md | ## Hosted passing run
+docs/milestone-1/evidence-note.md | ## Deliberate failure
+docs/milestone-1/evidence-note.md | ## Restored pass
+docs/milestone-1/evidence-note.md | ## Independent review
+docs/milestone-1/evidence-note.md | ## Unresolved questions
+docs/milestone-1/evidence-note.md | ## Known limitations
