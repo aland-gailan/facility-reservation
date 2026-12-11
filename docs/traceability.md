@@ -43,7 +43,7 @@ Links each backlog item to its acceptance examples, test specifications, design 
 | Legacy directory | BT-09 to BT-12 | `OrganiserDirectory`, `LegacyDirectoryAdapter`, `HttpLegacyDirectoryClient` | F6 (category from a trusted source) | [M3 01](milestone-3/01-adapter-and-creational-patterns.md#translation-and-failure-contract) |
 | Layering (ADR-001) | check 6 in `scripts/check.sh` | all, by package | none | [M3 03](milestone-3/03-layered-package-architecture.md#permitted-dependency-matrix) |
 | Legacy report | CH-01 to CH-12 | `OvertimePenaltyCalculator`, `OvertimeReportFormatter` (after step 7) | F9 to F16, SD-01 | [M4 01](milestone-4/01-legacy-characterisation-and-seam.md#characterisation-test-table) |
-| CR-01 External guests (ADR-002) | BT-01 to BT-08, J-1 to J-4 | `ExternalGuestPolicy`, `ApprovalGate`, `GuestClearanceGate`, `ClearanceRegister`, `FileClearanceRegisterAdapter`, `FeatureFlags` | SD-01 must be decided before the flag is ON | [M4 03](milestone-4/03-boundary-tests-flag-and-cicd.md#end-to-end-journeys) |
+| CR-01 External guests (ADR-002) | BT-01 to BT-08, BT-13, J-1 to J-4 | `ExternalGuestPolicy`, `ApprovalGate`, `GuestClearanceGate`, `ClearanceRegister`, `FileClearanceRegisterAdapter`, `FeatureFlags` | SD-01 must be decided before the flag is ON | [M4 03](milestone-4/03-boundary-tests-flag-and-cicd.md#end-to-end-journeys) |
 
 ## Decisions and assumptions
 

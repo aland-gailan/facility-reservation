@@ -279,3 +279,70 @@ docs/milestone-4/04-sprint-3-retrospective.md | ### Process note
 docs/milestone-4/04-sprint-3-retrospective.md | ### Actions agreed
 docs/milestone-4/04-sprint-3-retrospective.md | ### Last retrospective's actions
 docs/milestone-4/04-sprint-3-retrospective.md | ## What this evidence does not show
+
+# Audit additions
+docs/milestone-2/04-sprint-1-retrospective.md | # Milestone 2, Deliverable 2.4: Sprint 1 review, pull request evidence and retrospective
+docs/milestone-2/04-sprint-1-retrospective.md | ## Where each brief requirement is answered
+docs/milestone-2/04-sprint-1-retrospective.md | ## Workboard
+docs/milestone-2/04-sprint-1-retrospective.md | ## Actual against forecast
+docs/milestone-2/04-sprint-1-retrospective.md | ## Sprint 2 forecast
+docs/milestone-2/04-sprint-1-retrospective.md | ## Milestone 1 feedback
+docs/milestone-2/04-sprint-1-retrospective.md | ## Pull request review records
+docs/milestone-2/04-sprint-1-retrospective.md | ## Retrospective: Aland and Shko, Sprint 1
+docs/milestone-2/04-sprint-1-retrospective.md | ### Period and evidence brought
+docs/milestone-2/04-sprint-1-retrospective.md | ### What the evidence shows
+docs/milestone-2/04-sprint-1-retrospective.md | ### Process note
+docs/milestone-2/04-sprint-1-retrospective.md | ### Actions agreed
+docs/milestone-2/04-sprint-1-retrospective.md | ### Last retrospective's actions
+docs/milestone-2/04-sprint-1-retrospective.md | ## What this evidence does not show
+docs/milestone-3/04-sprint-2-retrospective.md | # Milestone 3, Deliverable 3.4: Pull request reviews and Sprint 2 retrospective
+docs/milestone-3/04-sprint-2-retrospective.md | ## Where each brief requirement is answered
+docs/milestone-3/04-sprint-2-retrospective.md | ## Workboard and Sprint 2 tracking
+docs/milestone-3/04-sprint-2-retrospective.md | ## Milestone 2 feedback
+docs/milestone-3/04-sprint-2-retrospective.md | ## Pull request review records
+docs/milestone-3/04-sprint-2-retrospective.md | ## Deliberate dependency violation
+docs/milestone-3/04-sprint-2-retrospective.md | ## Retrospective: Aland and Shko, Sprint 2
+docs/milestone-3/04-sprint-2-retrospective.md | ### Period and evidence brought
+docs/milestone-3/04-sprint-2-retrospective.md | ### What the evidence shows
+docs/milestone-3/04-sprint-2-retrospective.md | ### Process note
+docs/milestone-3/04-sprint-2-retrospective.md | ### Actions agreed
+docs/milestone-3/04-sprint-2-retrospective.md | ### Last retrospective's actions
+docs/milestone-3/04-sprint-2-retrospective.md | ## What this evidence does not show
+docs/milestone-4/04-sprint-3-retrospective.md | # Milestone 4: Pull request reviews and Sprint 3 retrospective
+docs/milestone-4/04-sprint-3-retrospective.md | ## Where each brief requirement is answered
+docs/milestone-4/04-sprint-3-retrospective.md | ## Workboard and Sprint 3 tracking
+docs/milestone-4/04-sprint-3-retrospective.md | ## Milestone 3 feedback
+docs/milestone-4/04-sprint-3-retrospective.md | ## Pull request review records
+docs/milestone-4/04-sprint-3-retrospective.md | ## Retrospective: Aland and Shko, Sprint 3
+docs/milestone-4/04-sprint-3-retrospective.md | ### Period and evidence brought
+docs/milestone-4/04-sprint-3-retrospective.md | ### What the evidence shows
+docs/milestone-4/04-sprint-3-retrospective.md | ### Process note
+docs/milestone-4/04-sprint-3-retrospective.md | ### Actions agreed
+docs/milestone-4/04-sprint-3-retrospective.md | ### Last retrospective's actions
+docs/milestone-4/04-sprint-3-retrospective.md | ## What this evidence does not show
+docs/milestone-4/02-flow-metrics-and-change-impact.md | # Milestone 4, Deliverable 4.2: Flow metrics and change-impact analysis
+docs/milestone-4/02-flow-metrics-and-change-impact.md | ## Where each brief requirement is answered
+docs/milestone-4/02-flow-metrics-and-change-impact.md | ## Measurement contract
+docs/milestone-4/02-flow-metrics-and-change-impact.md | ## Flow metrics
+docs/milestone-4/02-flow-metrics-and-change-impact.md | ## How velocity and commit counts mislead
+docs/milestone-4/02-flow-metrics-and-change-impact.md | ## CR-01 assumptions
+docs/milestone-4/02-flow-metrics-and-change-impact.md | ## Why a separate ApprovalGate
+docs/milestone-4/02-flow-metrics-and-change-impact.md | ## Change footprint
+docs/milestone-4/02-flow-metrics-and-change-impact.md | ### UML class and package footprint
+docs/milestone-4/02-flow-metrics-and-change-impact.md | ## What this evidence does not show
+docs/ADR-001-layered-architecture.md | # ADR-001: Four-layer packages with domain-owned ports
+docs/ADR-001-layered-architecture.md | ## Context
+docs/ADR-001-layered-architecture.md | ## Decision
+docs/ADR-001-layered-architecture.md | ## Alternatives considered
+docs/ADR-001-layered-architecture.md | ## Consequences
+docs/ADR-001-layered-architecture.md | ## Validation and review
+docs/ADR-001-layered-architecture.md | ## Revisit triggers
+docs/ADR-001-layered-architecture.md | ## What this evidence does not show
+docs/ADR-002-injected-change-and-flag.md | # ADR-002: External guest clearance as a separate ApprovalGate, behind a default-off flag
+docs/ADR-002-injected-change-and-flag.md | ## Context
+docs/ADR-002-injected-change-and-flag.md | ## Decision
+docs/ADR-002-injected-change-and-flag.md | ## Alternatives considered
+docs/ADR-002-injected-change-and-flag.md | ## Consequences
+docs/ADR-002-injected-change-and-flag.md | ## Validation and review
+docs/ADR-002-injected-change-and-flag.md | ## Revisit triggers
+docs/ADR-002-injected-change-and-flag.md | ## What this evidence does not show

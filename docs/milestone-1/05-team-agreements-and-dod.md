@@ -158,11 +158,11 @@ Whether the plan was believable. The estimate for the rest of Milestone 2 was a 
 
 #### Limits
 
-The breakdown is still a forecast. Whether 6.5 hours is enough will only be known from the Sprint 1 time log.
+The breakdown is still a forecast. Whether 6.5 hours is enough will only be known from the Sprint 1 time log. (Later reduced to 6.0 when the walkthrough row was removed; the Sprint 1 actuals are in the Milestone 2 Sprint 1 review.)
 
 ## What this evidence does not show
 
-- The Definition of Done and the team agreement are agreed by approving this pull request; until then they are a proposal.
+- The Definition of Done and the team agreement were agreed when Shko approved [PR #16](https://github.com/aland-gailan/facility-reservation/pull/16) (merged 2026-12-11 21:23 UTC). No separate meeting record exists.
 - Several review texts were drafted or assisted by AI (marked above: three AI-drafted, two AI-assisted). They show that Shko checked and posted the points, not that he found them unaided. Labels rest on what the assistant drafted and what Shko reported; nobody can show that an unmarked review had no other help.
 - The deliberate failure showed one kind of gate failure (a missing heading) on hosted CI, not every kind.
 - No code was run. The checks verify the structure of the documents, not the correctness of the design.

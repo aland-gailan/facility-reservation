@@ -11,6 +11,7 @@ Domain B: University Room and Facility Reservation System. Sprint 1. Textbook al
 | Sprint 2 forecast | [Sprint 2 forecast](#sprint-2-forecast) |
 | At least two PR reviews that checked SOLID contracts or AAA completeness and found a concrete improvement (C.8) | [Pull request review records](#pull-request-review-records) |
 | Sprint 1 retrospective (C.12) with one improvement for Sprint 2 | [Retrospective](#retrospective-aland-and-shko-sprint-1) |
+| Milestone 1 feedback resolved (rubric criterion 5) | [Milestone 1 feedback](#milestone-1-feedback) |
 
 ## Workboard
 
@@ -23,7 +24,7 @@ Sprint 1 was one compressed working session on 2026-12-12 (constraint C3). Its c
 
 Definition of Done: the ten conditions in [`05-team-agreements-and-dod.md`](../milestone-1/05-team-agreements-and-dod.md#conditions). A card is Done only when reviewed, green and merged; both cards reached Done. (Times are UTC; in Erbil it was already 2026-12-12.)
 
-**WIP exception.** To meet the deadline, the Milestone 2, 3 and 4 pull requests were opened in one session and are in Review together, above the limit of 2. This is a deliberate break of our own agreement, recorded here rather than hidden.
+**WIP exception.** To meet the deadline, the Milestone 2, 3 and 4 pull requests were opened in one session and were in Review together, above the limit of 2. This is a deliberate break of our own agreement, recorded here rather than hidden.
 
 ## Actual against forecast
 
@@ -50,6 +51,18 @@ Sprint 2 is Milestone 3. Proposed by the assistant and kept by Aland. Measured a
 | 3.3 Packages, matrix, principles, entities and value objects, dependency check and its deliberate failure | 0.75 | 0.5 | 1.25 |
 | 3.4 ADR-001, review records, retrospective | 0.25 | 0.5 | 0.75 |
 | **Total** | **2.25** | **1.75** | **4.0** |
+
+## Milestone 1 feedback
+
+No feedback on Milestone 1 had been received from the module leader by 2026-12-12 (confirmed by Aland). The feedback the team did receive came from the Milestone 1 pull request reviews; each point and what happened to it:
+
+| Feedback (source) | Resolution | Where |
+|---|---|---|
+| Scope table columns did not separate "in this slice" from "not in this slice" ([PR #6 review](https://github.com/aland-gailan/facility-reservation/pull/6)) | Fixed: columns renamed, each deferred item names its milestone and sprint | `docs/milestone-1/01-vision-and-scope.md`, scope table |
+| The time log hid that review time includes AI-assisted reviewing ([PR #10 review](https://github.com/aland-gailan/facility-reservation/pull/10)) | Fixed: "Known distortions" section added | `docs/time-log.md` |
+| One 5.0-hour line for the rest of Milestone 2 was optimistic ([PR #14 review](https://github.com/aland-gailan/facility-reservation/pull/14)) | Fixed: split into one row per deliverable (now 6.0 h) | `docs/milestone-1/04-wireframes-and-plan.md` |
+| Reviews of PR #8 and PR #14 were AI-assisted and should say so ([PR #16 review](https://github.com/aland-gailan/facility-reservation/pull/16)) | Fixed: marked in the evidence table, time log and AI record | `docs/milestone-1/05-team-agreements-and-dod.md` |
+| The class diagram text was too small in the PDF (found in the PDF check) | Fixed: diagram laid out top to bottom ([PR #21](https://github.com/aland-gailan/facility-reservation/pull/21)) | `docs/milestone-1/02-initial-domain-model.md` |
 
 ## Pull request review records
 

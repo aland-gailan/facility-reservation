@@ -48,10 +48,16 @@ Still unsolved: SD-01 (the legacy report charges an unknown category 1.00 per mi
 
 ## Validation and review
 
-Verification: specified by BT-01 to BT-12 (real file adapter, real HTTP client against a stub server) and journeys J-1 to J-4, including the corrupted-register journey that must fail closed; the new dependencies are rows in `docs/architecture/dependencies.csv` and pass check 6. Review: Shko approved the Milestone 4 pull request ([#33](https://github.com/aland-gailan/facility-reservation/pull/33), 23:14 UTC on 2026-12-11) without written text, then posted a [review after merge](https://github.com/aland-gailan/facility-reservation/pull/33#pullrequestreview-6308328403) (23:29 UTC, AI-assisted in drafting) that checked the flag-before-gate order and the real adapters in BT-01 to BT-12; it found no test for a clearance that expires on the booking date. Recorded by the assistant from GitHub data at Aland's request, 2026-12-12.
+Verification: specified by BT-01 to BT-13 (real file adapter, real HTTP client against a stub server) and journeys J-1 to J-4, including the corrupted-register journey that must fail closed; the new dependencies are rows in `docs/architecture/dependencies.csv` and pass check 6. Review: Shko approved the Milestone 4 pull request ([#33](https://github.com/aland-gailan/facility-reservation/pull/33), 23:14 UTC on 2026-12-11) without written text, then posted a [review after merge](https://github.com/aland-gailan/facility-reservation/pull/33#pullrequestreview-6308328403) (23:29 UTC, AI-assisted in drafting) that checked the flag-before-gate order and the real adapters in BT-01 to BT-12 (BT-13 was added because of its finding); it found no test for a clearance that expires on the booking date. Recorded by the assistant from GitHub data at Aland's request, 2026-12-12.
 
 ## Revisit triggers
 
 - The requirement owner decides on SD-01, or on guest penalties.
 - Guest booking becomes permanent: retire the flag (plan in 4.3).
 - The register moves from a file to a service: replace the adapter; the gate and port stay.
+
+## What this evidence does not show
+
+- The gate, register adapter and flag are designed, not built; BT-01 to BT-13 and J-1 to J-4 are specifications that have never run.
+- The footprint line counts are estimates from the design listings.
+- SD-01 is still open, so the full cost of letting guests book (penalties) is not known.

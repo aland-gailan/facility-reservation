@@ -57,3 +57,8 @@ Verification: `scripts/check.sh` check 6 passes on `dependencies.csv`, and it fa
 - A second front end (for example a web API) is added: check whether `application` should split by use case.
 - Real code is written: replace the CSV check with an import check (for example ArchUnit) on the same matrix.
 - A package's instability or the CSV row count grows enough that the CSV is no longer kept up to date in reviews.
+
+## What this evidence does not show
+
+- No code exists, so no compiler or import checker enforces the layers; check 6 checks the CSV, and the CSV is only as complete as the team keeps it.
+- Package metrics (I, A) are computed from the CSV rows, not from real imports.
