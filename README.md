@@ -49,6 +49,7 @@ Then read, in this order:
 | `docs/starter/` | The two starter listings we diagnose, and the fault catalogue |
 | `docs/milestone-1/` to `docs/milestone-4/` | One folder per milestone, file names exactly as the briefs suggest |
 | `docs/ai-assistance/` | One AI assistance record (Appendix C.13) per milestone |
+| `docs/traceability.md` | Story to acceptance examples, test specifications, classes and starter faults |
 | `scripts/check.sh` | The repository gate, run locally and in CI |
 | `scripts/required-headings.txt` | The files and headings the gate requires |
 | `scripts/render-mermaid.sh` | Renders every Mermaid diagram, so a diagram that does not parse fails CI |
@@ -63,7 +64,7 @@ Each document arrives through its own pull request. When it is merged, its row h
 |---|---|---|
 | 1 | [docs/milestone-1/01-vision-and-scope.md](docs/milestone-1/01-vision-and-scope.md) | Added (Deliverable 1.1) |
 | 1 | `docs/milestone-1/02-initial-domain-model.md` | Not yet added |
-| 1 | `docs/milestone-1/03-backlog-and-acceptance.md` | Not yet added |
+| 1 | [docs/milestone-1/03-backlog-and-acceptance.md](docs/milestone-1/03-backlog-and-acceptance.md) | Added (Deliverable 1.3) |
 | 1 | `docs/milestone-1/04-wireframes-and-plan.md` | Not yet added |
 | 1 | `docs/milestone-1/05-team-agreements-and-dod.md` | Not yet added |
 | 2 | `docs/milestone-2/` | Not started |
