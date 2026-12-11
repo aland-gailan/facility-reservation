@@ -105,6 +105,35 @@ EOF
 [ "$broken" -eq 0 ] && pass "every relative link resolves"
 
 # ---------------------------------------------------------------------------
+# 6. Architecture dependency check (Milestone 3). Every row of
+# docs/architecture/dependencies.csv must be allowed by the permitted-dependency
+# matrix in docs/milestone-3/03-layered-package-architecture.md:
+#   ui -> application, domain; ui -> infrastructure only from FacilityReservationApp
+#   application -> domain;  infrastructure -> domain;  domain -> domain only.
+# Same-package rows are always allowed.
+deps=docs/architecture/dependencies.csv
+if [ -f "$deps" ]; then
+  bad=0
+  while IFS=, read -r from_class from_pkg to_class to_pkg; do
+    [ "$from_class" = "from_class" ] && continue
+    [ -n "$from_class" ] || continue
+    case "$from_pkg" in ui|application|domain|infrastructure) ;; *) fail "$deps: unknown package '$from_pkg' for $from_class"; bad=$((bad + 1)); continue ;; esac
+    case "$to_pkg" in ui|application|domain|infrastructure) ;; *) fail "$deps: unknown package '$to_pkg' for $to_class"; bad=$((bad + 1)); continue ;; esac
+    [ "$from_pkg" = "$to_pkg" ] && continue
+    allowed=no
+    case "$from_pkg>$to_pkg" in
+      "ui>application"|"ui>domain"|"application>domain"|"infrastructure>domain") allowed=yes ;;
+      "ui>infrastructure") [ "$from_class" = "FacilityReservationApp" ] && allowed=yes ;;
+    esac
+    if [ "$allowed" = no ]; then
+      fail "forbidden dependency: $from_class ($from_pkg) -> $to_class ($to_pkg)"
+      bad=$((bad + 1))
+    fi
+  done < "$deps"
+  [ "$bad" -eq 0 ] && pass "every dependency in $deps is permitted by the package matrix"
+fi
+
+# ---------------------------------------------------------------------------
 echo
 if [ "$failures" -eq 0 ]; then
   echo "PASS: all repository checks passed."
