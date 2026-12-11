@@ -95,6 +95,12 @@ Each document arrives through its own pull request. When it is merged, its row h
 
 CI (`.github/workflows/ci.yml`) runs both scripts on every pull request and on every push to `main`, as two jobs: **Repository gate** and **Render Mermaid diagrams**. The rendered SVGs are kept as a run artefact.
 
+## Building the Moodle PDF
+
+`bash scripts/build-pdf.sh 1` builds `submissions/SE506-Milestone-1-Domain-B.pdf` from the checked-out commit: a cover (title, module, team, repository link, commit), a contents list with page numbers, every Milestone 1 document with its Mermaid diagrams rendered, and appendices (this README, the starter listings and catalogue, traceability, time log, AI record). Links point inside the PDF where the target is included, otherwise to GitHub at the same commit. A very wide diagram gets its own page, turned sideways.
+
+It needs Node.js 20, Google Chrome's headless build (installed by Puppeteer) and `python3` with PyMuPDF, which reads the page numbers for the contents list. The first run installs `marked`, `mermaid` and `puppeteer` into `.pdf-tools/`, which is ignored by Git and by `scripts/check.sh`. Add `--draft` to mark a build that is not from `main`. The PDF is a package of the repository at one commit; the repository remains the main submission.
+
 ## Fault tracker
 
 The faults are numbered in the [fault catalogue](docs/starter/README.md#fault-catalogue). This table shows where each one is planned to be addressed and, once a pull request is merged, where it was addressed. "Planned" is an intention, not evidence.
