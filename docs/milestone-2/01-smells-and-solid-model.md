@@ -65,7 +65,43 @@ classDiagram
 
 ## After: the Sprint 1 design
 
-The Milestone 1 model (`02-initial-domain-model.md`) is kept: `FacilityCoordinator`, `Reservation`, `ReservationPeriod`, `ReservationResult` and the two enumerations keep their names. Sprint 1 adds the policy split (this document) and three narrow ports ([02-interfaces-and-dip.md](02-interfaces-and-dip.md)).
+Parameter types are left out of the diagram to keep it readable; they are in the listings below and in [02-interfaces-and-dip.md](02-interfaces-and-dip.md). The Milestone 1 model (`02-initial-domain-model.md`) is kept: `FacilityCoordinator`, `Reservation`, `ReservationPeriod`, `ReservationResult` and the two enumerations keep their names. Sprint 1 adds the policy split (this document) and three narrow ports ([02-interfaces-and-dip.md](02-interfaces-and-dip.md)).
+
+**Diagram A: the policy split (SRP, OCP).**
+
+```mermaid
+classDiagram
+    direction TB
+    class FacilityCoordinator {
+        -Map~OrganiserCategory,BookingPolicy~ policies
+        +reserve(organiserId, category, roomId, start, end) ReservationResult
+    }
+    class BookingPolicy {
+        <<interface>>
+        +check(period, activeReservations) Optional~RejectionReason~
+    }
+    class StudentClubPolicy {
+        -int MAX_ACTIVE = 2
+        -long MAX_MINUTES = 180
+        +check(period, activeReservations) Optional~RejectionReason~
+    }
+    class AcademicDepartmentPolicy {
+        -int MAX_ACTIVE = 5
+        -long MAX_MINUTES = 480
+        +check(period, activeReservations) Optional~RejectionReason~
+    }
+    class OrganiserCategory {
+        <<enumeration>>
+        STUDENT_CLUB
+        ACADEMIC_DEPARTMENT
+    }
+    BookingPolicy <|.. StudentClubPolicy
+    BookingPolicy <|.. AcademicDepartmentPolicy
+    FacilityCoordinator --> "1..*" BookingPolicy : selects by category
+    FacilityCoordinator ..> OrganiserCategory : map key
+```
+
+**Diagram B: the coordinator, its ports and the domain model (DIP).**
 
 ```mermaid
 classDiagram
@@ -74,48 +110,10 @@ classDiagram
         -ReservationRepository repository
         -TimeSource timeSource
         -NotificationSender notifications
-        -Map~OrganiserCategory, BookingPolicy~ policies
-        +FacilityCoordinator(ReservationRepository, TimeSource, NotificationSender, Map~OrganiserCategory, BookingPolicy~)
-        +checkAvailability(String roomId, LocalDateTime start, LocalDateTime end) AvailabilityAnswer
-        +reserve(String organiserId, OrganiserCategory category, String roomId, LocalDateTime start, LocalDateTime end) ReservationResult
+        +FacilityCoordinator(repository, timeSource, notifications, policies)
+        +checkAvailability(roomId, start, end) AvailabilityAnswer
+        +reserve(organiserId, category, roomId, start, end) ReservationResult
         +reservations() List~Reservation~
-    }
-    class BookingPolicy {
-        <<interface>>
-        +check(ReservationPeriod period, int activeReservations) Optional~RejectionReason~
-    }
-    class StudentClubPolicy {
-        -int MAX_ACTIVE = 2
-        -long MAX_MINUTES = 180
-        +check(ReservationPeriod period, int activeReservations) Optional~RejectionReason~
-    }
-    class AcademicDepartmentPolicy {
-        -int MAX_ACTIVE = 5
-        -long MAX_MINUTES = 480
-        +check(ReservationPeriod period, int activeReservations) Optional~RejectionReason~
-    }
-    class OrganiserCategory {
-        <<enumeration>>
-        STUDENT_CLUB
-        ACADEMIC_DEPARTMENT
-    }
-    class Reservation {
-        -String id
-        -String organiserId
-        -OrganiserCategory category
-        -String roomId
-        -ReservationPeriod period
-        +conflictsWith(String roomId, ReservationPeriod other) boolean
-    }
-    class ReservationPeriod {
-        -LocalDateTime start
-        -LocalDateTime end
-        +overlaps(ReservationPeriod other) boolean
-        +durationInMinutes() long
-    }
-    class ReservationResult {
-        +confirmed(Reservation r, NotificationStatus s)$ ReservationResult
-        +rejected(RejectionReason reason)$ ReservationResult
     }
     class ReservationRepository {
         <<interface>>
@@ -126,17 +124,30 @@ classDiagram
     class NotificationSender {
         <<interface>>
     }
-    BookingPolicy <|.. StudentClubPolicy
-    BookingPolicy <|.. AcademicDepartmentPolicy
-    FacilityCoordinator --> "1..*" BookingPolicy : selects by category
+    class Reservation {
+        -String id
+        -String organiserId
+        -OrganiserCategory category
+        -String roomId
+        -ReservationPeriod period
+        +conflictsWith(roomId, other) boolean
+    }
+    class ReservationPeriod {
+        -LocalDateTime start
+        -LocalDateTime end
+        +overlaps(other) boolean
+        +durationInMinutes() long
+    }
+    class ReservationResult {
+        +confirmed(reservation, status)$ ReservationResult
+        +rejected(reason)$ ReservationResult
+    }
     FacilityCoordinator --> "1" ReservationRepository
     FacilityCoordinator --> "1" TimeSource
     FacilityCoordinator --> "1" NotificationSender
     FacilityCoordinator ..> ReservationResult : creates
     ReservationRepository --> "0..*" Reservation : stores
     Reservation "1" *-- "1" ReservationPeriod
-    Reservation --> "1" OrganiserCategory
-    BookingPolicy ..> ReservationPeriod
 ```
 
 Changes from Milestone 1, each tied to a fault:
