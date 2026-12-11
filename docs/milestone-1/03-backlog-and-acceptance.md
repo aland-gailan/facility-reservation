@@ -22,7 +22,7 @@ Domain B: University Room and Facility Reservation System. Sprint 0. Textbook al
 
 ## Ordered product backlog
 
-`US-` marks a user story and `EN-` an enabling item, as in the textbook (section 3.6). The order is a decision, not a ranking of equal priorities. Estimates are relative story points (1, 2, 3, 5, 8). The assistant proposed them; the team kept them unchanged on 2026-12-11 (Aland in chat, Shko in his PR #8 review).
+`US-` marks a user story and `EN-` an enabling item, as in the textbook (section 3.6). The order is a decision, not a ranking of equal priorities. Estimates are relative story points (1, 2, 3, 5, 8). The assistant proposed them; the team kept them unchanged on 2026-12-11 (Aland in chat; Shko in his [approving review of PR #8](https://github.com/aland-gailan/facility-reservation/pull/8#pullrequestreview-6305714229), 20:09 UTC, before [PR #8](https://github.com/aland-gailan/facility-reservation/pull/8) was merged at 20:10 UTC).
 
 | Order | ID | Epic | Item | Relationship to the starter | Points | Planned milestone |
 |---:|---|---|---|---|---:|---|
