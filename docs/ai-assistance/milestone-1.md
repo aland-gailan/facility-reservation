@@ -15,7 +15,7 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **05 team agreement card.** Write Milestone 1 Deliverable 1.5: Definition of Done (C.4), team agreement (C.7) with the board and WIP policy, and PR review evidence (C.8).
 
-**Walkthrough card.** Write the Milestone 1 walkthrough notes (5-minute script split between Aland and Shko, three diagrams, five expected questions) and make the class diagram readable (`direction LR` to `direction TB`).
+**Class diagram layout card.** Make the class diagram readable (`direction LR` to `direction TB`). Walkthrough notes were also drafted, then removed at the team's decision: neither the brief nor the milestone files require them.
 
 ## Tool and model
 **Starter card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
@@ -30,7 +30,7 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **05 team agreement card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
 
-**Walkthrough card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
+**Class diagram layout card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
 
 ## Context given
 **Starter card:** the team's project instructions file (domain decisions, fault list, working rules), the four milestone briefs, and from the textbook: Chapter 2 and its companion (`ReservationCoordinator`), Chapter 4 section 4.7, Chapter 11 and its companion (`OverdueReport`), Appendix C sections C.8 and C.13. Not shown: the textbook's `meta/` folder (the lecturer's private material) and the other team's reference submission.
@@ -45,7 +45,7 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **05 team agreement card:** the briefs, the merged Milestone 1 documents, textbook sections 3.7, 4.5 and 4.6 and Appendix C.4, C.7 and C.8, the Chapter 3 companion's WIP policy, and every review and comment on PRs #2 to #14 as returned by the GitHub API. The WIP limit follows the textbook (team decision, 2026-12-11: "go with what Polla suggests").
 
-**Walkthrough card:** the Milestone 1 rubric (criterion 5), the merged documents 01 to 05, and the draft Milestone 1 PDF, where the class diagram's text measured about 2.4 pt.
+**Class diagram layout card:** the draft Milestone 1 PDF, where the class diagram's text measured about 2.4 pt.
 
 ## Output received
 **Starter card**, all in pull request "Sprint 0: starter listings, README and repository gate":
@@ -69,7 +69,7 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **05 team agreement card:** `docs/milestone-1/05-team-agreements-and-dod.md`: pending team review. The Definition of Done conditions and the agreement wording were proposed by the assistant.
 
-**Walkthrough card:** `docs/milestone-1/walkthrough-notes.md` and the one-line diagram change: pending team review. The script's wording and the expected questions were proposed by the assistant.
+**Class diagram layout card:** the one-line diagram change: pending team review.
 
 ## Decision
 **Starter card:** PR #2 was approved and merged by Shko on 2026-12-11 with no changes requested. The approval came after the merge and carried no written findings, so it is not counted as review evidence on its own; `main` was protected afterwards (one approval and both CI checks required before merging).
@@ -84,7 +84,7 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **05 team agreement card:** Shko's review of PR #16 (2026-12-11, 21:04 UTC, changes requested) agreed the Definition of Done, the WIP rule and the Ready rule, and reported that his PR #8 and PR #14 reviews were AI-assisted; accepted.
 
-**Walkthrough card:** TO FILL BY TEAM after review.
+**Class diagram layout card:** TO FILL BY TEAM after review.
 
 ## Changes made
 **Starter card:** issue #3. A second reading found that `docs/starter/README.md` claimed "We added no fault that the briefs do not name", which is false for Domain B: several faults come from other parts of the briefs, and F6, F11 and F14 are team additions. The sentence was replaced and a Brief source column added. A reading on `Duration.toMinutes()` truncation was also recorded.
@@ -99,7 +99,7 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **05 team agreement card:** PR #8 and PR #14 reviews marked AI-assisted in the evidence table, the featured record, the time log and this record.
 
-**Walkthrough card:** TO FILL BY TEAM after review.
+**Class diagram layout card:** TO FILL BY TEAM after review.
 
 ## Verification
 **Starter card**, run by the assistant on 2026-12-11:
@@ -121,7 +121,7 @@ Independent of the assistant: TO FILL BY TEAM (for example, the reviewer reading
 
 **05 team agreement card:** every review link, verdict and timestamp in the evidence table was taken from `gh api .../reviews` and `.../issues/N/comments`. The AI-drafted marks follow items 7 and 8 above. `bash scripts/render-mermaid.sh` rendered the board diagram; `bash scripts/check.sh` passed. Independent of the assistant: TO FILL BY TEAM.
 
-**Walkthrough card:** every fact in the script was checked against the merged documents (C2, AQ-03, AQ-05, I1, I4, the capacity figures, the PR numbers); every anchor link was checked against the target headings; `bash scripts/render-mermaid.sh` rendered the top-to-bottom class diagram; `bash scripts/check.sh` passed. Independent of the assistant: TO FILL BY TEAM (the rehearsal).
+**Class diagram layout card:** `bash scripts/render-mermaid.sh` rendered the top-to-bottom class diagram with the same classes and relationships; `bash scripts/check.sh` passed. Independent of the assistant: TO FILL BY TEAM.
 
 ## Limits
 **Starter card:** the checks show that the listings compile and that the gate passes and fails as designed. They do not show that the starter is a fair "before" for Domain B; only the team's review against the briefs can show that. No hosted CI result existed when this record was written.
@@ -136,4 +136,4 @@ Independent of the assistant: TO FILL BY TEAM (for example, the reviewer reading
 
 **05 team agreement card:** the assistant can say which review texts it drafted, but cannot show that the others were written without other help.
 
-**Walkthrough card:** the assistant cannot rehearse for the team or know which questions will be asked.
+**Class diagram layout card:** none beyond the layout: Mermaid chooses where boxes go.

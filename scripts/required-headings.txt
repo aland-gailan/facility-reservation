@@ -127,18 +127,3 @@ docs/milestone-1/05-team-agreements-and-dod.md | ### Review of this agreement
 docs/milestone-1/05-team-agreements-and-dod.md | ## Pull request review evidence
 docs/milestone-1/05-team-agreements-and-dod.md | ### Featured review record: PR #14
 docs/milestone-1/05-team-agreements-and-dod.md | ## What this evidence does not show
-
-# Milestone 1, walkthrough notes
-docs/milestone-1/walkthrough-notes.md | # Milestone 1 walkthrough notes
-docs/milestone-1/walkthrough-notes.md | ## Where each rubric point is covered
-docs/milestone-1/walkthrough-notes.md | ## Five-minute script
-docs/milestone-1/walkthrough-notes.md | ### Part 1 (0:00 to 0:40). Aland: who we are and what we started from
-docs/milestone-1/walkthrough-notes.md | ### Part 2 (0:40 to 1:30). Aland: vision and scope
-docs/milestone-1/walkthrough-notes.md | ### Part 3 (1:30 to 2:30). Shko: the slice and how we will know it works
-docs/milestone-1/walkthrough-notes.md | ### Part 4 (2:30 to 3:45). Aland: the UML and who keeps each rule true
-docs/milestone-1/walkthrough-notes.md | ### Part 5 (3:45 to 4:40). Shko: capacity plan and how we worked
-docs/milestone-1/walkthrough-notes.md | ### Part 6 (4:40 to 5:00). Shko: what this does not show
-docs/milestone-1/walkthrough-notes.md | ## Diagrams to show
-docs/milestone-1/walkthrough-notes.md | ## Questions we expect
-docs/milestone-1/walkthrough-notes.md | ## Rehearsal record
-docs/milestone-1/walkthrough-notes.md | ## What this evidence does not show
