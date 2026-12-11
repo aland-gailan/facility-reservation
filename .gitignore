@@ -1,0 +1,7 @@
+# Diagram render output from scripts/render-mermaid.sh
+.mermaid-out/
+
+# Tooling and OS files
+node_modules/
+.DS_Store
+*.class
