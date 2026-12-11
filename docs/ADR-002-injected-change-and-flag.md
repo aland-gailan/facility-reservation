@@ -1,7 +1,7 @@
 # ADR-002: External guest clearance as a separate ApprovalGate, behind a default-off flag
 
 Date: 2026-12-12
-Status: proposed (accepted when the Milestone 4 pull request is approved)
+Status: accepted (Milestone 4 pull request #33 approved and merged, 2026-12-11 23:14 UTC)
 
 Appendix C.5. Milestone 4, Deliverable 4.3.
 
@@ -48,7 +48,7 @@ Still unsolved: SD-01 (the legacy report charges an unknown category 1.00 per mi
 
 ## Validation and review
 
-Verification: specified by BT-01 to BT-12 (real file adapter, real HTTP client against a stub server) and journeys J-1 to J-4, including the corrupted-register journey that must fail closed; the new dependencies are rows in `docs/architecture/dependencies.csv` and pass check 6. Review: TO FILL BY TEAM (who reviewed the Milestone 4 pull request, what they checked, what changed). No review is claimed until it exists.
+Verification: specified by BT-01 to BT-12 (real file adapter, real HTTP client against a stub server) and journeys J-1 to J-4, including the corrupted-register journey that must fail closed; the new dependencies are rows in `docs/architecture/dependencies.csv` and pass check 6. Review: Shko approved the Milestone 4 pull request ([#33](https://github.com/aland-gailan/facility-reservation/pull/33), 23:14 UTC on 2026-12-11) without written text, then posted a [review after merge](https://github.com/aland-gailan/facility-reservation/pull/33#pullrequestreview-6308328403) (23:29 UTC, AI-assisted in drafting) that checked the flag-before-gate order and the real adapters in BT-01 to BT-12; it found no test for a clearance that expires on the booking date. Recorded by the assistant from GitHub data at Aland's request, 2026-12-12.
 
 ## Revisit triggers
 

@@ -15,13 +15,13 @@ The Milestone 4 brief, the starter `LegacyOvertimePenaltyReport.java`, the Miles
 `docs/milestone-4/01` to `04`, `docs/ADR-002-injected-change-and-flag.md`, `scripts/flow-metrics.py`, the CR-01 rows in `docs/architecture/dependencies.csv`, the README fault tracker (with F15 and F16, found by characterisation), issue #32 (SD-01), and the Milestone 4 PDF.
 
 ## Decision
-TO FILL BY TEAM after review.
+Accepted as drafted. Shko approved [#33](https://github.com/aland-gailan/facility-reservation/pull/33) (23:14 UTC) without written text and merged it; nothing was rejected. Recorded by the assistant from GitHub data at Aland's request, 2026-12-12.
 
 ## Changes made
-TO FILL BY TEAM after review.
+No content changes by the team before merge; the later commits only merged `main` into the branch.
 
 ## Verification
-By the assistant: the expected report lines in CH-01 to CH-12 were produced by reproducing the listing's `String.format` patterns in a script and compared with the code by reading; the flow metrics were produced by `scripts/flow-metrics.py` from GitHub timestamps and copied unchanged, with the measurement time; the CR-01 rows pass check 6; the pipeline uses the brief's stage names word for word. Independent of the assistant: TO FILL BY TEAM.
+By the assistant: the expected report lines in CH-01 to CH-12 were produced by reproducing the listing's `String.format` patterns in a script and compared with the code by reading; the flow metrics were produced by `scripts/flow-metrics.py` from GitHub timestamps and copied unchanged, with the measurement time; the CR-01 rows pass check 6; the pipeline uses the brief's stage names word for word. Independent of the assistant: Shko's [review after merge](https://github.com/aland-gailan/facility-reservation/pull/33#pullrequestreview-6308328403), drafted with AI assistance and checked by him against the merged files before posting. Because the assistant drafted the checklist, it is assisted review, not fully independent.
 
 ## Limits
-The characterisation strings were not produced by running the Java. Flow metrics for Sprints 1 and 2 need a rerun after their pull requests are merged.
+The characterisation strings were not produced by running the Java. The flow metrics were rerun after all pull requests merged (23:17 UTC).

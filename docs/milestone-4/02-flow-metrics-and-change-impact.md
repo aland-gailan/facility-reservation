@@ -43,23 +43,26 @@ Measured by `scripts/flow-metrics.py`, output copied unchanged:
 | #13 | M1 04: wireframes and capacity-aware Sprint 1 plan | #14 | 0.76 | 0.73 |  |
 | #15 | M1 05: Definition of Done, team agreement and review evidenc | #16 | 0.45 | 0.41 |  |
 | #17 | M1: evidence note with deliberate failure and restored pass | #19 | 0.52 | 0.46 |  |
-| #20 | M1: make the class diagram readable | #21 |  |  | 0.59 |
-| #22 | M1: Moodle PDF package and its build script | #23 |  |  | 0.36 |
-| #24 | M2: smells, SOLID model, interfaces and composition root (2. | #26 |  |  | 0.25 |
-| #25 | M2: TDD episodes, AAA suite, test doubles, Sprint 1 review ( | #27 |  |  | 0.25 |
-| #28 | M3: adapter, State lifecycle, layered packages, dependency c | #29 |  |  | 0.13 |
+| #20 | M1: make the class diagram readable | #21 | 0.84 | 0.82 |  |
+| #22 | M1: Moodle PDF package and its build script | #23 | 0.61 | 0.82 |  |
+| #24 | M2: smells, SOLID model, interfaces and composition root (2. | #26 | 0.93 | 0.89 |  |
+| #25 | M2: TDD episodes, AAA suite, test doubles, Sprint 1 review ( | #27 | 1.23 | 1.15 |  |
+| #28 | M3: adapter, State lifecycle, layered packages, dependency c | #29 | 1.19 | 1.12 |  |
+| #31 | M4: characterisation, flow metrics, CR-01, boundary tests, f | #33 | 1.20 | 1.11 |  |
 
-Measured at 2026-12-11 22:02 UTC.
-Done: 9 cards. Median lead time 0.45 h, median cycle time 0.41 h.
-Throughput: 9 cards in 2.75 h of elapsed time (3.27 cards per hour).
-WIP now (cards with an open pull request): 5.
+Measured at 2026-12-11 23:17 UTC.
+Done: 15 cards. Median lead time 0.61 h, median cycle time 0.69 h.
+Throughput: 15 cards in 4.36 h of elapsed time (3.44 cards per hour).
+WIP now (cards with an open pull request): 0.
 
 Interpretation:
 
-- **Sprint 0 (Milestone 1) is the only finished sprint at measurement time.** Its median lead time is under half an hour per card: the cards were small and the assistant drafted them, so the figures measure how fast a draft was reviewed, not how long the work took a person (see `docs/time-log.md`, "Known distortions").
+- **Sprint 0 (Milestone 1, cards #1 to #22)** has a median lead time of 0.45 h per card: the cards were small and the assistant drafted them, so the figures measure how fast a draft was reviewed, not how long the work took a person (see `docs/time-log.md`, "Known distortions").
 - **Lead time is almost all review time.** Lead and cycle time differ by a few minutes per card, because each card's branch was started right after its issue was created. Waiting for review is the main cost, which matches the Sprint 1 retrospective.
 - **Card #1 has a cycle time (0.05 h) longer than its lead time (0.04 h).** Its commits were made before its issue existed (the issue was created late). This is a measurement artefact, recorded rather than corrected.
-- **Sprints 1 and 2 (Milestones 2 and 3) are not finished when this is measured.** Their cards appear with an age, not a lead time, and WIP is 5: above our limit of 2, because Milestones 2 to 4 were opened in one session for the deadline. Their lead and cycle times are produced by rerunning the script once they are merged.
+- **Sprints 1 to 3 (cards #24, #25, #28, #31) took about 1.2 h each from issue to merge,** about twice a Sprint 0 card, because each held a whole milestone. All four were open at once (WIP 5 at 22:02 UTC, against our limit of 2), and they had to merge one at a time after stacked approvals were dismissed, so part of each lead time is queueing behind the card below it. WIP is 0 now that everything is merged.
+- **Card #22 has a cycle time (0.82 h) longer than its lead time (0.61 h)** for the same reason as card #1: its branch included earlier commits from card #20's branch.
+- An earlier run at 22:02 UTC, before Milestones 2 to 4 merged, gave 9 cards Done, median lead 0.45 h, WIP 5. The table above replaces it.
 
 ## How velocity and commit counts mislead
 
@@ -147,5 +150,5 @@ flowchart TB
 ## What this evidence does not show
 
 - The metrics describe a compressed, AI-assisted process; they are honest numbers about that process, not a benchmark of team effort.
-- Sprints 1 and 2 had not reached Done at measurement time, so their lead and cycle times are not in this table.
+- Lead time for Sprints 1 to 3 includes waiting for the earlier stacked pull request to merge; it is not review effort on that card alone.
 - The footprint line counts are design estimates; no code exists to count.

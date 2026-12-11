@@ -13,12 +13,12 @@ Domain B: University Room and Facility Reservation System. Sprint 2. Textbook al
 
 ## Pull request review records
 
-Filled from the real reviews on GitHub; nothing is written in advance.
+Copied from GitHub. The brief asks for reviews that check dependency directions and state transition completeness. The approval that allowed the merge has no text, and an earlier written review contained unfilled template placeholders, so neither is counted. Shko then posted a **review after merge** (drafted with AI assistance and checked by Shko against the merged files before posting, as stated in the review) that checks both: it is the record below.
 
 | PR | What the reviewer was asked to check | Review (link) | What was checked | Concrete finding | What changed |
 |---|---|---|---|---|---|
-| Milestone 3 pull request | Dependency directions: every arrow in 3.3 against the matrix and the CSV | TO FILL BY TEAM | TO FILL BY TEAM | TO FILL BY TEAM | TO FILL BY TEAM |
-| Milestone 3 pull request | State transition completeness: 5 states by 4 operations, 20 cells, T-19 to T-38 | TO FILL BY TEAM | TO FILL BY TEAM | TO FILL BY TEAM | TO FILL BY TEAM |
+| [#29](https://github.com/aland-gailan/facility-reservation/pull/29) | Dependency directions: every arrow in 3.3 against the matrix and the CSV | [Approval, 23:06 UTC](https://github.com/aland-gailan/facility-reservation/pull/29#pullrequestreview-6308065041) and [review after merge, 23:28 UTC](https://github.com/aland-gailan/facility-reservation/pull/29#pullrequestreview-6308321086) | Every arrow in the 3.3 package diagram against the matrix and `dependencies.csv`; ui to infrastructure only from `FacilityReservationApp`; repository and directory ports in `domain`; check 6 red on practice PR #30, then green | None for dependencies | Nothing needed |
+| [#29](https://github.com/aland-gailan/facility-reservation/pull/29) | State transition completeness: 5 states by 4 operations, 20 cells, T-19 to T-38 | [Review after merge, 23:28 UTC](https://github.com/aland-gailan/facility-reservation/pull/29#pullrequestreview-6308321086) | 20 cells counted (5 permitted, 15 rejections), each covered by T-19 to T-38; terminal states reject all; CHECKED_IN rejects cancel; no public `setStatus` | **No-show not covered**: a CONFIRMED reservation whose period passes without check-in stays CONFIRMED and keeps counting towards the quota | Logged as issue [#36](https://github.com/aland-gailan/facility-reservation/issues/36); not changed in Milestone 3 |
 
 ## Deliberate dependency violation
 
@@ -43,9 +43,10 @@ Appendix C.12.
 
 | Observation | Evidence | Action | Owner and date |
 |---|---|---|---|
-| The dependency rule is now checked by CI, not only by review | Check 6 in `scripts/check.sh`; the red and green runs above | Keep the CSV in the review focus of every design PR | TO FILL BY TEAM |
-| Stacked pull requests avoided the conflict loops of Sprint 0 | Milestone 2 and 3 PRs based on each other; no merge of `main` needed while open | Keep stacking when several cards are open | TO FILL BY TEAM |
-| WIP stayed above the limit of 2 for the whole session | Milestone 2 to 4 PRs open together | TO FILL BY TEAM | TO FILL BY TEAM |
+| The dependency rule is now checked by CI, not only by review | Check 6 in `scripts/check.sh`; the red and green runs above | Keep the CSV in the review focus of every design PR | Aland, Sprint 3 (2026-12-12) |
+| Stacked pull requests avoided the conflict loops of Sprint 0 | Milestone 2 and 3 PRs based on each other; no merge of `main` needed while open | Keep stacking when several cards are open, and approve each PR only after the one below it is merged | Aland, Sprint 3 (2026-12-12) |
+| WIP stayed above the limit of 2 for the whole session | Milestone 2 to 4 PRs open together (WIP 5 at 22:02 UTC) | Accept for the deadline; record it, return to 2 afterwards | Aland, after Milestone 4 |
+| Stacked approvals were dismissed: approving all PRs at once lost every approval but the first | Four approvals at 22:17 to 22:20 UTC each dismissed within 2 s, "The merge-base changed after approval" | Approve stacked PRs one at a time, bottom first | Aland and Shko, Sprint 3 |
 
 ### Process note
 
@@ -53,11 +54,15 @@ The deadline compressed Sprints 1 to 3 into one session. That kept the work movi
 
 ### Actions agreed
 
-TO FILL BY TEAM: at most three, each with an owner and a date.
+1. Approve and merge stacked pull requests one at a time, bottom first. Owner: Aland and Shko, Sprint 3.
+2. Write what was checked in every approval; an approval without text does not count as review evidence. Owner: Shko, Sprint 3.
+3. Keep `dependencies.csv` in the review focus of every design pull request. Owner: Aland, Sprint 3.
+
+Recorded by the assistant from GitHub data at Aland's request, 2026-12-12; not discussed in a meeting.
 
 ### Last retrospective's actions
 
-The Sprint 1 actions are TO FILL BY TEAM in `../milestone-2/04-sprint-1-retrospective.md`; their outcome is TO FILL BY TEAM here.
+Sprint 1 actions (`../milestone-2/04-sprint-1-retrospective.md`): (1) shared files only in the last pull request: done, the README and AI record changed only in #29; (2) a written review focus on every pull request: done, #29 has one; (3) one or two cards per milestone: done, Milestone 3 was one card.
 
 ## What this evidence does not show
 
