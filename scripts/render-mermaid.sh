@@ -13,7 +13,7 @@ rm -rf "$out"
 mkdir -p "$out"
 
 # 1. Extract each block to its own .mmd file, named after its source file.
-find . \( -path ./.git -o -path ./node_modules -o -path "./$out" \) -prune -o \
+find . \( -path ./.git -o -path ./node_modules -o -path ./.pdf-tools -o -path "./$out" \) -prune -o \
   -type f -name '*.md' -print | sort | while IFS= read -r md; do
   name=$(printf '%s' "${md#./}" | tr '/' '_')
   awk -v prefix="$out/${name%.md}" '

@@ -41,6 +41,58 @@ const MANIFEST = {
       "docs/ai-assistance/milestone-1.md",
     ],
   },
+  2: {
+    title: "Milestone 2: Sprint 1",
+    subtitle: "SOLID Modelling and Simulated TDD",
+    docs: [
+      "docs/milestone-2/01-smells-and-solid-model.md",
+      "docs/milestone-2/02-interfaces-and-dip.md",
+      "docs/milestone-2/03-tdd-and-test-doubles.md",
+      "docs/milestone-2/04-sprint-1-retrospective.md",
+    ],
+    appendices: [
+      "README.md",
+      "docs/traceability.md",
+      "docs/time-log.md",
+      "docs/ai-assistance/milestone-2.md",
+      "docs/starter/FacilityCoordinator.java",
+    ],
+  },
+  3: {
+    title: "Milestone 3: Sprint 2",
+    subtitle: "Design Patterns and Layered Architecture",
+    docs: [
+      "docs/milestone-3/01-adapter-and-creational-patterns.md",
+      "docs/milestone-3/02-strategy-and-state-models.md",
+      "docs/milestone-3/03-layered-package-architecture.md",
+      "docs/ADR-001-layered-architecture.md",
+      "docs/milestone-3/04-sprint-2-retrospective.md",
+    ],
+    appendices: [
+      "README.md",
+      "docs/traceability.md",
+      "docs/time-log.md",
+      "docs/ai-assistance/milestone-3.md",
+    ],
+  },
+  4: {
+    title: "Milestone 4: Sprint 3",
+    subtitle: "Legacy Refactoring, Flow Metrics, Contract Testing and CI/CD",
+    docs: [
+      "docs/milestone-4/01-legacy-characterisation-and-seam.md",
+      "docs/milestone-4/02-flow-metrics-and-change-impact.md",
+      "docs/milestone-4/03-boundary-tests-flag-and-cicd.md",
+      "docs/ADR-002-injected-change-and-flag.md",
+      "docs/milestone-4/04-sprint-3-retrospective.md",
+    ],
+    appendices: [
+      "README.md",
+      "docs/traceability.md",
+      "docs/time-log.md",
+      "docs/ai-assistance/milestone-4.md",
+      "docs/starter/LegacyOvertimePenaltyReport.java",
+    ],
+  },
 };
 const spec = MANIFEST[milestone];
 if (!spec) { console.error(`No manifest for milestone ${milestone}`); process.exit(2); }

@@ -8,7 +8,7 @@ Links each backlog item to its acceptance examples, test specifications, design 
 
 | Item | Acceptance examples | Test specifications | Design classes | Starter faults addressed | Where |
 |---|---|---|---|---|---|
-| US-01 Inspect room availability | AQ-01 to AQ-05 | T-01 to T-06 (planned, Milestone 2) | `FacilityCoordinator.checkAvailability`, `ReservationPeriod`, `Reservation.conflictsWith`, `AvailabilityAnswer` ([02](milestone-1/02-initial-domain-model.md#class-diagram)) | F1, F4 | [03-backlog-and-acceptance.md](milestone-1/03-backlog-and-acceptance.md#us-01-inspect-room-availability-without-creating-or-modifying-reservations) |
+| US-01 Inspect room availability | AQ-01 to AQ-05 | T-01 to T-06 (specified, Milestone 2) | `FacilityCoordinator.checkAvailability`, `ReservationPeriod`, `Reservation.conflictsWith`, `AvailabilityAnswer` ([02](milestone-1/02-initial-domain-model.md#class-diagram)) | F1, F4 | [03-backlog-and-acceptance.md](milestone-1/03-backlog-and-acceptance.md#us-01-inspect-room-availability-without-creating-or-modifying-reservations) |
 | US-02 Request with a result | Planned | Planned | `FacilityCoordinator.reserve`, `ReservationResult`, `RejectionReason`, `Reservation` ([02](milestone-1/02-initial-domain-model.md#class-diagram)) | F2, F3, F4 | [03-backlog-and-acceptance.md](milestone-1/03-backlog-and-acceptance.md#ordered-product-backlog) |
 | EN-01 Clock and repository interface | Not applicable | Planned | Planned | F1, F8 | [03-backlog-and-acceptance.md](milestone-1/03-backlog-and-acceptance.md#ordered-product-backlog) |
 | US-03 Category quotas and caps | Planned | Planned | Planned | F5, F6, F7 | [03-backlog-and-acceptance.md](milestone-1/03-backlog-and-acceptance.md#ordered-product-backlog) |
@@ -19,11 +19,21 @@ Links each backlog item to its acceptance examples, test specifications, design 
 
 | Acceptance example | Outcome | State afterwards | Test specification |
 |---|---|---|---|
-| AQ-01 Empty schedule | Available | Unchanged | T-01 (planned) |
-| AQ-02 Overlapping period | Unavailable | Unchanged | T-02 (planned) |
-| AQ-03 Adjacent period | Available | Unchanged | T-03 (planned) |
-| AQ-04 Different room, same time | Available | Unchanged | T-04 (planned) |
-| AQ-05 Equal or reversed start and end | Invalid period | Unchanged | T-05 reversed, T-06 equal (planned) |
+| AQ-01 Empty schedule | Available | Unchanged | T-01 |
+| AQ-02 Overlapping period | Unavailable | Unchanged | T-02 |
+| AQ-03 Adjacent period | Available | Unchanged | T-03 |
+| AQ-04 Different room, same time | Available | Unchanged | T-04 |
+| AQ-05 Equal or reversed start and end | Invalid period | Unchanged | T-05 reversed, T-06 equal |
+
+## Milestone 2: stories to tests, classes and faults
+
+| Item | Test specifications | Design classes | Starter faults fixed in design | Where |
+|---|---|---|---|---|
+| US-01 | T-01 to T-06 | `FacilityCoordinator.checkAvailability`, `ReservationPeriod.overlaps` | F1, F4 | [M2 03](milestone-2/03-tdd-and-test-doubles.md#aaa-test-specification) |
+| US-02 | T-07, T-17, T-18 | `ReservationResult`, `NotificationSender`, `ReservationNotice`, `NotificationStatus` | F3, F5 | [M2 02](milestone-2/02-interfaces-and-dip.md#notification-failure-policy) |
+| EN-01 | T-15, T-16 (clock); all (repository fake) | `TimeSource`, `ReservationRepository`, `InMemoryReservationRepository` | F1, F8 | [M2 02](milestone-2/02-interfaces-and-dip.md#client-owned-ports) |
+| US-03 | T-08 to T-14 | `BookingPolicy`, `StudentClubPolicy`, `AcademicDepartmentPolicy`, `OrganiserCategory` | F5, F6, F7 | [M2 01](milestone-2/01-smells-and-solid-model.md#policy-contract) |
+| US-04 | T-15, T-16 | `FacilityCoordinator` with `TimeSource` | F8 | [M2 03](milestone-2/03-tdd-and-test-doubles.md#episode-2-past-date-rejection-with-the-injected-clock) |
 
 ## Decisions and assumptions
 
