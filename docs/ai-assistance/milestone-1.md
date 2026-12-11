@@ -1,0 +1,40 @@
+# AI assistance record: Milestone 1
+
+One record for the whole of Milestone 1 (Sprint 0). Each card that used an assistant adds its entry under every heading, marked with the card name.
+
+## Task
+**Card: starter listings and repository gate.** Write the two starter listings (`FacilityCoordinator.java`, `LegacyOvertimePenaltyReport.java`) with exactly the faults the Milestone 1 and Milestone 4 briefs name for Domain B, number those faults, and set up the root README, `scripts/check.sh` and `.github/workflows/ci.yml`. The team owns the requirement; the briefs are the authority.
+
+## Tool and model
+**Starter card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
+
+## Context given
+**Starter card:** the team's project instructions file (domain decisions, fault list, working rules), the four milestone briefs, and from the textbook: Chapter 2 and its companion (`ReservationCoordinator`), Chapter 4 section 4.7, Chapter 11 and its companion (`OverdueReport`), Appendix C sections C.8 and C.13. Not shown: the textbook's `meta/` folder (the lecturer's private material) and the other team's reference submission.
+
+## Output received
+**Starter card**, all in pull request "Sprint 0: starter listings, README and repository gate":
+
+1. `docs/starter/FacilityCoordinator.java` (89 lines, faults F1 to F8): pending team review.
+2. `docs/starter/LegacyOvertimePenaltyReport.java` (70 lines, faults F9 to F14): pending team review.
+3. `docs/starter/README.md`, fault catalogue with line numbers: pending team review.
+4. `README.md` with the fault tracker: pending team review.
+5. `scripts/check.sh`, `scripts/required-headings.txt`, `scripts/render-mermaid.sh`, `.github/workflows/ci.yml`, `.github/pull_request_template.md`: pending team review.
+
+## Decision
+**Starter card:** TO FILL BY TEAM after review (which outputs were accepted or rejected, and why).
+
+## Changes made
+**Starter card:** TO FILL BY TEAM (what the team changed by hand after review, and why).
+
+## Verification
+**Starter card**, run by the assistant on 2026-12-11:
+
+- `javac --release 17` on both starter listings: compiled with no errors. They were not run.
+- `bash scripts/check.sh`: result recorded in the pull request description.
+- `bash scripts/render-mermaid.sh` against a scratch file with one valid and one broken diagram: the valid one rendered and the broken one failed, so the script detects parse errors. The scratch file is not in the repository.
+- Every fault line number in `docs/starter/README.md` was checked against the listing with `grep -n` and `sed -n`.
+
+Independent of the assistant: TO FILL BY TEAM (for example, the reviewer reading each fault against the brief wording).
+
+## Limits
+**Starter card:** the checks show that the listings compile and that the gate passes and fails as designed. They do not show that the starter is a fair "before" for Domain B; only the team's review against the briefs can show that. No hosted CI result existed when this record was written.

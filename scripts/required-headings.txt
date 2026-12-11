@@ -1,0 +1,38 @@
+# Required files and headings checked by scripts/check.sh.
+# Format: "path" (the file must exist) or "path | heading" (the file must
+# contain that exact line). Each pull request that adds a deliverable adds its
+# own lines, so the gate grows with the work.
+
+# Root README
+README.md | # University Room and Facility Reservation System
+README.md | ## Where to start
+README.md | ## Running the checks
+README.md | ## Fault tracker
+README.md | ## What this evidence does not show
+
+# Starter listings (Sprint 0)
+docs/starter/FacilityCoordinator.java
+docs/starter/LegacyOvertimePenaltyReport.java
+docs/starter/README.md | # Starter listings and fault catalogue
+docs/starter/README.md | ## Fault catalogue
+docs/starter/README.md | ## What this evidence does not show
+
+# Repository workflow
+scripts/check.sh
+scripts/render-mermaid.sh
+.github/workflows/ci.yml
+.github/pull_request_template.md | ## Problem
+.github/pull_request_template.md | ## Change
+.github/pull_request_template.md | ## Checks run
+.github/pull_request_template.md | ## Review focus
+.github/pull_request_template.md | ## Limits
+
+# AI assistance record, Milestone 1 (Appendix C.13 headings)
+docs/ai-assistance/milestone-1.md | ## Task
+docs/ai-assistance/milestone-1.md | ## Tool and model
+docs/ai-assistance/milestone-1.md | ## Context given
+docs/ai-assistance/milestone-1.md | ## Output received
+docs/ai-assistance/milestone-1.md | ## Decision
+docs/ai-assistance/milestone-1.md | ## Changes made
+docs/ai-assistance/milestone-1.md | ## Verification
+docs/ai-assistance/milestone-1.md | ## Limits
