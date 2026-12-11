@@ -35,11 +35,23 @@ Links each backlog item to its acceptance examples, test specifications, design 
 | US-03 | T-08 to T-14 | `BookingPolicy`, `StudentClubPolicy`, `AcademicDepartmentPolicy`, `OrganiserCategory` | F5, F6, F7 | [M2 01](milestone-2/01-smells-and-solid-model.md#policy-contract) |
 | US-04 | T-15, T-16 | `FacilityCoordinator` with `TimeSource` | F8 | [M2 03](milestone-2/03-tdd-and-test-doubles.md#episode-2-past-date-rejection-with-the-injected-clock) |
 
+## Milestones 3 and 4: changes to tests, classes and faults
+
+| Item | Test specifications | Design classes | Faults or defects | Where |
+|---|---|---|---|---|
+| US-05 Cancel, and the lifecycle | T-19 to T-38 | `ReservationState`, 5 state classes, `TransitionResult`, `LifecycleStatus` | none | [M3 02](milestone-3/02-strategy-and-state-models.md#state-transition-table) |
+| Legacy directory | BT-09 to BT-12 | `OrganiserDirectory`, `LegacyDirectoryAdapter`, `HttpLegacyDirectoryClient` | F6 (category from a trusted source) | [M3 01](milestone-3/01-adapter-and-creational-patterns.md#translation-and-failure-contract) |
+| Layering (ADR-001) | check 6 in `scripts/check.sh` | all, by package | none | [M3 03](milestone-3/03-layered-package-architecture.md#permitted-dependency-matrix) |
+| Legacy report | CH-01 to CH-12 | `OvertimePenaltyCalculator`, `OvertimeReportFormatter` (after step 7) | F9 to F16, SD-01 | [M4 01](milestone-4/01-legacy-characterisation-and-seam.md#characterisation-test-table) |
+| CR-01 External guests (ADR-002) | BT-01 to BT-08, J-1 to J-4 | `ExternalGuestPolicy`, `ApprovalGate`, `GuestClearanceGate`, `ClearanceRegister`, `FileClearanceRegisterAdapter`, `FeatureFlags` | SD-01 must be decided before the flag is ON | [M4 03](milestone-4/03-boundary-tests-flag-and-cicd.md#end-to-end-journeys) |
+
 ## Decisions and assumptions
 
 | Identifier | Recorded in | Used by |
 |---|---|---|
 | DN-1 In-memory storage behind a repository interface | [01-vision-and-scope.md](milestone-1/01-vision-and-scope.md#dn-1-in-memory-storage-behind-a-repository-interface) | EN-01 |
+| ADR-001 Four layers, domain-owned ports | [ADR-001](ADR-001-layered-architecture.md) | Milestones 3 and 4 |
+| ADR-002 Clearance gate and default-off flag | [ADR-002](ADR-002-injected-change-and-flag.md) | Milestone 4 |
 | DN-2 Half-open local date-time periods | [01-vision-and-scope.md](milestone-1/01-vision-and-scope.md#dn-2-half-open-local-date-time-periods) | US-01, AQ-03, AQ-05 |
 | Q1 Enquiries about past periods are answered | [01-vision-and-scope.md](milestone-1/01-vision-and-scope.md#open-questions) | US-01 |
 

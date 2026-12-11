@@ -232,3 +232,50 @@ docs/milestone-3/04-sprint-2-retrospective.md | ### Actions agreed
 docs/milestone-3/04-sprint-2-retrospective.md | ### Last retrospective's actions
 docs/milestone-3/04-sprint-2-retrospective.md | ## What this evidence does not show
 docs/architecture/dependencies.csv
+
+# Milestone 4, Deliverables 4.1 to 4.3
+docs/milestone-4/01-legacy-characterisation-and-seam.md | # Milestone 4, Deliverable 4.1: Legacy characterisation, seam and safe refactoring plan
+docs/milestone-4/01-legacy-characterisation-and-seam.md | ## Where each brief requirement is answered
+docs/milestone-4/01-legacy-characterisation-and-seam.md | ## Smells and hidden dependencies
+docs/milestone-4/01-legacy-characterisation-and-seam.md | ## Characterisation test table
+docs/milestone-4/01-legacy-characterisation-and-seam.md | ## Suspected defect log
+docs/milestone-4/01-legacy-characterisation-and-seam.md | ## The seam
+docs/milestone-4/01-legacy-characterisation-and-seam.md | ## Refactoring sequence
+docs/milestone-4/01-legacy-characterisation-and-seam.md | ## What this evidence does not show
+docs/milestone-4/02-flow-metrics-and-change-impact.md | # Milestone 4, Deliverable 4.2: Flow metrics and change-impact analysis
+docs/milestone-4/02-flow-metrics-and-change-impact.md | ## Where each brief requirement is answered
+docs/milestone-4/02-flow-metrics-and-change-impact.md | ## Measurement contract
+docs/milestone-4/02-flow-metrics-and-change-impact.md | ## Flow metrics
+docs/milestone-4/02-flow-metrics-and-change-impact.md | ## How velocity and commit counts mislead
+docs/milestone-4/02-flow-metrics-and-change-impact.md | ## CR-01 assumptions
+docs/milestone-4/02-flow-metrics-and-change-impact.md | ## Why a separate ApprovalGate
+docs/milestone-4/02-flow-metrics-and-change-impact.md | ## Change footprint
+docs/milestone-4/02-flow-metrics-and-change-impact.md | ## What this evidence does not show
+docs/milestone-4/03-boundary-tests-flag-and-cicd.md | # Milestone 4, Deliverable 4.3: Boundary contract tests, feature flag rollout and the CI/CD pipeline
+docs/milestone-4/03-boundary-tests-flag-and-cicd.md | ## Where each brief requirement is answered
+docs/milestone-4/03-boundary-tests-flag-and-cicd.md | ## The two real boundaries
+docs/milestone-4/03-boundary-tests-flag-and-cicd.md | ## Boundary contract tests
+docs/milestone-4/03-boundary-tests-flag-and-cicd.md | ## Why not mock the parser or the HTTP client
+docs/milestone-4/03-boundary-tests-flag-and-cicd.md | ## End-to-end journeys
+docs/milestone-4/03-boundary-tests-flag-and-cicd.md | ## Rollback plan
+docs/milestone-4/03-boundary-tests-flag-and-cicd.md | ## Flag retirement plan
+docs/milestone-4/03-boundary-tests-flag-and-cicd.md | ## Five-stage pipeline
+docs/milestone-4/03-boundary-tests-flag-and-cicd.md | ## CI, continuous delivery and continuous deployment
+docs/milestone-4/03-boundary-tests-flag-and-cicd.md | ## What this evidence does not show
+docs/ADR-002-injected-change-and-flag.md | # ADR-002: External guest clearance as a separate ApprovalGate, behind a default-off flag
+docs/ADR-002-injected-change-and-flag.md | ## Context
+docs/ADR-002-injected-change-and-flag.md | ## Decision
+docs/ADR-002-injected-change-and-flag.md | ## Alternatives considered
+docs/ADR-002-injected-change-and-flag.md | ## Consequences
+docs/ADR-002-injected-change-and-flag.md | ## Validation and review
+docs/ADR-002-injected-change-and-flag.md | ## Revisit triggers
+docs/milestone-4/04-sprint-3-retrospective.md | # Milestone 4: Pull request reviews and Sprint 3 retrospective
+docs/milestone-4/04-sprint-3-retrospective.md | ## Where each brief requirement is answered
+docs/milestone-4/04-sprint-3-retrospective.md | ## Pull request review records
+docs/milestone-4/04-sprint-3-retrospective.md | ## Retrospective: Aland and Shko, Sprint 3
+docs/milestone-4/04-sprint-3-retrospective.md | ### Period and evidence brought
+docs/milestone-4/04-sprint-3-retrospective.md | ### What the evidence shows
+docs/milestone-4/04-sprint-3-retrospective.md | ### Process note
+docs/milestone-4/04-sprint-3-retrospective.md | ### Actions agreed
+docs/milestone-4/04-sprint-3-retrospective.md | ### Last retrospective's actions
+docs/milestone-4/04-sprint-3-retrospective.md | ## What this evidence does not show
