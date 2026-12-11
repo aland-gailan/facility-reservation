@@ -14,17 +14,19 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 ## Output received
 **Starter card**, all in pull request "Sprint 0: starter listings, README and repository gate":
 
-1. `docs/starter/FacilityCoordinator.java` (89 lines, faults F1 to F8): pending team review.
-2. `docs/starter/LegacyOvertimePenaltyReport.java` (70 lines, faults F9 to F14): pending team review.
-3. `docs/starter/README.md`, fault catalogue with line numbers: pending team review.
-4. `README.md` with the fault tracker: pending team review.
-5. `scripts/check.sh`, `scripts/required-headings.txt`, `scripts/render-mermaid.sh`, `.github/workflows/ci.yml`, `.github/pull_request_template.md`: pending team review.
+1. `docs/starter/FacilityCoordinator.java` (89 lines, faults F1 to F8): accepted.
+2. `docs/starter/LegacyOvertimePenaltyReport.java` (70 lines, faults F9 to F14): accepted.
+3. `docs/starter/README.md`, fault catalogue with line numbers: accepted, then corrected in issue #3 (see Changes made).
+4. `README.md` with the fault tracker: accepted.
+5. `scripts/check.sh`, `scripts/required-headings.txt`, `scripts/render-mermaid.sh`, `.github/workflows/ci.yml`, `.github/pull_request_template.md`: accepted.
+6. A review checklist for PR #2, posted as a comment by Aland's account: used.
+7. The text of Shko's review comment on PR #2 and on the issue #3 pull request: drafted by the assistant at Aland's request, because of the compressed timeline. Shko checks each point against the code and the brief before posting it.
 
 ## Decision
-**Starter card:** TO FILL BY TEAM after review (which outputs were accepted or rejected, and why).
+**Starter card:** PR #2 was approved and merged by Shko on 2026-12-11 with no changes requested. The approval came after the merge and carried no written findings, so it is not counted as review evidence on its own; `main` was protected afterwards (one approval and both CI checks required before merging).
 
 ## Changes made
-**Starter card:** TO FILL BY TEAM (what the team changed by hand after review, and why).
+**Starter card:** issue #3. A second reading found that `docs/starter/README.md` claimed "We added no fault that the briefs do not name", which is false for Domain B: several faults come from other parts of the briefs, and F6, F11 and F14 are team additions. The sentence was replaced and a Brief source column added. A reading on `Duration.toMinutes()` truncation was also recorded.
 
 ## Verification
 **Starter card**, run by the assistant on 2026-12-11:
