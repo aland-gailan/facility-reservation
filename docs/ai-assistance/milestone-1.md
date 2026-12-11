@@ -15,6 +15,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **05 team agreement card.** Write Milestone 1 Deliverable 1.5: Definition of Done (C.4), team agreement (C.7) with the board and WIP policy, and PR review evidence (C.8).
 
+**Evidence note card.** Run the deliberate gate failure and restored pass on a practice branch, and write `docs/milestone-1/evidence-note.md` (C.9).
+
 ## Tool and model
 **Starter card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
 
@@ -28,6 +30,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **05 team agreement card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
 
+**Evidence note card:** Claude Code (desktop app), model Claude Opus 5.5, 2026-12-11.
+
 ## Context given
 **Starter card:** the team's project instructions file (domain decisions, fault list, working rules), the four milestone briefs, and from the textbook: Chapter 2 and its companion (`ReservationCoordinator`), Chapter 4 section 4.7, Chapter 11 and its companion (`OverdueReport`), Appendix C sections C.8 and C.13. Not shown: the textbook's `meta/` folder (the lecturer's private material) and the other team's reference submission.
 
@@ -40,6 +44,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 **04 wireframes and plan card:** the briefs, documents 01 to 03, the domain model in PR #12, textbook Chapter 4 sections 4.2 and 4.4 and Appendix C.6, and the team's figure for Sprint 1: 5 hours each, then 8 hours each (Aland, 2026-12-11).
 
 **05 team agreement card:** the briefs, the merged Milestone 1 documents, textbook sections 3.7, 4.5 and 4.6 and Appendix C.4, C.7 and C.8, the Chapter 3 companion's WIP policy, and every review and comment on PRs #2 to #14 as returned by the GitHub API. The WIP limit follows the textbook (team decision, 2026-12-11: "go with what Polla suggests").
+
+**Evidence note card:** textbook section 4.6 and Appendix C.9, the repository, and the GitHub Actions run records.
 
 ## Output received
 **Starter card**, all in pull request "Sprint 0: starter listings, README and repository gate":
@@ -63,6 +69,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **05 team agreement card:** `docs/milestone-1/05-team-agreements-and-dod.md`: pending team review. The Definition of Done conditions and the agreement wording were proposed by the assistant.
 
+**Evidence note card:** the assistant made both practice commits (`2097402`, `03de339`), opened and closed draft PR #18 without merging, and wrote the evidence note: pending team review.
+
 ## Decision
 **Starter card:** PR #2 was approved and merged by Shko on 2026-12-11 with no changes requested. The approval came after the merge and carried no written findings, so it is not counted as review evidence on its own; `main` was protected afterwards (one approval and both CI checks required before merging).
 
@@ -76,6 +84,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **05 team agreement card:** Shko's review of PR #16 (2026-12-11, 21:04 UTC, changes requested) agreed the Definition of Done, the WIP rule and the Ready rule, and reported that his PR #8 and PR #14 reviews were AI-assisted; accepted.
 
+**Evidence note card:** TO FILL BY TEAM after review.
+
 ## Changes made
 **Starter card:** issue #3. A second reading found that `docs/starter/README.md` claimed "We added no fault that the briefs do not name", which is false for Domain B: several faults come from other parts of the briefs, and F6, F11 and F14 are team additions. The sentence was replaced and a Brief source column added. A reading on `Duration.toMinutes()` truncation was also recorded.
 
@@ -88,6 +98,8 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 **04 wireframes and plan card:** the rest of Milestone 2 is now nine rows, one per Milestone 2 deliverable plus the walkthrough, totalling 6.5 hours instead of 5.0; selected work 11.5, unallocated 1.3. Shko now writes the smell analysis.
 
 **05 team agreement card:** PR #8 and PR #14 reviews marked AI-assisted in the evidence table, the featured record, the time log and this record.
+
+**Evidence note card:** TO FILL BY TEAM after review.
 
 ## Verification
 **Starter card**, run by the assistant on 2026-12-11:
@@ -109,6 +121,8 @@ Independent of the assistant: TO FILL BY TEAM (for example, the reviewer reading
 
 **05 team agreement card:** every review link, verdict and timestamp in the evidence table was taken from `gh api .../reviews` and `.../issues/N/comments`. The AI-drafted marks follow items 7 and 8 above. `bash scripts/render-mermaid.sh` rendered the board diagram; `bash scripts/check.sh` passed. Independent of the assistant: TO FILL BY TEAM.
 
+**Evidence note card:** run results, job names, log lines and revisions were read from `gh run view` (including `--log-failed`); the local environment from `javac -version`, `bash --version`, `node --version` and `sw_vers`; the local failure-test claim from the PR #2 description. `bash scripts/check.sh` passed. Independent of the assistant: TO FILL BY TEAM.
+
 ## Limits
 **Starter card:** the checks show that the listings compile and that the gate passes and fails as designed. They do not show that the starter is a fair "before" for Domain B; only the team's review against the briefs can show that. No hosted CI result existed when this record was written.
 
@@ -121,3 +135,5 @@ Independent of the assistant: TO FILL BY TEAM (for example, the reviewer reading
 **04 wireframes and plan card:** the per-task hours are forecasts proposed by the assistant, not the team's own estimate until the review confirms them.
 
 **05 team agreement card:** the assistant can say which review texts it drafted, but cannot show that the others were written without other help.
+
+**Evidence note card:** only one kind of gate failure was demonstrated on hosted CI.

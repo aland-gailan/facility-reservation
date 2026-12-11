@@ -68,6 +68,7 @@ Each document arrives through its own pull request. When it is merged, its row h
 | 1 | [docs/milestone-1/03-backlog-and-acceptance.md](docs/milestone-1/03-backlog-and-acceptance.md) | Added (Deliverable 1.3) |
 | 1 | [docs/milestone-1/04-wireframes-and-plan.md](docs/milestone-1/04-wireframes-and-plan.md) | Added (Deliverable 1.4) |
 | 1 | [docs/milestone-1/05-team-agreements-and-dod.md](docs/milestone-1/05-team-agreements-and-dod.md) | Added (Deliverable 1.5) |
+| 1 | [docs/milestone-1/evidence-note.md](docs/milestone-1/evidence-note.md) | Added (C.9 evidence note: passing run, deliberate failure, restored pass) |
 | 2 | `docs/milestone-2/` | Not started |
 | 3 | `docs/milestone-3/`, `docs/ADR-001-layered-architecture.md` | Not started |
 | 4 | `docs/milestone-4/`, `docs/ADR-002-injected-change-and-flag.md` | Not started |
