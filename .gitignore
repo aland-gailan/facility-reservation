@@ -5,3 +5,6 @@
 node_modules/
 .DS_Store
 *.class
+
+# PDF build tooling (scripts/build-pdf.sh)
+.pdf-tools/

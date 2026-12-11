@@ -16,7 +16,7 @@ trim() { printf '%s' "$1" | sed -e 's/^[[:space:]]*//' -e 's/[[:space:]]*$//'; }
 
 # Text files we own (never .git, generated output or dependencies).
 text_files() {
-  find . \( -path ./.git -o -path ./node_modules -o -path ./.mermaid-out \) -prune -o \
+  find . \( -path ./.git -o -path ./node_modules -o -path ./.mermaid-out -o -path ./.pdf-tools \) -prune -o \
     -type f \( -name '*.md' -o -name '*.java' -o -name '*.sh' -o -name '*.yml' \
     -o -name '*.yaml' -o -name '*.csv' -o -name '*.txt' \) -print | sort
 }
@@ -64,7 +64,7 @@ done
 
 # ---------------------------------------------------------------------------
 section "3. Design only: no Java source outside docs/starter/"
-stray=$(find . \( -path ./.git -o -path ./docs/starter \) -prune -o -type f -name '*.java' -print)
+stray=$(find . \( -path ./.git -o -path ./docs/starter -o -path ./.pdf-tools -o -path ./node_modules \) -prune -o -type f -name '*.java' -print)
 if [ -z "$stray" ]; then
   pass "only the starter listings are .java files"
 else

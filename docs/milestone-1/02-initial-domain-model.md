@@ -44,7 +44,7 @@ Four core classes and two supporting enumerations. The diagram uses UML visibili
 
 ```mermaid
 classDiagram
-    direction LR
+    direction TB
 
     class FacilityCoordinator {
         -List~Reservation~ reservations
