@@ -145,13 +145,13 @@ The same change as a UML class diagram, grouped by package (textbook Figure 14.1
 
 ```mermaid
 classDiagram
-    direction TB
+    direction LR
     namespace application {
         class FacilityCoordinator {
             <<changed>>
-            -Map~OrganiserCategory, BookingPolicy~ policies
-            -ApprovalGate guestGate
-            +reserve(organiserId, roomId, start, end) ReservationResult
+            -policies
+            -guestGate
+            +reserve(...) ReservationResult
         }
     }
     namespace domain {
@@ -163,7 +163,7 @@ classDiagram
         }
         class BookingPolicy {
             <<interface>>
-            +check(period, activeReservations) Optional~RejectionReason~
+            +check(period, active)
         }
         class StudentClubPolicy {
             <<untouched>>
@@ -175,16 +175,16 @@ classDiagram
         }
         class ApprovalGate {
             <<interface>>
-            +check(organiserId, roomId, period) Optional~RejectionReason~
+            +check(organiser, room, period)
         }
         class GuestClearanceGate {
             <<new>>
-            -FeatureFlags flags
-            -ClearanceRegister register
+            -flags
+            -register
         }
         class ClearanceRegister {
             <<interface>>
-            +find(organiserId, roomId, date) Optional~GuestClearance~
+            +find(organiser, room, date)
         }
         class GuestClearance {
             <<new>>
@@ -220,7 +220,7 @@ classDiagram
     ClearanceRegister ..> GuestClearance : returns
     FileClearanceRegisterAdapter ..|> ClearanceRegister
     PropertiesFeatureFlags ..|> FeatureFlags
-    LegacyDirectoryAdapter ..> OrganiserCategory : CAT=EXT to EXTERNAL_GUEST
+    LegacyDirectoryAdapter ..> OrganiserCategory : CAT=EXT
     style StudentClubPolicy fill:#eeeeee,stroke:#777777
     style BookingPolicy fill:#eeeeee,stroke:#777777
     style FacilityCoordinator fill:#ffe6b3,stroke:#b37400
