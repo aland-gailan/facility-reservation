@@ -107,7 +107,7 @@ We broke this limit once, before it was written down: on 2026-12-11, cards #9 an
 | CI, `.github/workflows/ci.yml`: both scripts, as the jobs "Repository gate (scripts/check.sh)" and "Render Mermaid diagrams" | GitHub, on every pull request and every push to `main` | The pull request's checks; rendered SVGs kept as a run artefact |
 | Branch protection on `main`, set 2026-12-11 after PR #2 | GitHub, on every merge | Repository settings: a pull request, 1 approval and both CI checks are required; a new commit dismisses an earlier approval; no force pushes; applies to admins |
 
-A **deliberate failure and restored pass** (a pull request in which the gate is made to fail on purpose, then fixed) is the next card after this one. Its links will be added here when it is merged.
+**Deliberate failure and restored pass**, in practice [PR #18](https://github.com/aland-gailan/facility-reservation/pull/18) (closed without merging): removing the required README heading `## Fault tracker` made run [48875871183](https://github.com/aland-gailan/facility-reservation/actions/runs/48875871183) fail in the Repository gate; restoring it made run [48876037056](https://github.com/aland-gailan/facility-reservation/actions/runs/48876037056) pass. Details are in the evidence note (card #17, PR #19).
 
 ### Gaps and unavailable evidence
 
@@ -164,5 +164,5 @@ The breakdown is still a forecast. Whether 6.5 hours is enough will only be know
 
 - The Definition of Done and the team agreement are agreed by approving this pull request; until then they are a proposal.
 - Several review texts were drafted or assisted by AI (marked above: three AI-drafted, two AI-assisted). They show that Shko checked and posted the points, not that he found them unaided. Labels rest on what the assistant drafted and what Shko reported; nobody can show that an unmarked review had no other help.
-- The deliberate failure and restored pass is not yet done; it is the next card.
+- The deliberate failure showed one kind of gate failure (a missing heading) on hosted CI, not every kind.
 - No code was run. The checks verify the structure of the documents, not the correctness of the design.
