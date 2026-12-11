@@ -66,7 +66,7 @@ Each document arrives through its own pull request. When it is merged, its row h
 | 1 | [docs/milestone-1/01-vision-and-scope.md](docs/milestone-1/01-vision-and-scope.md) | Added (Deliverable 1.1) |
 | 1 | [docs/milestone-1/02-initial-domain-model.md](docs/milestone-1/02-initial-domain-model.md) | Added (Deliverable 1.2) |
 | 1 | [docs/milestone-1/03-backlog-and-acceptance.md](docs/milestone-1/03-backlog-and-acceptance.md) | Added (Deliverable 1.3) |
-| 1 | `docs/milestone-1/04-wireframes-and-plan.md` | Not yet added |
+| 1 | [docs/milestone-1/04-wireframes-and-plan.md](docs/milestone-1/04-wireframes-and-plan.md) | Added (Deliverable 1.4) |
 | 1 | [docs/milestone-1/05-team-agreements-and-dod.md](docs/milestone-1/05-team-agreements-and-dod.md) | Added (Deliverable 1.5) |
 | 2 | `docs/milestone-2/` | Not started |
 | 3 | `docs/milestone-3/`, `docs/ADR-001-layered-architecture.md` | Not started |
