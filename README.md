@@ -59,9 +59,9 @@ Then read, in this order:
 
 ## Milestone documents
 
-Each document arrives through its own pull request. When it is merged, its row here becomes a link.
+Each milestone also has a Moodle PDF in `submissions/`, built with `bash scripts/build-pdf.sh <n>`.
 
-| Milestone | Document | Status |
+| Milestone | Documents | Status |
 |---|---|---|
 | 1 | [docs/milestone-1/01-vision-and-scope.md](docs/milestone-1/01-vision-and-scope.md) | Added (Deliverable 1.1) |
 | 1 | [docs/milestone-1/02-initial-domain-model.md](docs/milestone-1/02-initial-domain-model.md) | Added (Deliverable 1.2) |
@@ -69,9 +69,9 @@ Each document arrives through its own pull request. When it is merged, its row h
 | 1 | [docs/milestone-1/04-wireframes-and-plan.md](docs/milestone-1/04-wireframes-and-plan.md) | Added (Deliverable 1.4) |
 | 1 | [docs/milestone-1/05-team-agreements-and-dod.md](docs/milestone-1/05-team-agreements-and-dod.md) | Added (Deliverable 1.5) |
 | 1 | [docs/milestone-1/evidence-note.md](docs/milestone-1/evidence-note.md) | Added (C.9 evidence note: passing run, deliberate failure, restored pass) |
-| 2 | `docs/milestone-2/` | Not started |
-| 3 | `docs/milestone-3/`, `docs/ADR-001-layered-architecture.md` | Not started |
-| 4 | `docs/milestone-4/`, `docs/ADR-002-injected-change-and-flag.md` | Not started |
+| 2 | [01](docs/milestone-2/01-smells-and-solid-model.md), [02](docs/milestone-2/02-interfaces-and-dip.md), [03](docs/milestone-2/03-tdd-and-test-doubles.md), [04](docs/milestone-2/04-sprint-1-retrospective.md) | Added (Deliverables 2.1 to 2.4) |
+| 3 | [01](docs/milestone-3/01-adapter-and-creational-patterns.md), [02](docs/milestone-3/02-strategy-and-state-models.md), [03](docs/milestone-3/03-layered-package-architecture.md), [04](docs/milestone-3/04-sprint-2-retrospective.md), [ADR-001](docs/ADR-001-layered-architecture.md), [dependencies.csv](docs/architecture/dependencies.csv) | Added (Deliverables 3.1 to 3.4) |
+| 4 | [01](docs/milestone-4/01-legacy-characterisation-and-seam.md), [02](docs/milestone-4/02-flow-metrics-and-change-impact.md), [03](docs/milestone-4/03-boundary-tests-flag-and-cicd.md), [04](docs/milestone-4/04-sprint-3-retrospective.md), [ADR-002](docs/ADR-002-injected-change-and-flag.md) | Added (Deliverables 4.1 to 4.3) |
 
 ## How we work
 
@@ -107,20 +107,22 @@ The faults are numbered in the [fault catalogue](docs/starter/README.md#fault-ca
 
 | Fault | Starter file | Short description | Milestone 1 | Milestone 2 | Milestone 3 | Milestone 4 |
 |---|---|---|---|---|---|---|
-| F1 | `FacilityCoordinator` | Internal mutable list returned by a public getter | Fixed in design: [02](docs/milestone-1/02-initial-domain-model.md#diagnosis-of-the-starter) | | | |
-| F2 | `FacilityCoordinator` | `Reservation` has public mutable fields | Fixed in design: [02](docs/milestone-1/02-initial-domain-model.md#diagnosis-of-the-starter) | | | |
-| F3 | `FacilityCoordinator` | No confirmation value object | Fixed in design: [02](docs/milestone-1/02-initial-domain-model.md#diagnosis-of-the-starter) | | | |
-| F4 | `FacilityCoordinator` | No interval invariant (equal or reversed start and end accepted) | Fixed in design: [02](docs/milestone-1/02-initial-domain-model.md#diagnosis-of-the-starter) | | | |
-| F5 | `FacilityCoordinator` | Room rules, quotas, conflicts and console output in one method | Partly, in design: [02](docs/milestone-1/02-initial-domain-model.md#diagnosis-of-the-starter) | Planned | | |
-| F6 | `FacilityCoordinator` | Organiser type is a raw `String` | | Planned | | |
-| F7 | `FacilityCoordinator` | Limits are magic numbers inside `if` branches | | Planned | | |
-| F8 | `FacilityCoordinator` | Calls `LocalDateTime.now()` directly | | Planned | | |
-| F9 | `LegacyOvertimePenaltyReport` | Reads the system clock, including inside the loop | | | | Planned |
-| F10 | `LegacyOvertimePenaltyReport` | Hardcoded penalty rates and grace periods | | | | Planned |
-| F11 | `LegacyOvertimePenaltyReport` | Rate branches written twice | | | | Planned |
-| F12 | `LegacyOvertimePenaltyReport` | `else` charges any other category a default rate (SD-01) | | | | Planned (pin and log, not fix) |
-| F13 | `LegacyOvertimePenaltyReport` | Table formatting in the same method as the calculation | | | | Planned |
-| F14 | `LegacyOvertimePenaltyReport` | `double` used for money | | | | Planned |
+| F1 | `FacilityCoordinator` | Internal mutable list returned by a public getter | Fixed in design: [02](docs/milestone-1/02-initial-domain-model.md#diagnosis-of-the-starter) |  |  |  |
+| F2 | `FacilityCoordinator` | `Reservation` has public mutable fields | Fixed in design: [02](docs/milestone-1/02-initial-domain-model.md#diagnosis-of-the-starter) |  |  |  |
+| F3 | `FacilityCoordinator` | No confirmation value object | Fixed in design: [02](docs/milestone-1/02-initial-domain-model.md#diagnosis-of-the-starter) |  |  |  |
+| F4 | `FacilityCoordinator` | No interval invariant (equal or reversed start and end accepted) | Fixed in design: [02](docs/milestone-1/02-initial-domain-model.md#diagnosis-of-the-starter) |  |  |  |
+| F5 | `FacilityCoordinator` | Room rules, quotas, conflicts and console output in one method | Partly, in design: [02](docs/milestone-1/02-initial-domain-model.md#diagnosis-of-the-starter) | Fixed in design: [M2 01](docs/milestone-2/01-smells-and-solid-model.md#responsibility-allocation) (policies, ports) |  |  |
+| F6 | `FacilityCoordinator` | Organiser type is a raw `String` |  | Fixed in design: [M2 01](docs/milestone-2/01-smells-and-solid-model.md#responsibility-allocation) (`OrganiserCategory`) |  |  |
+| F7 | `FacilityCoordinator` | Limits are magic numbers inside `if` branches |  | Fixed in design: [M2 01](docs/milestone-2/01-smells-and-solid-model.md#responsibility-allocation) (named limits) |  |  |
+| F8 | `FacilityCoordinator` | Calls `LocalDateTime.now()` directly |  | Fixed in design: [M2 02](docs/milestone-2/02-interfaces-and-dip.md#client-owned-ports) (`TimeSource`) |  |  |
+| F9 | `LegacyOvertimePenaltyReport` | Reads the system clock, including inside the loop |  |  |  | Seam, step 1: [M4 01](docs/milestone-4/01-legacy-characterisation-and-seam.md#refactoring-sequence) |
+| F10 | `LegacyOvertimePenaltyReport` | Hardcoded penalty rates and grace periods |  |  |  | Named constants, step 6: [M4 01](docs/milestone-4/01-legacy-characterisation-and-seam.md#refactoring-sequence) |
+| F11 | `LegacyOvertimePenaltyReport` | Rate branches written twice |  |  |  | Extract Method, steps 2 and 3: [M4 01](docs/milestone-4/01-legacy-characterisation-and-seam.md#refactoring-sequence) |
+| F12 | `LegacyOvertimePenaltyReport` | `else` charges any other category a default rate (SD-01) |  |  |  | Pinned (CH-09) and logged as SD-01 ([#32](https://github.com/aland-gailan/facility-reservation/issues/32)), not fixed |
+| F13 | `LegacyOvertimePenaltyReport` | Table formatting in the same method as the calculation |  |  |  | Extract Method and Class, steps 5 and 7: [M4 01](docs/milestone-4/01-legacy-characterisation-and-seam.md#refactoring-sequence) |
+| F14 | `LegacyOvertimePenaltyReport` | `double` used for money |  |  |  | Identified; deferred as a behaviour change: [M4 01](docs/milestone-4/01-legacy-characterisation-and-seam.md#refactoring-sequence) |
+| F15 | `LegacyOvertimePenaltyReport` | Locale-dependent number formatting (found by characterisation) |  |  |  | Identified; deferred: [M4 01](docs/milestone-4/01-legacy-characterisation-and-seam.md#refactoring-sequence) |
+| F16 | `LegacyOvertimePenaltyReport` | A null category crashes the report (found by characterisation, CH-12) |  |  |  | Pinned (CH-12); deferred: [M4 01](docs/milestone-4/01-legacy-characterisation-and-seam.md#refactoring-sequence) |
 
 ## What this evidence does not show
 
