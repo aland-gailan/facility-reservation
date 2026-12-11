@@ -44,14 +44,14 @@ One record for the whole of Milestone 1 (Sprint 0). Each card that used an assis
 
 **01 vision card:** review on PR #6 requested one change (scope columns, point 3); accepted. Q1 answer (enquiry answers past periods in Sprint 1) agreed in that review.
 
-**03 backlog card:** TO FILL BY TEAM after review.
+**03 backlog card:** accepted. Shko's approving review of PR #8 (2026-12-11, 20:09 UTC) agreed the points, the order and AQ-05's two cases; Aland kept the points unchanged. The proposed points were therefore accepted without a separate team estimate.
 
 ## Changes made
 **Starter card:** issue #3. A second reading found that `docs/starter/README.md` claimed "We added no fault that the briefs do not name", which is false for Domain B: several faults come from other parts of the briefs, and F6, F11 and F14 are team additions. The sentence was replaced and a Brief source column added. A reading on `Duration.toMinutes()` truncation was also recorded.
 
 **01 vision card:** the scope table columns now mean "in this slice" and "not in this slice", and each deferred item names its milestone and sprint, following the PR #6 review.
 
-**03 backlog card:** TO FILL BY TEAM after review.
+**03 backlog card:** none to the content. Issue #9 changed "proposed" to "agreed" for the points.
 
 ## Verification
 **Starter card**, run by the assistant on 2026-12-11:
