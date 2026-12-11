@@ -22,9 +22,9 @@ Domain B: University Room and Facility Reservation System. Sprint 0. Textbook al
 
 ## Ordered product backlog
 
-`US-` marks a user story and `EN-` an enabling item, as in the textbook (section 3.6). The order is a decision, not a ranking of equal priorities. Estimates are relative story points (1, 2, 3, 5, 8), proposed by the assistant and **to be confirmed by the team** at Sprint 1 planning.
+`US-` marks a user story and `EN-` an enabling item, as in the textbook (section 3.6). The order is a decision, not a ranking of equal priorities. Estimates are relative story points (1, 2, 3, 5, 8). The assistant proposed them; the team kept them unchanged on 2026-12-11 (Aland in chat, Shko in his PR #8 review).
 
-| Order | ID | Epic | Item | Relationship to the starter | Points (proposed) | Planned milestone |
+| Order | ID | Epic | Item | Relationship to the starter | Points | Planned milestone |
 |---:|---|---|---|---|---:|---|
 | 1 | US-01 | EP-1 | As a campus coordinator, I want to see whether one room is free for one period, so that I can answer an organiser without creating or changing any reservation | No query exists; the only way to find out is `reserve`, which stores a record | 3 | M1 (specified), M2 (tests) |
 | 2 | US-02 | EP-1 | As a campus coordinator, I want a reservation request to return either a confirmation with a reference or a rejection that names the rule, so that I can tell the organiser exactly what happened | `reserve` returns `true` or `false` and prints text (F3); accepts reversed periods (F4) | 3 | M2 |
@@ -99,7 +99,7 @@ None. The starter's only operation is `reserve`, which stores a record when it s
 
 ### Estimate
 
-3 points (proposed by the assistant; to be confirmed by the team). Assumes no room catalogue lookup and no user interface beyond wireframe View C.
+3 points, agreed by the team on 2026-12-11. Assumes no room catalogue lookup and no user interface beyond wireframe View C.
 
 ### Completion evidence
 
@@ -233,5 +233,5 @@ To be specified as AAA tests T-05 (case a) and T-06 (case b) in Milestone 2. No 
 ## What this evidence does not show
 
 - No code was run. The acceptance examples say what must be observed; nothing here shows that any design meets them yet. That is the job of the Milestone 2 test specifications T-01 to T-06.
-- The story points are proposals. The team has not yet estimated together.
+- The story points were proposed by the assistant and kept by the team without a separate estimation session, so they are not evidence of an independent team estimate.
 - The backlog order reflects our reading of value and dependency. No organiser or coordinator was asked.
