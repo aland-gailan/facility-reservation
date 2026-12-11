@@ -94,7 +94,7 @@ Each document arrives through its own pull request. When it is merged, its row h
 
 CI (`.github/workflows/ci.yml`) runs both scripts on every pull request and on every push to `main`, as two jobs: **Repository gate** and **Render Mermaid diagrams**. The rendered SVGs are kept as a run artefact.
 
-## Fault tracker
+## Fault table
 
 The faults are numbered in the [fault catalogue](docs/starter/README.md#fault-catalogue). This table shows where each one is planned to be addressed and, once a pull request is merged, where it was addressed. "Planned" is an intention, not evidence.
 
