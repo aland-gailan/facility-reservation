@@ -21,17 +21,19 @@ What the vision deliberately does not promise: authentication, a real room catal
 
 "Baseline" is what the starter listing [`FacilityCoordinator.java`](../starter/FacilityCoordinator.java) does today (see the [starter README](../starter/README.md) for its faults). The **next vertical slice** is the availability enquiry: inspect whether one room is free for one period without creating or modifying any reservation. Its story card and acceptance examples AQ-01 to AQ-05 are in `03-backlog-and-acceptance.md`.
 
-| Area | Baseline starter capability | Next vertical slice (Sprint 1) | Deliberately deferred |
+The columns are about **the slice**, not about time. Sprint 1 is also the sprint in which Milestone 2 is designed (the Milestone 2 brief is "Sprint 1"), so some deferred items are still Sprint 1 work: they are design work outside this user-visible slice, not work pushed to a later sprint. The deferred column labels each item with the milestone and sprint where it is planned.
+
+| Area | Baseline starter capability | Selected next vertical slice (for Sprint 1) | Deliberately deferred capabilities (not in this slice) |
 |---|---|---|---|
 | Availability enquiry | None. The only way to learn whether a room is free is to try to reserve it, which stores a record on success | A read-only enquiry for one room and one period that answers Available, Unavailable or Invalid period, with state unchanged in every case | Listing free periods for a day; searching across rooms; suggesting alternatives |
 | Time period | Two `LocalDateTime` fields with no invariant: equal or reversed start and end are accepted (F4) | A period value object that refuses equal or reversed start and end, using half-open `[start, end)` (DN-2) | Time zones, recurring bookings, changeover gaps between bookings |
 | Conflict rule | Same room and `r.start < end && start < r.end`, correct for valid periods | Reused unchanged by the enquiry: adjacent periods do not conflict, a different room never conflicts | Conflicts across linked rooms (for example a hall split into two) |
 | Reading stored reservations | `getReservations()` returns the internal mutable list (F1) | The enquiry reads reservations without exposing or changing the list; any list returned is a read-only copy | Reporting and search over reservations |
-| Reservation request | `reserve(...)` returns `true` or `false` and prints a message (F3, F5) | Not changed in Sprint 1. The redesigned model in `02-initial-domain-model.md` shows its target shape | Confirmation value object in code, policy split by organiser category (Milestone 2) |
-| Organiser categories | Raw strings `STUDENT_CLUB` and `ACADEMIC_DEPARTMENT` (F6) | Not used by the enquiry: availability does not depend on who asks | Category type and one policy per category (Milestone 2); organiser directory (Milestone 3); `EXTERNAL_GUEST` (CR-01, Milestone 4) |
-| Quotas and duration caps | Club 2 reservations of at most 180 minutes; department 5 of at most 480 minutes, as magic numbers (F7) | Not changed | Named limits in policy classes (Milestone 2) |
-| Past requests | Compared with `LocalDateTime.now()` (F8) | The enquiry does not apply the past-date rule (see open question Q1) | Injected clock (Milestone 2) |
-| Reservation lifecycle | Every stored reservation counts as active; no cancellation | Not changed | Confirm, check-in, complete, cancel (Milestone 3) |
+| Reservation request | `reserve(...)` returns `true` or `false` and prints a message (F3, F5) | Not part of this slice. The redesigned model in `02-initial-domain-model.md` shows its target shape | Confirmation result and policy split by organiser category (Milestone 2 design, Sprint 1) |
+| Organiser categories | Raw strings `STUDENT_CLUB` and `ACADEMIC_DEPARTMENT` (F6) | Not used by the enquiry: availability does not depend on who asks | Category type and one policy per category (Milestone 2 design, Sprint 1); organiser directory (Milestone 3, Sprint 2); `EXTERNAL_GUEST` (CR-01, Milestone 4, Sprint 3) |
+| Quotas and duration caps | Club 2 reservations of at most 180 minutes; department 5 of at most 480 minutes, as magic numbers (F7) | Not part of this slice | Named limits in policy classes (Milestone 2 design, Sprint 1) |
+| Past requests | Compared with `LocalDateTime.now()` (F8) | The enquiry does not apply the past-date rule (see open question Q1) | Injected clock for the past-date rule (Milestone 2 design, Sprint 1) |
+| Reservation lifecycle | Every stored reservation counts as active; no cancellation | Not part of this slice | Confirm, check-in, complete, cancel (Milestone 3, Sprint 2) |
 | Rooms | Room code must start with `SR-`, `LAB-` or `HALL-`; no catalogue | The enquiry applies the same room-code rule | Room catalogue, capacity, equipment |
 | Storage | One in-memory list inside the coordinator | In memory, behind a repository interface (DN-1) | Database or file persistence |
 | User interface | Console messages only | Wireframe View C (read-only availability enquiry) in `04-wireframes-and-plan.md` | Any implemented user interface |
@@ -73,7 +75,7 @@ Temporary. Each one is our assumption, not a fact from the brief, and each has a
 
 | ID | Question | Who decides | Decide by |
 |---|---|---|---|
-| Q1 | Should an availability enquiry about a period in the past be answered, or refused like a past reservation request? For Sprint 1 the enquiry answers it | Team, confirming with the module leader | Milestone 2 specification of the past-date rule |
+| Q1 | Should an availability enquiry about a period in the past be answered, or refused like a past reservation request? For Sprint 1 the enquiry answers it; the team agreed this in the PR #6 review, and the module leader has not yet confirmed it | Team, confirming with the module leader | Milestone 2 specification of the past-date rule |
 | Q2 | Should a room code outside the three prefixes be refused (as today) or looked up somewhere? | Team | Before rooms outside the sample set are used |
 
 ## Decision notes
