@@ -26,10 +26,10 @@ To show the dependency check works on hosted CI, not only locally: on a practice
 
 | Step | Commit | Hosted run | Result |
 |---|---|---|---|
-| Violation added | PRACTICE_RED_SHA | PRACTICE_RED_RUN | PRACTICE_RED_RESULT |
-| Row removed | PRACTICE_GREEN_SHA | PRACTICE_GREEN_RUN | PRACTICE_GREEN_RESULT |
+| Violation added | `388b0d7` | [48884612460](https://github.com/aland-gailan/facility-reservation/actions/runs/48884612460) | **Failure** in Repository gate: `FAIL  forbidden dependency: Reservation (domain) -> InMemoryReservationRepository (infrastructure)`, exit code 1. The Mermaid job passed, so the check caused the red result |
+| Row removed | `8c71e3c` | [48884849872](https://github.com/aland-gailan/facility-reservation/actions/runs/48884849872) | **Success**, both jobs; the CSV was again identical to the Milestone 3 branch |
 
-The practice pull request PRACTICE_PR was closed without merging.
+The practice pull request [#30](https://github.com/aland-gailan/facility-reservation/pull/30) was closed without merging.
 
 ## Retrospective: Aland and Shko, Sprint 2
 
