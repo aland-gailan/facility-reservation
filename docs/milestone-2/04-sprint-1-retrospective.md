@@ -18,10 +18,10 @@ Sprint 1 was one compressed working session on 2026-12-12 (constraint C3). Its c
 
 | Card | Deliverable | Pull request | Board status |
 |---|---|---|---|
-| [#24](https://github.com/aland-gailan/facility-reservation/issues/24) | 2.1 and 2.2 | [#26](https://github.com/aland-gailan/facility-reservation/pull/26) | TO FILL BY TEAM (Done once merged) |
-| [#25](https://github.com/aland-gailan/facility-reservation/issues/25) | 2.3 and 2.4 | this pull request | TO FILL BY TEAM (Done once merged) |
+| [#24](https://github.com/aland-gailan/facility-reservation/issues/24) | 2.1 and 2.2 | [#26](https://github.com/aland-gailan/facility-reservation/pull/26) | Done (merged 2026-12-11 22:43 UTC) |
+| [#25](https://github.com/aland-gailan/facility-reservation/issues/25) | 2.3 and 2.4 | [#27](https://github.com/aland-gailan/facility-reservation/pull/27) | Done (merged 2026-12-11 23:01 UTC) |
 
-Definition of Done: the ten conditions in [`05-team-agreements-and-dod.md`](../milestone-1/05-team-agreements-and-dod.md#conditions). A card is Done only when reviewed, green and merged; at the time of writing both cards are in Review.
+Definition of Done: the ten conditions in [`05-team-agreements-and-dod.md`](../milestone-1/05-team-agreements-and-dod.md#conditions). A card is Done only when reviewed, green and merged; both cards reached Done. (Times are UTC; in Erbil it was already 2026-12-12.)
 
 **WIP exception.** To meet the deadline, the Milestone 2, 3 and 4 pull requests were opened in one session and are in Review together, above the limit of 2. This is a deliberate break of our own agreement, recorded here rather than hidden.
 
@@ -31,15 +31,17 @@ The Milestone 1 forecast (`04-wireframes-and-plan.md`, iteration plan) was 11.0 
 
 | Work | Forecast (person-hours) | Actual |
 |---|---:|---|
-| US-01 slice tasks (contract, modelling, AAA, review) | 5.0 | TO FILL BY TEAM |
-| Rest of Milestone 2 (2.1 to 2.4) | 6.0 | TO FILL BY TEAM |
-| **Total** | **11.0** | TO FILL BY TEAM |
+| Card [#24](https://github.com/aland-gailan/facility-reservation/issues/24) (2.1 and 2.2) | | 0.93 h elapsed |
+| Card [#25](https://github.com/aland-gailan/facility-reservation/issues/25) (2.3 and 2.4) | | 1.23 h elapsed |
+| US-01 slice tasks (contract, modelling, AAA, review) | 5.0 | inside the two cards above |
+| Rest of Milestone 2 (2.1 to 2.4) | 6.0 | inside the two cards above |
+| **Total** | **11.0** person-hours | **1.23 h** elapsed for the whole sprint (21:47 to 23:01 UTC; the two cards overlapped) |
 
-Clock time per card is measured the same way as Sprint 0 (issue created to pull request merged, [`docs/time-log.md`](../time-log.md#how-time-is-measured)) and is added when the cards are merged. Person-hours of effort were not recorded, so the "Actual" column needs the team's own figures.
+Actual is clock time from GitHub, measured the same way as Sprint 0 (issue created to pull request merged, [`docs/time-log.md`](../time-log.md#how-time-is-measured)), by `scripts/flow-metrics.py`. Person-hours of effort were not recorded (team decision in the time log), so actual and forecast are different units. What the comparison does show: the sprint took about a ninth of the forecast in elapsed time, because the assistant drafted the documents (the forecast assumed the team writes them) and the team only reviewed. The forecast was therefore wrong in its assumption, not in its arithmetic. Recorded by the assistant from GitHub data at Aland's request, 2026-12-12.
 
 ## Sprint 2 forecast
 
-Sprint 2 is Milestone 3. Proposed by the assistant; TO FILL BY TEAM to confirm.
+Sprint 2 is Milestone 3. Proposed by the assistant and kept by Aland. Measured afterwards: card [#28](https://github.com/aland-gailan/facility-reservation/issues/28) took 1.19 h elapsed against this 4.0-hour forecast, for the same reason as Sprint 1.
 
 | Work (Milestone 3 deliverable) | Aland | Shko | Total |
 |---|---:|---:|---:|
@@ -51,12 +53,12 @@ Sprint 2 is Milestone 3. Proposed by the assistant; TO FILL BY TEAM to confirm.
 
 ## Pull request review records
 
-The brief asks for at least two reviews in Sprint 1 that checked SOLID contracts or AAA completeness and found a concrete improvement. Both Sprint 1 pull requests ask for exactly that in their "Review focus". The records are filled from the real reviews; none is written in advance.
+The brief asks for at least two reviews in Sprint 1 that checked SOLID contracts or AAA completeness and found a concrete improvement. Both Sprint 1 pull requests asked for exactly that in their "Review focus". The records below are copied from GitHub. **Only one of the two reviews meets the brief**: the approval on #26 has no written text, so it shows no check and no finding. An earlier review on #27 (22:28 UTC) contained unfilled template placeholders such as `[TestClassName]`, so it is not counted.
 
 | PR | What the reviewer was asked to check | Review (link) | What was checked | Concrete improvement found | What changed |
 |---|---|---|---|---|---|
-| [#26](https://github.com/aland-gailan/facility-reservation/pull/26) | Policy contract and LSP, composition root, failure policy | TO FILL BY TEAM | TO FILL BY TEAM | TO FILL BY TEAM | TO FILL BY TEAM |
-| This PR | AAA completeness: off-by-one pairs, state unchanged, spy versus mock | TO FILL BY TEAM | TO FILL BY TEAM | TO FILL BY TEAM | TO FILL BY TEAM |
+| [#26](https://github.com/aland-gailan/facility-reservation/pull/26) | Policy contract and LSP, composition root, failure policy | [Approval, 22:43 UTC](https://github.com/aland-gailan/facility-reservation/pull/26#pullrequestreview-6307816407) | Not stated: the approval has no written text | **None recorded** | Nothing |
+| [#27](https://github.com/aland-gailan/facility-reservation/pull/27) | AAA completeness: off-by-one pairs, state unchanged, spy versus mock | [Written review, 22:45 UTC](https://github.com/aland-gailan/facility-reservation/pull/27#pullrequestreview-6307844427) (later dismissed by branch protection when the merge-base changed; re-approved without text at 23:01) | Off-by-one coverage at limit minus one, limit and limit plus one across T-01 to T-18; every rejection asserts state unchanged and zero sends; `RecordingNotificationSender` correctly a spy, not a mock | Say in the Sprint 1 review table which team-filled figures were still pending before submission | Done in this update: every pending figure is now filled from measurements or stated as not recorded |
 
 ## Retrospective: Aland and Shko, Sprint 1
 
@@ -70,10 +72,10 @@ Appendix C.12.
 
 | Observation | Evidence | Action | Owner and date |
 |---|---|---|---|
-| Shared files caused repeated conflicts, and every conflict fix dismissed an approval | PRs #14, #16, #19, #21 each needed a merge of `main`; approvals on #19 and #21 were dismissed and re-given | Update the AI record, manifest and README only in the last pull request of each milestone, or stack branches | TO FILL BY TEAM |
-| Small cards gave many review rounds for little content | Sprint 0: 10 cards for one milestone (`docs/time-log.md`) | One or two cards per milestone, each with a clear review focus | TO FILL BY TEAM |
-| Reviews found real problems | PR #6 scope columns, PR #10 time-log distortion, PR #14 estimate, PR #16 AI labels (`05-team-agreements-and-dod.md`) | Keep a written review focus on every pull request | TO FILL BY TEAM |
-| Sprint 1 broke the WIP limit on purpose | Milestone 2 to 4 pull requests open together | Return to a WIP limit of 2 if any further work is planned | TO FILL BY TEAM |
+| Shared files caused repeated conflicts, and every conflict fix dismissed an approval | PRs #14, #16, #19, #21 each needed a merge of `main`; approvals on #19 and #21 were dismissed and re-given | Update the AI record, manifest and README only in the last pull request of each milestone, or stack branches | Aland, from Sprint 2 (2026-12-12) |
+| Small cards gave many review rounds for little content | Sprint 0: 10 cards for one milestone (`docs/time-log.md`) | One or two cards per milestone, each with a clear review focus | Aland, from Sprint 2 (2026-12-12) |
+| Reviews found real problems | PR #6 scope columns, PR #10 time-log distortion, PR #14 estimate, PR #16 AI labels (`05-team-agreements-and-dod.md`) | Keep a written review focus on every pull request | Aland, from Sprint 2 (2026-12-12) |
+| Sprint 1 broke the WIP limit on purpose | Milestone 2 to 4 pull requests open together | Return to a WIP limit of 2 if any further work is planned | Aland, for any work after Milestone 4 |
 
 ### Process note
 
@@ -81,7 +83,11 @@ The compressed timeline (one session per sprint) helped the team finish, but it 
 
 ### Actions agreed
 
-TO FILL BY TEAM: at most three, each with an owner and a date. Proposed: (1) shared files in the last pull request only; (2) one written review focus per pull request.
+1. Shared files (README, manifest, traceability, AI record) change only in a milestone's last pull request. Owner: Aland, from Sprint 2.
+2. Every pull request carries a written review focus. Owner: Aland, from Sprint 2.
+3. One or two cards per milestone instead of one per file. Owner: Aland, from Sprint 2.
+
+Recorded by the assistant from GitHub data at Aland's request, 2026-12-12; Aland asked for these to be recorded, they were not discussed in a meeting.
 
 ### Last retrospective's actions
 

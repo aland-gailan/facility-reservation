@@ -15,13 +15,13 @@ The Milestone 2 brief, the merged Milestone 1 documents (class names, acceptance
 `docs/milestone-2/01` to `04`, the Milestone 2 rows in `docs/traceability.md`, and the Milestone 2 PDF. Every design choice (policy contract, ports, failure policy, test cases, double kinds) was proposed by the assistant.
 
 ## Decision
-TO FILL BY TEAM after review: what the team accepted, rejected or changed.
+Accepted as drafted. Shko approved [#26](https://github.com/aland-gailan/facility-reservation/pull/26) (22:43 UTC) and [#27](https://github.com/aland-gailan/facility-reservation/pull/27) (23:01 UTC) and merged both; nothing was rejected. His written review on #27 (22:45 UTC) asked that the Sprint 1 review table say which team figures were still pending; that request is met by the follow-up that filled them from measurements. Recorded by the assistant from GitHub data at Aland's request, 2026-12-12.
 
 ## Changes made
-TO FILL BY TEAM after review.
+No content changes by the team before merge; the later commits on the branches only merged `main`. After merge, the team-data placeholders were filled from GitHub measurements (hours as elapsed time, review records copied from GitHub).
 
 ## Verification
-By the assistant: class and fault names checked against Milestone 1 and the starter; limits in T-08 to T-16 checked against the policy contract; `bash scripts/check.sh` and `bash scripts/render-mermaid.sh` passed. Independent of the assistant: TO FILL BY TEAM (the reviews on PRs #26 and #27).
+By the assistant: class and fault names checked against Milestone 1 and the starter; limits in T-08 to T-16 checked against the policy contract; `bash scripts/check.sh` and `bash scripts/render-mermaid.sh` passed. Independent of the assistant: Shko's written review on #27 checked the off-by-one pairs, state unchanged on rejection and the spy classification. #26 has no written review.
 
 ## Limits
-The assistant cannot supply the team's hours, board moves, review findings or retrospective decisions; those are marked `TO FILL BY TEAM`. Speed was preferred to iteration, so the design had no team discussion before review.
+The assistant cannot supply the team's hours, board moves, review findings or retrospective decisions; they were later filled from GitHub measurements, and effort per person is stated as not recorded. Speed was preferred to iteration, so the design had no team discussion before review.

@@ -50,7 +50,7 @@ Still unsolved: whether `FacilityCoordinator` should split into one class per us
 
 ## Validation and review
 
-Verification: `scripts/check.sh` check 6 passes on `dependencies.csv`, and it failed on a deliberately added forbidden row, then passed again when the row was removed ([Sprint 2 retrospective](milestone-3/04-sprint-2-retrospective.md#deliberate-dependency-violation)). Review: TO FILL BY TEAM (the reviewer of the Milestone 3 pull request, what they checked, and what changed). No review is claimed until it exists.
+Verification: `scripts/check.sh` check 6 passes on `dependencies.csv`, and it failed on a deliberately added forbidden row, then passed again when the row was removed ([Sprint 2 retrospective](milestone-3/04-sprint-2-retrospective.md#deliberate-dependency-violation)). Review: Shko approved the Milestone 3 pull request ([#29](https://github.com/aland-gailan/facility-reservation/pull/29), 23:06 UTC on 2026-12-11) without written text; no reviewer check of the dependency directions is recorded, so check 6 is the only verification of them. Recorded by the assistant from GitHub data at Aland's request, 2026-12-12.
 
 ## Revisit triggers
 

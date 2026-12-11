@@ -152,7 +152,7 @@ Step 1 matters because a sketch that said "available" after quietly holding the 
 
 ## Iteration plan: Aland and Shko, Sprint 1
 
-Appendix C.6. Sprint 1 is the Milestone 2 working session (constraint C3); its date is TO FILL BY TEAM when the session is booked.
+Appendix C.6. Sprint 1 is the Milestone 2 working session (constraint C3); it took place on 2026-12-11 from 21:47 to 23:01 UTC (2026-12-12 in Erbil), measured from GitHub (Sprint 1 review in Milestone 2).
 
 ### Iteration goal
 

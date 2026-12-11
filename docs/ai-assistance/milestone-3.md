@@ -15,13 +15,13 @@ The Milestone 3 brief, the Milestone 1 and 2 documents (class names, ports, poli
 `docs/milestone-3/01` to `04`, `docs/ADR-001-layered-architecture.md`, `docs/architecture/dependencies.csv`, check 6 in `scripts/check.sh`, the practice pull request with its red and green runs, and the Milestone 3 PDF. All design choices (adapter translation, Decorator order, state table, package allocation) were proposed by the assistant.
 
 ## Decision
-TO FILL BY TEAM after review.
+Accepted as drafted. Shko approved [#29](https://github.com/aland-gailan/facility-reservation/pull/29) (23:06 UTC) without written text and merged it; nothing was rejected. Recorded by the assistant from GitHub data at Aland's request, 2026-12-12.
 
 ## Changes made
-TO FILL BY TEAM after review.
+No content changes by the team before merge; the later commits only merged `main` into the branch.
 
 ## Verification
-By the assistant: every class in the diagrams appears once in the package table and in the CSV; Ca, Ce and I were computed from the CSV by script; every forbidden matrix cell and an unknown package were added locally and each failed the gate; the transition table was checked for 20 cells (5 permitted, 15 rejected) against T-19 to T-38. Independent of the assistant: TO FILL BY TEAM.
+By the assistant: every class in the diagrams appears once in the package table and in the CSV; Ca, Ce and I were computed from the CSV by script; every forbidden matrix cell and an unknown package were added locally and each failed the gate; the transition table was checked for 20 cells (5 permitted, 15 rejected) against T-19 to T-38. Independent of the assistant: none recorded; the approval on #29 has no text, so check 6 on hosted CI is the only independent check.
 
 ## Limits
 Review comes after drafting, not during it; the provider contract of the legacy directory is assumed.
