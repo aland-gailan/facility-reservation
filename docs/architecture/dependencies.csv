@@ -62,3 +62,4 @@ HttpLegacyDirectoryClient,infrastructure,LegacyDirectoryResponse,infrastructure
 Reservation,domain,LifecycleStatus,domain
 ReservationState,domain,LifecycleStatus,domain
 TransitionResult,domain,LifecycleStatus,domain
+Reservation,domain,InMemoryReservationRepository,infrastructure
