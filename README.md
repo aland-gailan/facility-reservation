@@ -97,7 +97,7 @@ CI (`.github/workflows/ci.yml`) runs both scripts on every pull request and on e
 
 ## Building the Moodle PDF
 
-`bash scripts/build-pdf.sh 1` builds `submissions/SE506-Milestone-1-Domain-B.pdf` from the checked-out commit: a cover (title, module, team, repository link, commit), a contents list with page numbers, every Milestone 1 document with its Mermaid diagrams rendered, and appendices (this README, the starter listings and catalogue, traceability, time log, AI record). Links point inside the PDF where the target is included, otherwise to GitHub at the same commit. A very wide diagram gets its own page, turned sideways.
+`bash scripts/build-pdf.sh 1` builds `submissions/SE506-Milestone-1-Domain-B.pdf` from the checked-out commit: a cover (title, module, team, repository link, commit), a contents list with page numbers, every Milestone 1 document with its Mermaid diagrams rendered, and, for Milestones 1, 2 and 4, the starter files they diagnose as appendices. The cover states that the documents were drafted with AI; the detailed records are in `docs/ai-assistance/`. This README, the traceability table and the time log also stay in the repository only. Links point inside the PDF where the target is included, otherwise to GitHub at the same commit. A very wide diagram gets its own page, turned sideways.
 
 It needs Node.js 20, Google Chrome's headless build (installed by Puppeteer) and `python3` with PyMuPDF, which reads the page numbers for the contents list. The first run installs `marked`, `mermaid` and `puppeteer` into `.pdf-tools/`, which is ignored by Git and by `scripts/check.sh`. Add `--draft` to mark a build that is not from `main`. The PDF is a package of the repository at one commit; the repository remains the main submission.
 

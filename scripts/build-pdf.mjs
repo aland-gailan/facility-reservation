@@ -32,13 +32,8 @@ const MANIFEST = {
       "docs/milestone-1/evidence-note.md",
     ],
     appendices: [
-      "README.md",
       "docs/starter/README.md",
       "docs/starter/FacilityCoordinator.java",
-      "docs/starter/LegacyOvertimePenaltyReport.java",
-      "docs/traceability.md",
-      "docs/time-log.md",
-      "docs/ai-assistance/milestone-1.md",
     ],
   },
   2: {
@@ -51,10 +46,6 @@ const MANIFEST = {
       "docs/milestone-2/04-sprint-1-retrospective.md",
     ],
     appendices: [
-      "README.md",
-      "docs/traceability.md",
-      "docs/time-log.md",
-      "docs/ai-assistance/milestone-2.md",
       "docs/starter/FacilityCoordinator.java",
     ],
   },
@@ -68,12 +59,7 @@ const MANIFEST = {
       "docs/ADR-001-layered-architecture.md",
       "docs/milestone-3/04-sprint-2-retrospective.md",
     ],
-    appendices: [
-      "README.md",
-      "docs/traceability.md",
-      "docs/time-log.md",
-      "docs/ai-assistance/milestone-3.md",
-    ],
+    appendices: [],
   },
   4: {
     title: "Milestone 4: Sprint 3",
@@ -86,10 +72,6 @@ const MANIFEST = {
       "docs/milestone-4/04-sprint-3-retrospective.md",
     ],
     appendices: [
-      "README.md",
-      "docs/traceability.md",
-      "docs/time-log.md",
-      "docs/ai-assistance/milestone-4.md",
       "docs/starter/LegacyOvertimePenaltyReport.java",
     ],
   },
@@ -123,7 +105,7 @@ function render(file) {
   const src = fs.readFileSync(path.join(root, file), "utf8");
   const id = idOf(file);
   if (file.endsWith(".java")) {
-    return `<h1 id="${id}">${esc(path.basename(file))}</h1><p class="src">${esc(file)}</p><pre><code>${esc(src)}</code></pre>`;
+    return `<h1 id="${id}">${esc(path.basename(file))}</h1><p class="src">${esc(file)}</p><pre class="listing"><code>${esc(src)}</code></pre>`;
   }
   const seen = new Map();
   let first = true;
@@ -163,7 +145,6 @@ function html(pages) {
   ].join("");
   const body = [
     ...spec.docs.map((f) => `<section class="doc">${render(f)}</section>`),
-    `<section class="doc part"><h1>Appendices</h1><p>Supporting files from the repository, included so that this package can be read on its own. The repository remains the main submission.</p></section>`,
     ...spec.appendices.map((f) => `<section class="doc">${render(f)}</section>`),
   ].join("\n");
   const built = new Date().toISOString().slice(0, 16).replace("T", " ") + " UTC";
@@ -179,9 +160,10 @@ function html(pages) {
   th { background: #eee; } tr { break-inside: avoid; }
   code { font-family: Menlo, monospace; font-size: 8.5pt; background: #f3f3f3; padding: 0 2px; }
   pre { background: #f6f6f6; border: 1px solid #ddd; padding: 6pt; font-size: 7.5pt; line-height: 1.25; white-space: pre-wrap; break-inside: avoid; }
+  pre.listing { break-inside: auto; }
   pre code { background: none; padding: 0; font-size: inherit; }
   pre.mermaid { background: none; border: none; text-align: center; }
-  pre.mermaid svg { max-width: 100%; height: auto; }
+  pre.mermaid svg { max-width: 100%; height: auto; max-height: 225mm; }
   a { color: #0645ad; text-decoration: none; }
   .doc { break-before: page; }
   .cover { height: 250mm; display: flex; flex-direction: column; justify-content: center; }
@@ -205,10 +187,11 @@ function html(pages) {
       <tr><td>Commit</td><td><code>${commit}</code>${dirty ? " (with uncommitted changes)" : ""}</td></tr>
       <tr><td>Built</td><td>${built}</td></tr>
       <tr><td>Delivery mode</td><td>Design only, as agreed with the module leader: Markdown and Mermaid, no Java implementation</td></tr>
+      <tr><td>AI assistance</td><td>The documents were drafted with AI and reviewed and corrected by the team.</td></tr>
     </table>
     ${draft ? `<div class="draft">DRAFT. Built for checking, not for submission: it includes work from pull requests that are not merged yet, so the commit above is not on main.</div>` : ""}
   </section>
-  <section class="doc"><h1>Contents</h1><p>The repository is the main submission; this PDF packages the same files at the commit on the cover. Page numbers are PDF pages.</p>
+  <section class="doc"><h1>Contents</h1><p>The repository is the main submission; this PDF packages the same files at the commit on the cover. Page numbers are PDF pages.${spec.appendices.length ? " Rows A1 onwards are appendices." : ""} The README, traceability table, time log and assistance records are in the repository only.</p>
   <table class="toc"><tr><th>#</th><th>Document</th><th>Page</th></tr>${toc}</table></section>
   ${pages ? body : body.replace(/<section class="doc">(<h1 id="(d\d+)")/g, '<section class="doc"><span class="marker">@@$2@@</span>$1')}
   </body></html>`;

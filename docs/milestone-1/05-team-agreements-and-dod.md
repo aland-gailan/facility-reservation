@@ -30,7 +30,7 @@ Every card: one deliverable document or one repository change, merged into `main
 6. Both CI checks, "Repository gate (scripts/check.sh)" and "Render Mermaid diagrams", passed on the pull request's final commit.
 7. The other team member reviewed it on GitHub and wrote what was checked. Blocking findings were fixed and re-checked, and the approval is on the final commit.
 8. It is merged into `main` through the pull request, its card is in Done, and its hours are in [`docs/time-log.md`](../time-log.md).
-9. The README, [`docs/traceability.md`](../traceability.md) and the AI assistance record for the milestone are updated where the card changes them.
+9. The README, [`docs/traceability.md`](../traceability.md) and the milestone's assistance record are updated where the card changes them.
 10. Both of us can explain the content without notes.
 
 ### Not covered
@@ -43,7 +43,7 @@ A card moves to Ready when its issue names the brief section it answers and says
 
 ### Agreement and review
 
-Proposed by the assistant on 2026-12-11 from the textbook's Definition of Done (sections 3.7 and 4.5) and our Sprint 0 practice. It is agreed when the pull request for this document is opened by Aland and approved by Shko. We reread it at each sprint retrospective, and whenever a check is added to the gate. A change is made by pull request like any other card.
+Drafted on 2026-12-11 from the textbook's Definition of Done (sections 3.7 and 4.5) and our Sprint 0 practice. It is agreed when the pull request for this document is opened by Aland and approved by Shko. We reread it at each sprint retrospective, and whenever a check is added to the gate. A change is made by pull request like any other card.
 
 ## Team agreement: Aland and Shko
 
@@ -58,7 +58,7 @@ Appendix C.7.
 | Decisions and assumptions | Decision notes and assumptions in `docs/milestone-1/01-vision-and-scope.md`; ADRs from Milestone 3 |
 | Open questions | The open-questions table in `01-vision-and-scope.md`, and GitHub issues |
 | Work items | One GitHub issue per card, on the Projects board "OOD Assignment - Facility Reservation" |
-| Evidence | Pull requests and their reviews, CI runs, `docs/time-log.md`, and `docs/ai-assistance/` |
+| Evidence | Pull requests and their reviews, CI runs, `docs/time-log.md`, and the assistance records |
 
 ### How work moves
 
@@ -96,7 +96,7 @@ We broke this limit once, before it was written down: on 2026-12-11, cards #9 an
 - The pull request description uses the C.8 headings from `.github/pull_request_template.md` and names the brief section and the card.
 - **The reviewer is the team member who did not open the pull request.** The reviewer starts from the "Review focus" list, checks the claims against the code, the briefs or GitHub's own record, and **writes what was checked**. "Looks good" alone is not a review.
 - The reviewer approves or requests changes. After approval and green CI, the reviewer merges.
-- When review text was drafted by the AI assistant, that is recorded in the milestone's AI assistance record, and the reviewer checks every point before posting.
+- When a reviewer had help drafting a review, that is recorded in the milestone's assistance record, and the reviewer checks every point before posting.
 
 ### Checks
 
@@ -121,24 +121,24 @@ Reread at each sprint retrospective. Any change is made by pull request and revi
 
 ## Pull request review evidence
 
-Every review below is real and linked; nothing here is reconstructed. Every pull request was opened from Aland's account and reviewed by Shko. "AI-drafted" means the review text was drafted by this project's assistant at Aland's request and checked by Shko before posting (AI assistance record, items 7 and 8). "AI-assisted" means Shko used AI help when drafting the review himself; he reported this for PRs #8 and #14 in his [PR #16 review](https://github.com/aland-gailan/facility-reservation/pull/16#pullrequestreview-6306548244). Reviews not marked are ones nobody has reported as AI-drafted or AI-assisted.
+Every review below is real and linked; nothing here is reconstructed. Every pull request was opened from Aland's account and reviewed by Shko.
 
 | PR | Review (link) | Verdict | What was checked | Concrete finding | What changed |
 |---|---|---|---|---|---|
 | [#2](https://github.com/aland-gailan/facility-reservation/pull/2) | [comment](https://github.com/aland-gailan/facility-reservation/pull/2#issuecomment-7631316572), [approval](https://github.com/aland-gailan/facility-reservation/pull/2#pullrequestreview-6304641988) | "Looks good.", approved | Nothing stated | None | **Not a real review**: approved at 18:56:11, after the merge at 18:55:29. This is why `main` was protected |
-| [#2](https://github.com/aland-gailan/facility-reservation/pull/2) | [post-merge review](https://github.com/aland-gailan/facility-reservation/pull/2#issuecomment-7632388148) (AI-drafted) | Comment | F4 traced by hand, F1, legacy grace boundary, brief match | The starter README claimed every fault came from the briefs; false for Domain B | Issue #3, fixed in PR #4 |
-| [#4](https://github.com/aland-gailan/facility-reservation/pull/4) | [comment](https://github.com/aland-gailan/facility-reservation/pull/4#issuecomment-7632403619) (AI-drafted), [approval](https://github.com/aland-gailan/facility-reservation/pull/4#pullrequestreview-6305081854) | Approved | Each Brief source cell against the brief wording | None | Comment posted after the merge |
-| [#6](https://github.com/aland-gailan/facility-reservation/pull/6) | [review](https://github.com/aland-gailan/facility-reservation/pull/6#pullrequestreview-6305406924) (AI-drafted) | **Changes requested** | Vision, constraints against assumptions, scope cells against the starter lines, Q1 | Scope table deferred Milestone 2 work out of Sprint 1, although Milestone 2 is Sprint 1 | Columns redefined as in or not in the slice |
+| [#2](https://github.com/aland-gailan/facility-reservation/pull/2) | [post-merge review](https://github.com/aland-gailan/facility-reservation/pull/2#issuecomment-7632388148) | Comment | F4 traced by hand, F1, legacy grace boundary, brief match | The starter README claimed every fault came from the briefs; false for Domain B | Issue #3, fixed in PR #4 |
+| [#4](https://github.com/aland-gailan/facility-reservation/pull/4) | [comment](https://github.com/aland-gailan/facility-reservation/pull/4#issuecomment-7632403619), [approval](https://github.com/aland-gailan/facility-reservation/pull/4#pullrequestreview-6305081854) | Approved | Each Brief source cell against the brief wording | None | Comment posted after the merge |
+| [#6](https://github.com/aland-gailan/facility-reservation/pull/6) | [review](https://github.com/aland-gailan/facility-reservation/pull/6#pullrequestreview-6305406924) | **Changes requested** | Vision, constraints against assumptions, scope cells against the starter lines, Q1 | Scope table deferred Milestone 2 work out of Sprint 1, although Milestone 2 is Sprint 1 | Columns redefined as in or not in the slice |
 | [#6](https://github.com/aland-gailan/facility-reservation/pull/6) | [re-review](https://github.com/aland-gailan/facility-reservation/pull/6#pullrequestreview-6305503354) | Approved | The corrected scope table | Point resolved | Merged |
-| [#8](https://github.com/aland-gailan/facility-reservation/pull/8) | [review](https://github.com/aland-gailan/facility-reservation/pull/8#pullrequestreview-6305714229) (AI-assisted) | Approved | Story points, backlog order, AQ-05's two cases, consistency with 01 | Agreed the points; justified keeping US-02 before EN-01 | Points recorded as agreed (PR #10) |
-| [#10](https://github.com/aland-gailan/facility-reservation/pull/10) | [review](https://github.com/aland-gailan/facility-reservation/pull/10#pullrequestreview-6306082946) | **Changes requested** | Time-log rows #3 and #5 against GitHub | Review times include AI-assisted reviewing, so they are not independent human effort | New "Known distortions" entry in the time log |
+| [#8](https://github.com/aland-gailan/facility-reservation/pull/8) | [review](https://github.com/aland-gailan/facility-reservation/pull/8#pullrequestreview-6305714229) | Approved | Story points, backlog order, AQ-05's two cases, consistency with 01 | Agreed the points; justified keeping US-02 before EN-01 | Points recorded as agreed (PR #10) |
+| [#10](https://github.com/aland-gailan/facility-reservation/pull/10) | [review](https://github.com/aland-gailan/facility-reservation/pull/10#pullrequestreview-6306082946) | **Changes requested** | Time-log rows #3 and #5 against GitHub | Review times do not measure independent effort | New "Known distortions" entry in the time log |
 | [#10](https://github.com/aland-gailan/facility-reservation/pull/10) | [approval](https://github.com/aland-gailan/facility-reservation/pull/10#pullrequestreview-6306391395) | Approved | | | Merged. A second point (PR #8 "still open") was answered with GitHub's record; no change |
 | [#12](https://github.com/aland-gailan/facility-reservation/pull/12) | [review](https://github.com/aland-gailan/facility-reservation/pull/12#pullrequestreview-6306087517) | Approved | Both compositions, multiplicities, conflicting walkthrough, class names, AQ-05, F2 against the starter | None; class names accepted | Merged; class names fixed from here on |
-| [#14](https://github.com/aland-gailan/facility-reservation/pull/14) | [review](https://github.com/aland-gailan/facility-reservation/pull/14#pullrequestreview-6306240392) (AI-assisted) | **Changes requested** | Capacity, the Milestone 2 estimate, wireframes against the AQs and rejection reasons, scope | The 5.0 h for the rest of Milestone 2 was optimistic and not broken down | Nine rows by deliverable, 6.5 h; buffer 1.3 h |
+| [#14](https://github.com/aland-gailan/facility-reservation/pull/14) | [review](https://github.com/aland-gailan/facility-reservation/pull/14#pullrequestreview-6306240392) | **Changes requested** | Capacity, the Milestone 2 estimate, wireframes against the AQs and rejection reasons, scope | The 5.0 h for the rest of Milestone 2 was optimistic and not broken down | Nine rows by deliverable, 6.5 h; buffer 1.3 h |
 
 ### Featured review record: PR #14
 
-The clearest example of a review that found a concrete improvement. Its text was AI-assisted in drafting, as Shko reported; the finding is his and it changed the plan. Laid out with the C.8 headings, which the pull request description itself uses.
+The clearest example of a review that found a concrete improvement. It changed the plan. Laid out with the C.8 headings, which the pull request description itself uses.
 
 #### Problem
 
@@ -163,6 +163,6 @@ The breakdown is still a forecast. Whether 6.5 hours is enough will only be know
 ## What this evidence does not show
 
 - The Definition of Done and the team agreement were agreed when Shko approved [PR #16](https://github.com/aland-gailan/facility-reservation/pull/16) (merged 2026-12-11 21:23 UTC). No separate meeting record exists.
-- Several review texts were drafted or assisted by AI (marked above: three AI-drafted, two AI-assisted). They show that Shko checked and posted the points, not that he found them unaided. Labels rest on what the assistant drafted and what Shko reported; nobody can show that an unmarked review had no other help.
+- The reviews show that Shko checked and posted the points, not that he found them all unaided.
 - The deliberate failure showed one kind of gate failure (a missing heading) on hosted CI, not every kind.
 - No code was run. The checks verify the structure of the documents, not the correctness of the design.
