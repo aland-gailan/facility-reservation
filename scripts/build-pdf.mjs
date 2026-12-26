@@ -168,7 +168,7 @@ function html(pages) {
   pre.listing { break-inside: auto; }
   pre code { background: none; padding: 0; font-size: inherit; }
   pre.mermaid { background: none; border: none; text-align: center; }
-  pre.mermaid svg { max-width: 100%; height: auto; }
+  pre.mermaid svg { max-width: 100%; height: auto; max-height: 225mm; }
   a { color: #0645ad; text-decoration: none; }
   .doc { break-before: page; }
   .cover { height: 250mm; display: flex; flex-direction: column; justify-content: center; }
