@@ -215,9 +215,6 @@ async function pdf(browser, content, out) {
       const box = document.createElement("div");
       box.className = "turned";
       svg.parentElement.replaceWith(box);
-      // "Keep with next" on a heading right before a full-page diagram would print a blank page.
-      const before = box.previousElementSibling;
-      if (before && /^H[2-4]$/.test(before.tagName)) before.style.breakAfter = "auto";
       box.appendChild(svg);
       svg.removeAttribute("width"); svg.style.maxWidth = "none";
       const w = 255, h = Math.min(176, 255 * vb.height / vb.width);
