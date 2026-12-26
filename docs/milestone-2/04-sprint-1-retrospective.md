@@ -108,6 +108,6 @@ None: this is the first retrospective.
 
 ## What this evidence does not show
 
-- The board status, the actual hours, the review records and the agreed actions are the team's to fill in; nothing in this document claims them.
+- The board status, times, review records and actions were filled in from GitHub data. Person-hours were not recorded.
 - The Sprint 2 forecast is a proposal, not an agreed plan.
 - Clock times do not measure effort (see the time log).

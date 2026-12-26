@@ -32,12 +32,8 @@ const MANIFEST = {
       "docs/milestone-1/evidence-note.md",
     ],
     appendices: [
-      "README.md",
       "docs/starter/README.md",
       "docs/starter/FacilityCoordinator.java",
-      "docs/starter/LegacyOvertimePenaltyReport.java",
-      "docs/traceability.md",
-      "docs/time-log.md",
       "docs/ai-assistance/milestone-1.md",
     ],
   },
@@ -51,9 +47,6 @@ const MANIFEST = {
       "docs/milestone-2/04-sprint-1-retrospective.md",
     ],
     appendices: [
-      "README.md",
-      "docs/traceability.md",
-      "docs/time-log.md",
       "docs/ai-assistance/milestone-2.md",
       "docs/starter/FacilityCoordinator.java",
     ],
@@ -69,9 +62,6 @@ const MANIFEST = {
       "docs/milestone-3/04-sprint-2-retrospective.md",
     ],
     appendices: [
-      "README.md",
-      "docs/traceability.md",
-      "docs/time-log.md",
       "docs/ai-assistance/milestone-3.md",
     ],
   },
@@ -86,9 +76,6 @@ const MANIFEST = {
       "docs/milestone-4/04-sprint-3-retrospective.md",
     ],
     appendices: [
-      "README.md",
-      "docs/traceability.md",
-      "docs/time-log.md",
       "docs/ai-assistance/milestone-4.md",
       "docs/starter/LegacyOvertimePenaltyReport.java",
     ],
@@ -163,7 +150,6 @@ function html(pages) {
   ].join("");
   const body = [
     ...spec.docs.map((f) => `<section class="doc">${render(f)}</section>`),
-    `<section class="doc part"><h1>Appendices</h1><p>Supporting files from the repository, included so that this package can be read on its own. The repository remains the main submission.</p></section>`,
     ...spec.appendices.map((f) => `<section class="doc">${render(f)}</section>`),
   ].join("\n");
   const built = new Date().toISOString().slice(0, 16).replace("T", " ") + " UTC";
@@ -208,7 +194,7 @@ function html(pages) {
     </table>
     ${draft ? `<div class="draft">DRAFT. Built for checking, not for submission: it includes work from pull requests that are not merged yet, so the commit above is not on main.</div>` : ""}
   </section>
-  <section class="doc"><h1>Contents</h1><p>The repository is the main submission; this PDF packages the same files at the commit on the cover. Page numbers are PDF pages.</p>
+  <section class="doc"><h1>Contents</h1><p>The repository is the main submission; this PDF packages the same files at the commit on the cover. Page numbers are PDF pages. Rows A1 onwards are appendices. The README, traceability table and time log are in the repository only, so that they are not repeated in all four PDFs.</p>
   <table class="toc"><tr><th>#</th><th>Document</th><th>Page</th></tr>${toc}</table></section>
   ${pages ? body : body.replace(/<section class="doc">(<h1 id="(d\d+)")/g, '<section class="doc"><span class="marker">@@$2@@</span>$1')}
   </body></html>`;

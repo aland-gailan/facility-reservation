@@ -95,5 +95,5 @@ Sprint 1 actions (`../milestone-2/04-sprint-1-retrospective.md`): (1) shared fil
 
 ## What this evidence does not show
 
-- The review records and agreed actions are the team's to fill in.
+- The review records and actions were filled in from GitHub data. Person-hours were not recorded.
 - The practice run shows that one kind of violation reaches the hosted result; the other forbidden cells (application to infrastructure or ui, domain to application or ui, infrastructure to application or ui, ui to infrastructure from a class other than the composition root) and an unknown package were each added locally on 2026-12-12 and each made `scripts/check.sh` fail with its own line; the composition-root exception passed.

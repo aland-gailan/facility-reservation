@@ -77,4 +77,4 @@ Sprint 2 actions (`../milestone-3/04-sprint-2-retrospective.md`): (1) approve st
 
 ## What this evidence does not show
 
-- The review records, actions and their owners are the team's to fill in.
+- The review records and actions were filled in from GitHub data. Person-hours were not recorded.
