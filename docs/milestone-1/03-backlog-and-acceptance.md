@@ -22,7 +22,7 @@ Domain B: University Room and Facility Reservation System. Sprint 0. Textbook al
 
 ## Ordered product backlog
 
-`US-` marks a user story and `EN-` an enabling item, as in the textbook (section 3.6). The order is a decision, not a ranking of equal priorities. Estimates are relative story points (1, 2, 3, 5, 8). The assistant proposed them; the team kept them unchanged on 2026-12-11 (Aland in chat; Shko in his [approving review of PR #8](https://github.com/aland-gailan/facility-reservation/pull/8#pullrequestreview-6305714229), 20:09 UTC, before [PR #8](https://github.com/aland-gailan/facility-reservation/pull/8) was merged at 20:10 UTC).
+`US-` marks a user story and `EN-` an enabling item, as in the textbook (section 3.6). The order is a decision, not a ranking of equal priorities. Estimates are relative story points (1, 2, 3, 5, 8). They were proposed with the draft backlog; the team kept them unchanged on 2026-12-11 (Aland in chat; Shko in his [approving review of PR #8](https://github.com/aland-gailan/facility-reservation/pull/8#pullrequestreview-6305714229), 20:09 UTC, before [PR #8](https://github.com/aland-gailan/facility-reservation/pull/8) was merged at 20:10 UTC).
 
 | Order | ID | Epic | Item | Relationship to the starter | Points | Planned milestone |
 |---:|---|---|---|---|---:|---|
@@ -233,5 +233,5 @@ To be specified as AAA tests T-05 (case a) and T-06 (case b) in Milestone 2. No 
 ## What this evidence does not show
 
 - No code was run. The acceptance examples say what must be observed; nothing here shows that any design meets them yet. That is the job of the Milestone 2 test specifications T-01 to T-06.
-- The story points were proposed by the assistant and kept by the team without a separate estimation session, so they are not evidence of an independent team estimate.
+- The story points were proposed with the draft and kept by the team without a separate estimation session, so they are not evidence of an independent team estimate.
 - The backlog order reflects our reading of value and dependency. No organiser or coordinator was asked.

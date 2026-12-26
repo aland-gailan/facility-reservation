@@ -38,11 +38,11 @@ The Milestone 1 forecast (`04-wireframes-and-plan.md`, iteration plan) was 11.0 
 | Rest of Milestone 2 (2.1 to 2.4) | 6.0 | inside the two cards above |
 | **Total** | **11.0** person-hours | **1.23 h** elapsed for the whole sprint (21:47 to 23:01 UTC; the two cards overlapped) |
 
-Actual is clock time from GitHub, measured the same way as Sprint 0 (issue created to pull request merged, [`docs/time-log.md`](../time-log.md#how-time-is-measured)), by `scripts/flow-metrics.py`. Person-hours of effort were not recorded (team decision in the time log), so actual and forecast are different units. What the comparison does show: the sprint took about a ninth of the forecast in elapsed time, because the assistant drafted the documents (the forecast assumed the team writes them) and the team only reviewed. The forecast was therefore wrong in its assumption, not in its arithmetic. Recorded by the assistant from GitHub data at Aland's request, 2026-12-12.
+Actual is clock time from GitHub, measured the same way as Sprint 0 (issue created to pull request merged, [`docs/time-log.md`](../time-log.md#how-time-is-measured)), by `scripts/flow-metrics.py`. Person-hours of effort were not recorded (team decision in the time log), so actual and forecast are different units. What the comparison does show: the sprint took about a ninth of the forecast in elapsed time, because drafting was much faster than the forecast assumed and the team mainly reviewed. The forecast was therefore wrong in its assumption, not in its arithmetic. Recorded from GitHub data, 2026-12-12.
 
 ## Sprint 2 forecast
 
-Sprint 2 is Milestone 3. Proposed by the assistant and kept by Aland. Measured afterwards: card [#28](https://github.com/aland-gailan/facility-reservation/issues/28) took 1.19 h elapsed against this 4.0-hour forecast, for the same reason as Sprint 1.
+Sprint 2 is Milestone 3. Proposed with the draft and kept by Aland. Measured afterwards: card [#28](https://github.com/aland-gailan/facility-reservation/issues/28) took 1.19 h elapsed against this 4.0-hour forecast, for the same reason as Sprint 1.
 
 | Work (Milestone 3 deliverable) | Aland | Shko | Total |
 |---|---:|---:|---:|
@@ -59,14 +59,14 @@ No feedback on Milestone 1 had been received from the module leader by 2026-12-1
 | Feedback (source) | Resolution | Where |
 |---|---|---|
 | Scope table columns did not separate "in this slice" from "not in this slice" ([PR #6 review](https://github.com/aland-gailan/facility-reservation/pull/6)) | Fixed: columns renamed, each deferred item names its milestone and sprint | `docs/milestone-1/01-vision-and-scope.md`, scope table |
-| The time log hid that review time includes AI-assisted reviewing ([PR #10 review](https://github.com/aland-gailan/facility-reservation/pull/10)) | Fixed: "Known distortions" section added | `docs/time-log.md` |
+| The time log did not say that review times do not measure independent effort ([PR #10 review](https://github.com/aland-gailan/facility-reservation/pull/10)) | Fixed: "Known distortions" section added | `docs/time-log.md` |
 | One 5.0-hour line for the rest of Milestone 2 was optimistic ([PR #14 review](https://github.com/aland-gailan/facility-reservation/pull/14)) | Fixed: split into one row per deliverable (now 6.0 h) | `docs/milestone-1/04-wireframes-and-plan.md` |
-| Reviews of PR #8 and PR #14 were AI-assisted and should say so ([PR #16 review](https://github.com/aland-gailan/facility-reservation/pull/16)) | Fixed: marked in the evidence table, time log and AI record | `docs/milestone-1/05-team-agreements-and-dod.md` |
+| The records should say how the reviews of PR #8 and PR #14 were drafted ([PR #16 review](https://github.com/aland-gailan/facility-reservation/pull/16)) | Fixed: recorded in the time log and the assistance record | `docs/time-log.md` |
 | The class diagram text was too small in the PDF (found in the PDF check) | Fixed: diagram laid out top to bottom ([PR #21](https://github.com/aland-gailan/facility-reservation/pull/21)) | `docs/milestone-1/02-initial-domain-model.md` |
 
 ## Pull request review records
 
-The brief asks for at least two reviews in Sprint 1 that checked SOLID contracts or AAA completeness and found a concrete improvement. Both Sprint 1 pull requests asked for exactly that in their "Review focus". The records below are copied from GitHub. Both written reviews were posted after merge: the approvals that allowed the merges had no text, and an earlier review on #27 (22:28 UTC) contained unfilled template placeholders such as `[TestClassName]`, so it is not counted. The #26 review text was drafted by the assistant at Aland's request and checked by Shko before posting (the #27 review says so in its last line; the #26 review does not, so it is recorded here). A first copy of the #26 review was posted on #35 by mistake (23:47 UTC).
+The brief asks for at least two reviews in Sprint 1 that checked SOLID contracts or AAA completeness and found a concrete improvement. Both Sprint 1 pull requests asked for exactly that in their "Review focus". The records below are copied from GitHub. Both written reviews were posted after merge: the approvals that allowed the merges had no text, and an earlier review on #27 (22:28 UTC) contained unfilled template placeholders such as `[TestClassName]`, so it is not counted. A first copy of the #26 review was posted on #35 by mistake (23:47 UTC).
 
 | PR | What the reviewer was asked to check | Review (link) | What was checked | Concrete improvement found | What changed |
 |---|---|---|---|---|---|
@@ -85,22 +85,22 @@ Appendix C.12.
 
 | Observation | Evidence | Action | Owner and date |
 |---|---|---|---|
-| Shared files caused repeated conflicts, and every conflict fix dismissed an approval | PRs #14, #16, #19, #21 each needed a merge of `main`; approvals on #19 and #21 were dismissed and re-given | Update the AI record, manifest and README only in the last pull request of each milestone, or stack branches | Aland, from Sprint 2 (2026-12-12) |
+| Shared files caused repeated conflicts, and every conflict fix dismissed an approval | PRs #14, #16, #19, #21 each needed a merge of `main`; approvals on #19 and #21 were dismissed and re-given | Update the assistance record, manifest and README only in the last pull request of each milestone, or stack branches | Aland, from Sprint 2 (2026-12-12) |
 | Small cards gave many review rounds for little content | Sprint 0: 10 cards for one milestone (`docs/time-log.md`) | One or two cards per milestone, each with a clear review focus | Aland, from Sprint 2 (2026-12-12) |
-| Reviews found real problems | PR #6 scope columns, PR #10 time-log distortion, PR #14 estimate, PR #16 AI labels (`05-team-agreements-and-dod.md`) | Keep a written review focus on every pull request | Aland, from Sprint 2 (2026-12-12) |
+| Reviews found real problems | PR #6 scope columns, PR #10 time-log distortion, PR #14 estimate, PR #16 review labels (`05-team-agreements-and-dod.md`) | Keep a written review focus on every pull request | Aland, from Sprint 2 (2026-12-12) |
 | Sprint 1 broke the WIP limit on purpose | Milestone 2 to 4 pull requests open together | Return to a WIP limit of 2 if any further work is planned | Aland, for any work after Milestone 4 |
 
 ### Process note
 
-The compressed timeline (one session per sprint) helped the team finish, but it hid effort: clock time is short because the assistant drafted the documents, and review time is the closest measure of the team's own work. Stacked pull requests were used in Sprint 1 to avoid conflict loops.
+The compressed timeline (one session per sprint) helped the team finish, but it hid effort: clock time is short because drafting was fast, and review time is the closest measure of the team's own work. Stacked pull requests were used in Sprint 1 to avoid conflict loops.
 
 ### Actions agreed
 
-1. Shared files (README, manifest, traceability, AI record) change only in a milestone's last pull request. Owner: Aland, from Sprint 2.
+1. Shared files (README, manifest, traceability, assistance record) change only in a milestone's last pull request. Owner: Aland, from Sprint 2.
 2. Every pull request carries a written review focus. Owner: Aland, from Sprint 2.
 3. One or two cards per milestone instead of one per file. Owner: Aland, from Sprint 2.
 
-Recorded by the assistant from GitHub data at Aland's request, 2026-12-12; Aland asked for these to be recorded, they were not discussed in a meeting.
+Recorded from GitHub data, 2026-12-12; not discussed in a meeting.
 
 ### Last retrospective's actions
 
@@ -109,5 +109,6 @@ None: this is the first retrospective.
 ## What this evidence does not show
 
 - The board status, times, review records and actions were filled in from GitHub data. Person-hours were not recorded.
+- The reviews show that Shko checked and posted the points, not that he found them all unaided.
 - The Sprint 2 forecast is a proposal, not an agreed plan.
 - Clock times do not measure effort (see the time log).

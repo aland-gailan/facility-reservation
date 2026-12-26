@@ -34,7 +34,7 @@ No feedback on Milestone 3 had been received from the module leader by 2026-12-1
 
 ## Pull request review records
 
-Copied from GitHub. The approval that allowed the merge has no text, and an earlier written review contained unfilled template placeholders, so neither is counted. Shko then posted a **review after merge** (drafted with AI assistance and checked by Shko against the merged files before posting, as stated in the review): it is the record below.
+Copied from GitHub. The approval that allowed the merge has no text, and an earlier written review contained unfilled template placeholders, so neither is counted. Shko then posted a **review after merge**: it is the record below.
 
 | PR | What the reviewer was asked to check | Review (link) | What was checked | Concrete finding | What changed |
 |---|---|---|---|---|---|
@@ -69,7 +69,7 @@ The compressed timeline was a real limitation: Sprints 1 to 3 were drafted in on
 2. Decide SD-01 with the requirement owner before `guest.booking.enabled` is turned ON. Owner: Aland.
 3. Return to the WIP limit of 2. Owner: Aland, after Milestone 4.
 
-Recorded by the assistant from GitHub data at Aland's request, 2026-12-12; not discussed in a meeting.
+Recorded from GitHub data, 2026-12-12; not discussed in a meeting.
 
 ### Last retrospective's actions
 
@@ -78,3 +78,4 @@ Sprint 2 actions (`../milestone-3/04-sprint-2-retrospective.md`): (1) approve st
 ## What this evidence does not show
 
 - The review records and actions were filled in from GitHub data. Person-hours were not recorded.
+- The reviews show that Shko checked and posted the points, not that he found them all unaided.

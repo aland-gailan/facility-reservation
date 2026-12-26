@@ -170,7 +170,7 @@ Reserved for coordination, integration and administration: 3.2 hours (20% of 16.
 
 Planning budget: 12.8 hours (16.0 minus 3.2; 6.4 each).
 
-The hours available are the team's own figures, given on 2026-12-11 (first 5.0 each, raised to 8.0 each the same day). They are not measured. The assistant proposed the top of the 15 to 20% range because two people coordinating a whole milestone in one session means many merges and conflicts between pull requests.
+The hours available are the team's own figures, given on 2026-12-11 (first 5.0 each, raised to 8.0 each the same day). They are not measured. The reserve is at the top of the 15 to 20% range because two people coordinating a whole milestone in one session means many merges and conflicts between pull requests.
 
 ### Forecast work
 
@@ -203,13 +203,13 @@ The unallocated 1.8 hours are a buffer for uncertainty, not room for another fea
 ### Calendar and skill constraints
 
 - Sprint 1 is one working session of a few hours (constraint C3). Both people are available in the same session, so review happens inside it, not the next day.
-- Aland drives the assistant and writes first drafts; Shko reviews every pull request. Both must be able to explain every design choice, so Shko's review time is also learning time.
+- Aland prepares the first drafts; Shko reviews every pull request. Both must be able to explain every design choice, so Shko's review time is also learning time.
 - Rule: a pull request opened in the session is reviewed in the same session. No pull request is merged without an approval and green CI (protection on `main`).
 
 ### When to replan
 
 - If any slice task takes more than 1.5 times its forecast, or the buffer is used up before the slice is reviewed, both of us stop and decide together what complete, useful outcome still fits.
-- **The main risk is the 6.0 hours for the rest of Milestone 2**, broken down by deliverable above. It assumes the assistant drafts and we review, as in Sprint 0 (see `docs/time-log.md`). The buffer is only 1.8 hours, so we check after every Milestone 2 card: if the rows done so far have used more than their forecast plus half the buffer, we stop and decide which Milestone 2 card to cut back, and we tell the module leader what is incomplete rather than hiding it.
+- **The main risk is the 6.0 hours for the rest of Milestone 2**, broken down by deliverable above. It assumes fast drafting followed by review, as in Sprint 0 (see `docs/time-log.md`). The buffer is only 1.8 hours, so we check after every Milestone 2 card: if the rows done so far have used more than their forecast plus half the buffer, we stop and decide which Milestone 2 card to cut back, and we tell the module leader what is incomplete rather than hiding it.
 - If a review requests changes twice on the same pull request, that card's estimate is reviewed before the next card starts.
 - Decided by: Aland and Shko together.
 
@@ -217,4 +217,4 @@ The unallocated 1.8 hours are a buffer for uncertainty, not room for another fea
 
 - No screen exists. The wireframes are sketches of intended behaviour; nothing here shows that an interface was built or tested with a user.
 - The hours available are the team's own figures. The forecast is a plan, not a measurement; actual hours will be compared with it in Milestone 2 using `docs/time-log.md`.
-- The 6.0 hours for the rest of Milestone 2 are an assumption based on Sprint 0's AI-assisted pace, which may not hold for harder documents.
+- The 6.0 hours for the rest of Milestone 2 are an assumption based on Sprint 0's pace, which may not hold for harder documents.

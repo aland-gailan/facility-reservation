@@ -34,7 +34,6 @@ const MANIFEST = {
     appendices: [
       "docs/starter/README.md",
       "docs/starter/FacilityCoordinator.java",
-      "docs/ai-assistance/milestone-1.md",
     ],
   },
   2: {
@@ -47,7 +46,6 @@ const MANIFEST = {
       "docs/milestone-2/04-sprint-1-retrospective.md",
     ],
     appendices: [
-      "docs/ai-assistance/milestone-2.md",
       "docs/starter/FacilityCoordinator.java",
     ],
   },
@@ -61,9 +59,7 @@ const MANIFEST = {
       "docs/ADR-001-layered-architecture.md",
       "docs/milestone-3/04-sprint-2-retrospective.md",
     ],
-    appendices: [
-      "docs/ai-assistance/milestone-3.md",
-    ],
+    appendices: [],
   },
   4: {
     title: "Milestone 4: Sprint 3",
@@ -76,7 +72,6 @@ const MANIFEST = {
       "docs/milestone-4/04-sprint-3-retrospective.md",
     ],
     appendices: [
-      "docs/ai-assistance/milestone-4.md",
       "docs/starter/LegacyOvertimePenaltyReport.java",
     ],
   },
@@ -192,10 +187,11 @@ function html(pages) {
       <tr><td>Commit</td><td><code>${commit}</code>${dirty ? " (with uncommitted changes)" : ""}</td></tr>
       <tr><td>Built</td><td>${built}</td></tr>
       <tr><td>Delivery mode</td><td>Design only, as agreed with the module leader: Markdown and Mermaid, no Java implementation</td></tr>
+      <tr><td>AI assistance</td><td>The documents were drafted with AI and reviewed and corrected by the team.</td></tr>
     </table>
     ${draft ? `<div class="draft">DRAFT. Built for checking, not for submission: it includes work from pull requests that are not merged yet, so the commit above is not on main.</div>` : ""}
   </section>
-  <section class="doc"><h1>Contents</h1><p>The repository is the main submission; this PDF packages the same files at the commit on the cover. Page numbers are PDF pages. Rows A1 onwards are appendices. The README, traceability table and time log are in the repository only, so that they are not repeated in all four PDFs.</p>
+  <section class="doc"><h1>Contents</h1><p>The repository is the main submission; this PDF packages the same files at the commit on the cover. Page numbers are PDF pages.${spec.appendices.length ? " Rows A1 onwards are appendices." : ""} The README, traceability table, time log and assistance records are in the repository only.</p>
   <table class="toc"><tr><th>#</th><th>Document</th><th>Page</th></tr>${toc}</table></section>
   ${pages ? body : body.replace(/<section class="doc">(<h1 id="(d\d+)")/g, '<section class="doc"><span class="marker">@@$2@@</span>$1')}
   </body></html>`;

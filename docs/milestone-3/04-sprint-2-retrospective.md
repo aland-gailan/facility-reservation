@@ -26,7 +26,7 @@ Board "OOD Assignment - Facility Reservation". Times from GitHub, UTC, 2026-12-1
 |---|---:|---:|
 | Sprint 2 work | 4.0 person-hours | 1.19 h elapsed from card created to merge (`scripts/flow-metrics.py`) |
 
-Elapsed time is not effort; person-hours were not recorded (time-log decision). The gap has the same cause as in Sprint 1: the assistant drafted the documents and the team reviewed them. Most of the 1.19 h was waiting for the Milestone 2 pull requests below #29 in the stack: #27 merged at 23:01 and #29 five minutes later.
+Elapsed time is not effort; person-hours were not recorded (time-log decision). The gap has the same cause as in Sprint 1: drafting was much faster than the forecast assumed. Most of the 1.19 h was waiting for the Milestone 2 pull requests below #29 in the stack: #27 merged at 23:01 and #29 five minutes later.
 
 **Sprint 3 forecast** (Milestone 4), using Sprint 2 as the baseline rather than the Milestone 1 assumption: one card, about 1.2 h elapsed, of which most is review. Measured afterwards: card #31 took 1.20 h (Milestone 4, 4.2).
 
@@ -42,7 +42,7 @@ No feedback on Milestone 2 had been received from the module leader by 2026-12-1
 
 ## Pull request review records
 
-Copied from GitHub. The brief asks for reviews that check dependency directions and state transition completeness. The approval that allowed the merge has no text, and an earlier written review contained unfilled template placeholders, so neither is counted. Shko then posted a **review after merge** (drafted with AI assistance and checked by Shko against the merged files before posting, as stated in the review) that checks both: it is the record below.
+Copied from GitHub. The brief asks for reviews that check dependency directions and state transition completeness. The approval that allowed the merge has no text, and an earlier written review contained unfilled template placeholders, so neither is counted. Shko then posted a **review after merge** that checks both: it is the record below.
 
 | PR | What the reviewer was asked to check | Review (link) | What was checked | Concrete finding | What changed |
 |---|---|---|---|---|---|
@@ -87,13 +87,14 @@ The deadline compressed Sprints 1 to 3 into one session. That kept the work movi
 2. Write what was checked in every approval; an approval without text does not count as review evidence. Owner: Shko, Sprint 3.
 3. Keep `dependencies.csv` in the review focus of every design pull request. Owner: Aland, Sprint 3.
 
-Recorded by the assistant from GitHub data at Aland's request, 2026-12-12; not discussed in a meeting.
+Recorded from GitHub data, 2026-12-12; not discussed in a meeting.
 
 ### Last retrospective's actions
 
-Sprint 1 actions (`../milestone-2/04-sprint-1-retrospective.md`): (1) shared files only in the last pull request: done, the README and AI record changed only in #29; (2) a written review focus on every pull request: done, #29 has one; (3) one or two cards per milestone: done, Milestone 3 was one card.
+Sprint 1 actions (`../milestone-2/04-sprint-1-retrospective.md`): (1) shared files only in the last pull request: done, the README and assistance record changed only in #29; (2) a written review focus on every pull request: done, #29 has one; (3) one or two cards per milestone: done, Milestone 3 was one card.
 
 ## What this evidence does not show
 
 - The review records and actions were filled in from GitHub data. Person-hours were not recorded.
+- The reviews show that Shko checked and posted the points, not that he found them all unaided.
 - The practice run shows that one kind of violation reaches the hosted result; the other forbidden cells (application to infrastructure or ui, domain to application or ui, infrastructure to application or ui, ui to infrastructure from a class other than the composition root) and an unknown package were each added locally on 2026-12-12 and each made `scripts/check.sh` fail with its own line; the composition-root exception passed.

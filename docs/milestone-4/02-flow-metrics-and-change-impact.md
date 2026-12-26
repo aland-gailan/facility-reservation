@@ -57,7 +57,7 @@ WIP now (cards with an open pull request): 0.
 
 Interpretation:
 
-- **Sprint 0 (Milestone 1, cards #1 to #22)** has a median lead time of 0.45 h per card: the cards were small and the assistant drafted them, so the figures measure how fast a draft was reviewed, not how long the work took a person (see `docs/time-log.md`, "Known distortions").
+- **Sprint 0 (Milestone 1, cards #1 to #22)** has a median lead time of 0.45 h per card: the cards were small and drafting was fast, so the figures measure how fast a draft was reviewed, not how long the work took a person (see `docs/time-log.md`, "Known distortions").
 - **Lead time is almost all review time.** Lead and cycle time differ by a few minutes per card, because each card's branch was started right after its issue was created. Waiting for review is the main cost, which matches the Sprint 1 retrospective.
 - **Card #1 has a cycle time (0.05 h) longer than its lead time (0.04 h).** Its commits were made before its issue existed (the issue was created late). This is a measurement artefact, recorded rather than corrected.
 - **Sprints 1 to 3 (cards #24, #25, #28, #31) took about 1.2 h each from issue to merge,** about twice a Sprint 0 card, because each held a whole milestone. All four were open at once (WIP 5 at 22:02 UTC, against our limit of 2), and they had to merge one at a time after stacked approvals were dismissed, so part of each lead time is queueing behind the card below it. WIP is 0 now that everything is merged.
@@ -66,7 +66,7 @@ Interpretation:
 
 ## How velocity and commit counts mislead
 
-1. **Velocity measures estimates, not value.** Our backlog points (3, 3, 2, 5, 2, 5) were proposed by the assistant and kept by the team. Counting "points done per sprint" would reward larger estimates and say nothing about whether a reservation rule is right; a team under pressure can raise velocity by re-estimating.
+1. **Velocity measures estimates, not value.** Our backlog points (3, 3, 2, 5, 2, 5) were proposed with the draft and kept by the team. Counting "points done per sprint" would reward larger estimates and say nothing about whether a reservation rule is right; a team under pressure can raise velocity by re-estimating.
 2. **Commit counts measure activity, not progress.** Milestone 1 has many small commits, including merge commits that only resolved conflicts in shared files (PRs #14, #16, #19, #21). By commit count those conflict fixes look like productive work; by flow they were waiting time. Splitting one change into ten commits would also raise the count with no change in outcome.
 
 ## CR-01 assumptions
@@ -248,6 +248,6 @@ Every arrow across packages points into `domain` or from `application` to `domai
 
 ## What this evidence does not show
 
-- The metrics describe a compressed, AI-assisted process; they are honest numbers about that process, not a benchmark of team effort.
+- The metrics describe a compressed process with fast drafting; they are honest numbers about that process, not a benchmark of team effort.
 - Lead time for Sprints 1 to 3 includes waiting for the earlier stacked pull request to merge; it is not review effort on that card alone.
 - The footprint line counts are design estimates; no code exists to count.

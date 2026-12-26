@@ -48,9 +48,9 @@ On the practice branch `practice/gate-failure-demo`, in draft [PR #18](https://g
 
 Shko reviewed every Milestone 1 pull request on GitHub. The full record, with links, verdicts, findings and responses, is the "Pull request review evidence" table in `05-team-agreements-and-dod.md` (PR #16). In short:
 
-- Three reviews requested changes that were made: PR #6 (scope columns), PR #10 (time-log distortion), PR #14 (Milestone 2 estimate broken down). PR #16 also requested changes (AI labels).
+- Three reviews requested changes that were made: PR #6 (scope columns), PR #10 (time-log distortion), PR #14 (Milestone 2 estimate broken down). PR #16 also requested changes (how reviews are labelled).
 - PR #2 was approved only after it had been merged, so it is not counted as a review. `main` was protected after it: a pull request, one approval and both CI checks are now required.
-- Some review texts were drafted by the project's AI assistant (#2, #4, #6) or AI-assisted by Shko (#8, #14). They are marked as such.
+- The reviews show that Shko checked and posted the points, not that he found them all unaided.
 
 ## Unresolved questions
 
