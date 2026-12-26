@@ -110,7 +110,7 @@ function render(file) {
   const src = fs.readFileSync(path.join(root, file), "utf8");
   const id = idOf(file);
   if (file.endsWith(".java")) {
-    return `<h1 id="${id}">${esc(path.basename(file))}</h1><p class="src">${esc(file)}</p><pre><code>${esc(src)}</code></pre>`;
+    return `<h1 id="${id}">${esc(path.basename(file))}</h1><p class="src">${esc(file)}</p><pre class="listing"><code>${esc(src)}</code></pre>`;
   }
   const seen = new Map();
   let first = true;
@@ -165,6 +165,7 @@ function html(pages) {
   th { background: #eee; } tr { break-inside: avoid; }
   code { font-family: Menlo, monospace; font-size: 8.5pt; background: #f3f3f3; padding: 0 2px; }
   pre { background: #f6f6f6; border: 1px solid #ddd; padding: 6pt; font-size: 7.5pt; line-height: 1.25; white-space: pre-wrap; break-inside: avoid; }
+  pre.listing { break-inside: auto; }
   pre code { background: none; padding: 0; font-size: inherit; }
   pre.mermaid { background: none; border: none; text-align: center; }
   pre.mermaid svg { max-width: 100%; height: auto; }
@@ -214,6 +215,9 @@ async function pdf(browser, content, out) {
       const box = document.createElement("div");
       box.className = "turned";
       svg.parentElement.replaceWith(box);
+      // "Keep with next" on a heading right before a full-page diagram would print a blank page.
+      const before = box.previousElementSibling;
+      if (before && /^H[2-4]$/.test(before.tagName)) before.style.breakAfter = "auto";
       box.appendChild(svg);
       svg.removeAttribute("width"); svg.style.maxWidth = "none";
       const w = 255, h = Math.min(176, 255 * vb.height / vb.width);
